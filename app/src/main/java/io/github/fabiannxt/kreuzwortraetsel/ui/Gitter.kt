@@ -63,7 +63,7 @@ import kotlin.math.min
 private const val MAX_ZOOM = 3.5f
 
 /** Fertig gesetzte Texte, damit beim Zeichnen nichts mehr berechnet werden muss. */
-private class Schriftsatz(m: TextMeasurer, d: Density, r: Raetsel, val zelle: Float) {
+private class Schriftsatz(m: TextMeasurer, private val d: Density, r: Raetsel, val zelle: Float) {
     private fun stil(px: Float, dick: FontWeight) = with(d) { TextStyle(fontSize = px.toSp(), fontWeight = dick) }
     val buchstaben: Map<Char, TextLayoutResult> =
         ('A'..'Z').associateWith { m.measure(it.toString(), stil(zelle * 0.6f, FontWeight.SemiBold)) }
