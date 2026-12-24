@@ -1,0 +1,49 @@
+KWDB Open Dataset
+Version 1.0
+
+Copyright (c) Kreuzworträtsel Datenbank (KWDB)
+
+Dieses Dataset wird unter der Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) Lizenz veröffentlicht.
+
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Sie dürfen:
+
+- das Dataset kopieren und weitergeben
+- das Dataset analysieren und bearbeiten
+- das Dataset mit anderen Daten kombinieren
+- darauf aufbauende nicht-kommerzielle Projekte erstellen
+
+Voraussetzungen:
+
+- Die KWDB muss als Quelle genannt werden.
+- Nach Möglichkeit ist auf https://www.kwdb.ch zu verlinken.
+- Änderungen am Datensatz sollten kenntlich gemacht werden.
+
+Nicht erlaubt ist insbesondere:
+
+- kommerzielle Nutzung ohne vorherige Genehmigung
+- Verkauf oder Weiterlizenzierung des Datensatzes
+- Nutzung in kostenpflichtigen Produkten oder Dienstleistungen ohne separate Lizenzvereinbarung
+
+Haftungsausschluss
+
+Das Dataset wird "wie gesehen" bereitgestellt.
+
+Die Daten wurden über viele Jahre von der Community zusammengetragen und laufend geprüft. Trotz sorgfältiger Pflege kann keine Gewähr für Vollständigkeit, Richtigkeit oder Fehlerfreiheit übernommen werden.
+
+Die Nutzung erfolgt auf eigenes Risiko.
+
+Kommerzielle Nutzung
+
+Für kommerzielle Projekte, grössere Datensätze oder individuelle Lizenzierungen freuen wir uns über eine Kontaktaufnahme:
+
+https://www.kwdb.ch/contact
+
+Projekt unterstützen
+
+Wenn dir dieses Dataset weiterhilft und du die Weiterentwicklung der KWDB unterstützen möchtest:
+
+https://www.kwdb.ch/support
+
+Vielen Dank für dein Interesse an der KWDB.

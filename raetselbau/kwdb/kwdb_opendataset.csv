@@ -1,0 +1,5005 @@
+# KWDB Open Dataset v1.0
+# https://www.kwdb.ch/opendata
+# Lizenz: CC BY-NC 4.0
+#
+id,question,answer
+1,Biogassubstrat,Schlempe
+2,"Abgesandter, Agent",Emissaer
+3,"widerstandsfähig, immun",resistent
+4,Ort mit Glasi in der Innerschweiz,Hergiswil
+5,ital.: Graubünden,Grigioni
+6,schweiz. Kantonshauptstadt,Lausanne
+7,"legal, legitim",rechtens
+8,Teil d. Engadiner Seenplatte,Silsersee
+9,Schlachtort der Eidgenossen,Morgarten
+10,unterste Verwaltungsebene (CH),Gemeinde
+11,hinreichend,genuegend
+12,vorhersehen,erwarten
+13,Küchenutensil,Schoepfkelle
+14,Zubereitungsart,Sautieren
+15,eh. CH-Fussballer (Marco),Streller
+16,Zürcher Schokoladenpionier †,Spruengli
+17,geometr. Begriff,Ordinate
+18,Gipfel des Pilatusmassivs,Mittagguepfi
+19,Kontinente,Erdteile
+20,frz.- schweiz. Architekt (2 W.),LeCorbusier
+21,Äste entfernen,absaegen
+22,Bücherfreunde (ugs.),Leseratten
+23,Stiftung für ältere Leute (Pro ...),Senectute
+24,schmarotzender Saugwurm,Leberegel
+25,Frauenname,Beatrice
+26,CH-Videokünsterlin (Künstlername),Pipilotti
+27,Mündungsarm des Hudson,Eastriver
+28,"Beruf, Gewerbe",Profession
+29,Garten Eden,Paradies
+30,Terminplaner (engl.),Organizer
+31,Datenübertragungsart,Streaming
+32,kleiner Streit,Rangelei
+33,Schlachtort der Eidgenossen,Marignano
+34,Verbindet GR mit TI (Pass),Lukmanier
+35,mündliche Vereinbarungen,Absprachen
+36,Gespensterfurcht,Aberglaube
+37,Gene,Erbanlagen
+38,positiver Filmschluss,Happyend
+39,festlicher Eingangsschmuck,Tuerkranz
+40,Leuchtkörper,Gluehlampe
+41,ugs. schlechte Firma,Saftladen
+42,Gemüse (Mz.),Auberginen
+43,ehem. CH-Biathletin (Selina),Gasparin
+44,Talismane,Amulette
+45,TV-Begriff,Sendezeit
+46,See zwischen Zug und Einsiedeln,Aegerisee
+47,Hellseher,Wahrsager
+48,schweiz. Schriftsteller †,Duerrenmatt
+49,Nachbargemeinde von Airolo,Andermatt
+50,"weit abseits, fernab",entlegen
+51,"pleite, bankrott",abgebrannt
+52,eh. CH-Radrennfahrer (Franco),Marvulli
+53,Volkswirtschaftlerin,Oekonomin
+54,absegnen,freigeben
+55,erhoffen,ersehnen
+56,vereisen,gefrieren
+57,unverkäufliche Ware,Ladenhueter
+58,Tier als Köder,Lockvogel
+59,"in aller Ruhe, für sich",ungestoert
+60,Tätigkeitsdauer,Arbeitszeit
+61,Art von Bodenerosion,Erdrutsch
+62,Friedenssymbol (Mz.),Palmzweige
+63,"borniert, kleingeistig",engstirnig
+64,schweiz. Komiker (Fabian),Unteregger
+65,Markierer für Einsparungen,Rotstift
+66,Fleischgericht am Spiess,Schaschlick
+67,Menüliste,Speisekarte
+68,Teil der Engadiner Seenplatte,Silsersee
+69,artenreichste Tierklasse,Insekten
+70,meteorolog. Begriff,Westwind
+71,Überstellung,Auslieferung
+72,Stück Land,Parzelle
+73,Bürgerin eines nordafrik. Staates,Algerierin
+74,"Unterlassung, verpasste Pflicht",Versaeumnis
+75,Vorführung einer Gleichgewichtsübung,Balanceakt
+76,Finanzier,Geldgeber
+77,ein Schwitzbad nehmen,saunieren
+78,Küchenmaschine,Eismaschine
+79,mit Farbe füllen,ausmalen
+80,engl. Details vorab verraten,spoilern
+81,Obstpüree,Fruchtmus
+82,Pfirsichart,Nektarine
+83,Komponenten,Bestandteile
+84,vorderasiat. Gebirge,Kaukasus
+85,Brunnenfigur in Brüssel (... Pis),Manneken
+86,süddt. Bez. für eine Kohlart,Rotkraut
+87,Kamerazubehör,Teleobjektiv
+88,Stromkreisunterbrechung,Abschaltung
+89,internat. Kreditinstitut der UNO,Weltbank
+90,meisterhafter Musiker,Virtuose
+91,fein gereinigter Zucker,Raffinade
+92,do­mi­nie­rend,tonangebend
+93,Unterwäsche,Bodywear
+94,"Grund, Sohle einer Geländevertiefung",Talboden
+95,Film zur Einführung  einer TV-Serie,Pilotfilm
+96,Krankenhäuser,Kliniken
+97,"abgeschottet, separiert",isoliert
+98,treibendes Stück gefrorenes Wasser,Eisscholle
+99,Stegreifkünstler,Improvisator
+100,unterschreiben,signieren
+101,gestiftetes alkohol. Getränk,Freibier
+102,zusätzliches Einkommen,Nebenerwerb
+103,durch Waldtiere verursachtes Übel,Wildschaden
+104,Zeitabschnitt (6 Monate),Halbjahr
+105,Rohmaterialien,Ressourcen
+106,"ehelichen, trauen",vermaehlen
+107,genau untersuchen,erforschen
+108,Matterhorn-Erstbesteiger,Taugwalder
+109,Matterhornerstbesteiger †,Taugwalder
+110,Beiname von Jesus,Nazarener
+111,"nahmhaft, geläufig",altbekannt
+112,Spielzeug für die Wanne,Badeente
+113,von Schmutz befreit,gesaeubert
+114,Opponent,Neinsager
+115,nicht begrenzt,unlimitiert
+116,Sicherheitsmaßnahmen treffen,vorbeugen
+117,"gefühllos, gefühlskalt",hartherzig
+118,aufgeworfene See vor dem Schiff,Bugwelle
+119,Musikveranstaltung,Rockkonzert
+120,verletzlich,verwundbar
+121,"jemand, der andere ausnutzt",Ausbeuter
+122,weniger wichtiger Schienenweg,Nebenstrecke
+123,Mittelmeeranrainerstaat,Aegypten
+124,Gravitation,Anziehung
+125,Hptst. der Slowakei,Bratislava
+126,Vorsatz für Kameras (2 W.),UVFilter
+127,Utensil für Akkus u. Ä.,Ladegeraet
+128,ohne Ehrfurcht,respektlos
+129,Pflegemittel,Hautcreme
+130,irreführend,truegerisch
+131,künstl. Sinnesorgan,Glasauge
+132,ohne Fell,unbehaart
+133,Staatschefin,Praesidentin
+134,Widerstand leisten: sich,straeuben
+135,mit Sicherheit eintretend,unvermeidbar
+136,einfaches Wasserfahrzeug,Ruderboot
+137,"Autor von ""Madame Bovary"" (Gustave)",Flaubert
+138,Odyssee (übertr.),Irrfahrt
+139,schweiz. Buchfigur (2 W.),PapaMoll
+140,"gesetzlos, ungeordnet",anarchisch
+141,"härten, abhärten",staehlen
+142,Spezialität aus Parma (Fleisch),Schinken
+143,die sozialen Kontakte verlieren,vereinsamen
+144,Reinigungsgerät,Schuhbuerste
+145,Person zum Betreuen von Kleinkindern,Babysitter
+146,urkundliches Schriftstück,Dokument
+147,"kurzer Vers mit Pointe, Epigramm",Sinngedicht
+148,Element einer Kür im Paarlauf,Hebefigur
+149,"Käufer, der erstmalig im Geschäft ist",Neukunde
+150,anderes Wort für: Vermieterin,Hauswirtin
+151,nachhaltig,effektiv
+152,ein Ofen,Allesbrenner
+153,"ebnen, bügeln",glaetten
+154,ein Kochgeschirr,Stielpfanne
+155,Bauhandwerker für Gipsverzierungen,Stuckateur
+156,Fußbekleidung für sehr junge Menschen,Kinderschuh
+157,amtl. Bez. für einen Zahlungsbefehl,Mahnbescheid
+158,nicht sichbarer Teil,Unterseite
+159,Rochenart,Riesenmanta
+160,südfranz. Brotaufstrich,Tapenade
+161,Hochschulprüfung,Staatsexamen
+162,Erkrankung am Auge,Gerstenkorn
+163,"zurücklegen, lagern",aufbewahren
+164,Träger von Musikaufzeichnungen,Schallplatte
+165,"Bereich der Biologie, Hippologie",Pferdekunde
+166,"Nachdruck, Reprint",Neudruck
+167,einen Kontinent betreffend,europaeisch
+168,Halbkanton der Schweiz,Nidwalden
+169,frühere Kampfwaffe,Enterbeil
+170,Teil einer Fernsehserie,Episodenfilm
+171,Backzutat,Rosenwasser
+172,Rockmode: mäßig kurz,knielang
+173,Motorenart (kraftstoffbezogen),Benziner
+174,"tolerant, liberal, ohne Vorurteile",freisinnig
+175,ein Kleiderbügel,Rockspanner
+176,Tour in den USA,Amerikareise
+177,Hebezeug für den Güterumschlag,Ladekran
+178,opt. Begriff,Bikonkav
+179,Songtextsammlung,Liederbuch
+180,Fussballteam zu Spielbeginn,Startelf
+181,franz. weibl. Vorname,Isabelle
+182,eurasische Giftschlange,Kreuzotter
+183,Comictextfeld für wörtliche Rede,Sprechblase
+184,die Zeitungen (scherzhaft),Blaetterwald
+185,studierter Mann,Akademiker
+186,Glasstück für Fußbodenbilder,Mosaikstein
+187,in Kenntnis setzen,unterrichten
+188,einfacher Kochplatz,Feuerstelle
+189,"Tutor, Beistand",Ratgeber
+190,Arm eines Baggers,Ausleger
+191,polare Gefahr,Treibeis
+192,Stadt bei Braunschweig,Helmstedt
+193,Standpauke,Moralpredigt
+194,gefärbtes Bastelmaterial,Tonpapier
+195,kleine Musikgruppe,Ensemble
+196,Teil der Hi-Fi-Anlage,Receiver
+197,Kalorienmenge,Naehrwert
+198,Zeitungsdauerbezieherin,Abonnentin
+199,Teil des oberen Rückgrats,Nackenwirbel
+200,vorgeschriebene Arbeitskleidung,Dienstanzug
+201,Falkenart,Baumfalke
+202,Raubvogelart,Baumfalke
+203,die Muskeln fachgemäß kneten,massieren
+204,Brett als Ablagefläche im Schrank,Einlegeboden
+205,hutförmiges Verkehrszeichen,Leitkegel
+206,Pferdegespann,Viererzug
+207,Aufbewahrungsmöbel,Buecherregal
+208,Prägnanz,Deutlichkeit
+209,"betonen, beteuern",behaupten
+210,Jupitermond,Hegemone
+211,"Spötter, Lästermaul",Ironiker
+212,Riechmittel aus Pflanzen,Patschuli
+213,politische Vorherrschaft,Hegemonie
+214,weibl. Vorname,Friederike
+215,senkrecht zueinander stehen,orthogonal
+216,eine Belohnung festlegen,ausloben
+217,ehem. CH-Eiskunstläuferin,Biellmann
+218,Teil des Schädelskeletts,Oberkiefer
+219,zerstörerisches Naturereignis,Unwetter
+220,eine norddt. Mundart sprechen,hamburgern
+221,Sprung mit gespreizten Beinen,Graetsche
+222,"befehlen, anordnen",gebieten
+223,plötzlich vermögend,neureich
+224,Warenmengen eintüten,abpacken
+225,"kurios, seltsam, sonderbar",merkwuerdig
+226,Umweltproblem unserer Tage,Baumsterben
+227,mittlere Schulnote,befriedigend
+228,Druckerzeugnis für Kleinkinder,Bilderbuch
+229,z. B. ein Kindergarten,Tagesstaette
+230,neue und beliebte sprachl. Wendung,Modewort
+231,Jahrbuch mit Bildern,Almanach
+232,Glückwunschüberbringer,Gratulant
+233,eine süße Masse,Marzipan
+234,alkohol. Mischgetränk mit Früchten,Erdbeerbowle
+235,"manchmal, mitunter, von Zeit zu Zeit",zuweilen
+236,Bauhandwerkerberuf,Dachdecker
+237,Ort im Kanton Wallis,Leukerbad
+238,"annehmen, vermuten",spekulieren
+239,Kleinkünstler,Kabarettist
+240,olymp. Sportart,Geraetturnen
+241,Hauptstadt,Kapitale
+242,Beistelltisch,Teewagen
+243,franz. Stadt im Elsass (dt. Name),Muelhausen
+244,österr.-dt. Spielfilm: ... Harmonists,Comedian
+245,Film von S. Pollack: ... von Afrika,Jenseits
+246,Stoffkniff in einer Hose,Buegelfalte
+247,Gerät zur Straßenreinigung,Kehrmaschine
+248,"heftige,  überraschende Attacke",Sturmangriff
+249,Tieftonlautsprecher,Subwoofer
+250,"auffällig, werbewirksam",plakativ
+251,Kriegsgottheit der Iren,Morrigan
+252,Halstücher,Foulards
+253,Sozialleistung,Elterngeld
+254,Vorratsraum eines Schiffes,Hellegat
+255,strafrechtlicher Begriff,Begnadigung
+256,klassisches venezian. Gericht,Risibisi
+257,eine Art Pendeluhr,Regulator
+258,Weinherstellungsbetrieb,Kellerei
+259,Emmentaler Räucherspezialität,Ramswurst
+260,ital. Schweinespeck,Pancetta
+261,landwirtschaftl. Gerät,Heulader
+262,Hafenstadt auf Kyushu (Japan),Nagasaki
+263,Schulden tilgen,abbezahlen
+264,Rosenlorbeer,Oleander
+265,Singstück für Ausflügler zu Fuß,Wanderlied
+266,redeunlustig,mundfaul
+267,Besitzverzeichnis,Inventar
+268,aufgezwungen,oktroyiert
+269,geom. Begriff (Kurve),Zissoide
+270,meterolog. Begriff,Kaltluft
+271,zwangsläufig,unweigerlich
+272,"bedächtig, umsichtig",ueberlegt
+273,Armflosser,Seeteufel
+274,Name des Vitamins B2,Riboflavin
+275,pflanzenfressendes Insekt,Blattkaefer
+276,selbst übernommene Gestaltung,Eigenregie
+277,"nicht nur einmal, wiederholt",mehrfach
+278,Kreisstadt östlich von Würzburg,Kitzingen
+279,nicht fähig,ausserstande
+280,Rindfleischscheibe,Rumpsteak
+281,Aufgeben zu hoch  gespannter Ziele,Rueckzieher
+282,"bedeutende, internat.  Zeitungen",Weltpresse
+283,Küstenverbreiterung,Anlandung
+284,Richtung der Malerei,Tachismus
+285,Begriff im Alpinismus,Schneefeld
+286,allergische Erkrankung,Heufieber
+287,Fachschau der Bekleidungsindustrie,Modemesse
+288,Vergeltung Übende,Raecherin
+289,volle Beanspruchung,Auslastung
+290,Volk im Kaukasusgebiet,Armenier
+291,südschwed. Hafenstadt,Trelleborg
+292,stark alkohol. Getränk,Spirituose
+293,Nahrung geben,fuettern
+294,zu Grabe tragen,beerdigen
+295,gesellschalftlicher Anlass,Opernball
+296,Flügelanzug,Wingsuit
+297,Anhängerin einer Frauenbewegung,Feministin
+298,Zeit mit vielen Entbehrungen,Durststrecke
+299,zweitgrößte Stadt Kolumbiens,Medellin
+300,Variante von farbigem Glas,Blaufluss
+301,tiefes Glücksgefühl,Seligkeit
+302,würzende saure Flüssigkeit,Weinessig
+303,eingeteilt zumessen,rationieren
+304,verzierte Kante,Borduere
+305,Sandgebäckart,Marmorkuchen
+306,rundes Ziel eines Wurfpfeilspiels,Dartscheibe
+307,Bild der Gerechtigkeit,Justitia
+308,Führer der Sklaven in Rom,Spartacus
+309,"absurde, abwegige Idee",Hirngespinst
+310,See nördlich von Sarnen,Wichelsee
+311,franz. Musical: Les ...,Miserables
+312,Geruchstilger,Desodorant
+313,Seitental zur Linth,Kloental
+314,"glänzen, sich hervortun",brillieren
+315,griech. Ofengericht,Moussaka
+316,skandalös,unerhoert
+317,würdevoll,hoheitlich
+318,Behälter zum Geldsammeln,Spardose
+319,vagabundieren,streunen
+320,ugs. unordentlich,schlampig
+321,kompletter Kopfschutz für Motorradfahrer,Integralhelm
+322,völlige Zerstörung,Vernichtung
+323,Leuchtstab,Knicklicht
+324,Ritual beim Camping,Lagerfeuer
+325,Altersresidenz,Seniorenheim
+326,kleine Verzierung,Vignette
+327,Berg in Graubünden (Schweiz),Diavolezza
+328,Vorname Sartres (2 W.),JeanPaul
+329,abverlangen,einfordern
+330,Anzeigende aus niederen Motiven,Denunziantin
+331,"Versorgung mit Material, neuer Ware",Nachschub
+332,"Rang-, Stufenfolge",Hierarchie
+333,Backwarenüberzug,Zuckerguss
+334,weinerlich,larmoyant
+335,chin. Autohersteller,Dongfeng
+336,entzweigehen,zerbrechen
+337,Kurzware,Naehnadel
+338,das Nichtbewohntsein von Häusern,Leerstand
+339,zweimal: doppelt....,gemoppelt
+340,zehntgrösster See der Schweiz,Zugersee
+341,grösster See der Schweiz,Genfersee
+342,geschichtlich,historisch
+343,Tauschmittel,Naturalien
+344,Soundcheck,Klangprobe
+345,"Gewässer im Dreiländereck A, CH und D",Bodensee
+346,äussere Schicht eines Milchprodukts,Kaeserinde
+347,gestohlene Dinge,Diebesgut
+348,vom Computer simuliert,virtuell
+349,Flugziel,Destination
+350,nicht sorglos heiter,todernst
+351,Schmetterling,Sommervogel
+352,Himmelskörper,Asteroiden
+353,Einzelfelsen,Monolith
+354,zweiter Mann auf einem Lastzug,Beifahrer
+355,Regenponcho,Pelerine
+356,Vorname der Schauspielerin Johansson,Scarlett
+357,anhaltender Niederschlag,Dauerregen
+358,Ausflugsziel im Kt. Wallis (Aletsch),Riederalp
+359,Region zw. Walen- und Zürichsee,Linthebene
+360,langweilig,geisttoetend
+361,GPS-Schnitzeljagd,Geocaching
+362,geschickt ausweichen,lavieren
+363,(die Nase) krausziehen,ruempfen
+364,"von sich geben, ausscheiden",absondern
+365,noch verbleibende Gültigkeitsdauer,Restlaufzeit
+366,Ertrag aus Aktienhandel,Kursgewinn
+367,Durchreisebewilligung,Transitvisum
+368,früherer Teil des Klassenzimmers,Schulbank
+369,Messgerät beim Sport,Stoppuhr
+370,feuersichere Schiffswände,Schotten
+371,gegen Lichteinfall abschirmen,abdunkeln
+372,engl. Urheberrecht,copyright
+373,engl. Windbeutel (2 W.),creamPuff
+374,Branntweinschenke,Destille
+375,kleines Pfeifinstrument,Nasenfloete
+376,Lattengestell,Holzrost
+377,schweiz. Käsesorte,Mutschli
+378,Kammer zum Aufhängen nasser Wäsche,Trockenraum
+379,erster Teil e. Opernletralogie v. Wagner,Rheingold
+380,nicht hell,lichtarm
+381,ein Edelmetall enthaltend,goldhaltig
+382,Gartengebäude aus Glas,Gewaechshaus
+383,"zahm, an Menschen gewöhnt",zutraulich
+384,flüssiges Brat- und Kochfett,Speiseoel
+385,kunstvoll in Falten legen,drapieren
+386,männl. Person aus der Heimat,Landsmann
+387,durch Selbstunterricht Lernender,Autodidakt
+388,Gerät zur Klangbildbearbeitung,Mischpult
+389,heikler Gesprächsstoff,Reizthema
+390,Theaterstück,Schauspiel
+391,Küchenutensil,Eierbecher
+392,Krimireihe im ZDF (2 W.),RosaRoth
+393,veralt. Bauer,Landmann
+394,umlaufen (Gerüchte),kursieren
+395,altröm. Statthalter,Prokonsul
+396,Teil eines Kolbenmotors,Kurbelwelle
+397,Höflichkeitswort,Dankeschoen
+398,dt. Maler (Biedermeier),Spitzweg
+399,zu befördernde Ware,Transportgut
+400,"kräftig, durchdringend, stark",intensiv
+401,"Verwalter eines Schlosses, Aufseher",Kastellan
+402,"Verstehen, Erkenntnis",Einsicht
+403,Wasserspielzeug,Poolnudel
+404,Seidengewebe,Duchesse
+405,"Teil des Hauses, Speicher",Dachboden
+406,ein Karnevalstag,Rosenmontag
+407,gegen Bezahlung erhältlich,kaeuflich
+408,Rippenstücke,Karbonaden
+409,ugs. Körperhaltung beim Meditieren,Lotussitz
+410,Stadt bei Schwerin,Gadebusch
+411,Wissenschaft vom Lehren und Lernen,Didaktik
+412,gesellige Freizeitsbeschäftigung,Brettspiel
+413,handgearbeitete Wollkleidung,Strickwaren
+414,oberster Teil eine Gebäudeabdeckung,Dachfirst
+415,Preisausschreiben,Gewinnspiel
+416,Schiffsgerät an der Spitze,Buganker
+417,umgebender Wohlgeruch,Duftwolke
+418,Uniformteil,Epaulette
+419,Region an der Westküste Italiens,Kampanien
+420,Teil des Onlineshops,Warenkorb
+421,"anführen, bemerken",erwaehnen
+422,ein Kartenspiel,Solitaire
+423,Spielzeughaus,Puppenstube
+424,Romanfigur bei Selma Lagerlöf (Nils),Holgersson
+425,"Erfinder des Spaghettieises, Dario",Fontanella
+426,"Ertrag, Gewinn",Ausbeute
+427,vielseitiger Helfer,Kalfaktor
+428,Waschmaschinentyp,Toplader
+429,Defekt im Strumpf,Laufmasche
+430,Küchenutensil,Kaesemesser
+431,Hartkernfrüchte,Steinobst
+432,zerstörerisch,destruktiv
+433,"massig, haufenweise",zahlreich
+434,gewickelter eingelegter Hering,Rollmops
+435,abschliessende Ernte,Nachlese
+436,Walliser Obstbrand,Apricotine
+437,Bürogebäude (Hochhaus) in Zürich,Obsidian
+438,"engl. Stieltopf, Kasserolle",saucepan
+439,Teil des Friesenhauses,Reetdach
+440,unterfränk. Stadt am Main,Gemuenden
+441,auf e. Spielgerät hin und her schwingen,schaukeln
+442,"Berichterstatterin f. Zeitungen, Hörfunk",Journalistin
+443,Kloster bei Madrid (El ...),Escorial
+444,Steinmetzhammer,Faeustel
+445,schmerzstillend,analgetisch
+446,Verbrennungskraftmaschine,Ottomotor
+447,Zeichnungen,Grafiken
+448,anspruchsvoll,ambitioes
+449,Vogel als Symbol der Insolvenz,Pleitegeier
+450,gefülltes zweifarbiges Basler Bonbon,Maessmogge
+451,"gefülltes Fettgebäck (SH, ZH)",Tabakrolle
+452,Roman von Günter Grass: Die ...,Blechtrommel
+453,Pilgerstrasse nach Spanien,Jakobsweg
+454,Dienstleistungsbetrieb,Waescherei
+455,"Film-, Tonbandbehälter",Kassette
+456,Vorname der Modedesignerin Westwood,Vivienne
+457,wortgetreu aus dem Gedächtnis,auswendig
+458,kaltes Gericht aus Teigwaren,Nudelsalat
+459,Arbeitsstätte Schweitzers,Lambarene
+460,Feuerwehrhaus,Brandwache
+461,dunkelviolette Gemüsefrucht,Aubergine
+462,Mass der Festigkeit,Haertegrad
+463,Merkmal der Struktur von Autoreifen,Profiltiefe
+464,vor Kälte steif,erstarrt
+465,"energielos, schwach",kraftlos
+466,Vorname der Schauspielerin Sarnau (2 W.),AnnekeKim
+467,Gruppe von Früchten,Beerenobst
+468,Gruppe von Verteidigern beim Fußball,Abwehrkette
+469,Beiname Nürnbergs,Duererstadt
+470,durch Handzeichen ablehnen,abwinken
+471,"folgen, kuschen",gehorchen
+472,"zur Weiterfahrt den Zug, Bus wechseln",umsteigen
+473,Bandleader,Frontmann
+474,Kinderspielzeuge,Malkaesten
+475,Gruppe von fünf Musikern,Quintett
+476,eine Seite des Dreiecks,Hypotenuse
+477,"Lehrbuch, Anleitung",Kompendium
+478,"Kennzeichen, Merkmale",Kriterien
+479,sehr kleine Zeiteinheit,Nanosekunde
+480,Teil der Garderobe für Frauen,Traegerkleid
+481,kurze Unterbrechung zur Erholung,Atempause
+482,sommerliche Feier im Freien,Grillparty
+483,"widerlich. Mensch, Scheusal (ugs.)",Ekelpaket
+484,"kraftlos, ohne Antrieb",energiearm
+485,"kräftig, athletisch",muskuloes
+486,Zettelkastenblatt,Karteikarte
+487,zähflüssiger Brotaufstrich,Latwerge
+488,"Anordnungen, Kompositionen",Arrangements
+489,Stadt in Nordschottland,Inverness
+490,Meeresraubtier,Haifisch
+491,Grünanlage in London (2 W.),HydePark
+492,Vorname des Architekten Semper,Gottfried
+493,engl. Käsekuchen,cheesecake
+494,"veranstalten, durchführen",abhalten
+495,lossprechen,entbinden
+496,"Dehnbarkeit, Federkraft",Elastizitaet
+497,kleines Cafe,Kaffeestube
+498,"Umstand, d. Unruhe in ein. Ablauf bringt",Stoerfaktor
+499,"angenehm, positiv",erfreulich
+500,Anpassungsprozess an Umwelt,Adaptation
+501,knifflige Denkaufgabe (ugs.),Kopfnuss
+502,keine illegalen Substanzen enthaltend,drogenfrei
+503,die Umwelt erfassen,orientieren
+504,Laubgewächs und edle Holzart,Nussbaum
+505,unmodern geworden,veraltet
+506,russ. Männername,Wladimir
+507,Utensil der Vollwertküche,Schrotmuehle
+508,einheim. Giftpflanze,Zaunruebe
+509,Suche nach geeigneter Ehefrau (scherzh.),Brautschau
+510,eine der Nordfriesischen Inseln,Pellworm
+511,ungünstige Verbindung,Mesalliance
+512,Ökosystem des Meeres,Korallenriff
+513,Knochenfischart,Aalmutter
+514,"trendig, en vogue",angesagt
+515,Import von Handelsgütern,Wareneinfuhr
+516,ein Gebäude bauen,errichten
+517,schamloser Gewinnerzieler,Wucherer
+518,Stadt in Thüringen,Saalfeld
+519,zeitlich exakt zubereitet (3 W.),ALaMinute
+520,von Witz und Heiterkeit geprägt,humorvoll
+521,schrilles bellen,klaeffen
+522,Tortenfüllung,Buttercreme
+523,Schädlinge,Ungeziefer
+524,sprichwörtlich: größter Zorn,Weissglut
+525,griech. Sagenheld,Odysseus
+526,rohe Bretterverkleidung,Schalung
+527,etwas Begonnenes zu Ende bringen,vollenden
+528,Kreiselbewegung,Rotation
+529,nichts Böses ahnend,gutglaeubig
+530,reden und jammern,lamentieren
+531,Doppel-1 beim Darts,Madhouse
+532,ohne moralische Grundsätze,gewissenlos
+533,Zürcher Waffelgebäck,Offleten
+534,"""Langfinger"" in Geschäften",Ladendieb
+535,nicht synthetisch hergestellter Faden,Naturfaser
+536,Kreis einer Dartscheibe (2 W.),BullsEye
+537,kurz berühren,antippen
+538,kranke Frau beim Arzt,Patientin
+539,Lexikon musikal. Bühnenwerke,Opernfuehrer
+540,"Beflissenheit, Eilfertigkeit",Diensteifer
+541,Reisezugwaggon mit Abteilen mit Betten,Schlafwagen
+542,ugs. witziger Mensch,Ulknudel
+543,Reifenunterbau,Karkasse
+544,verbotene Substanz im Sport,Dopingmittel
+545,geflügelte Ungeheuer,Gorgonen
+546,Verweigerung des Gehorsams,Meuterei
+547,geom. Figur,Zwoelfeck
+548,"mühsames Steigen, Klettern",Kraxelei
+549,Anbaufläche für eine Getreideart,Maisfeld
+550,Angehöriger einer christl. Kirche,Katholik
+551,Konzept zur Gewichtabnahme,Diaetplan
+552,Ziersträucher,Forsythien
+553,veralt. Süßigkeit,Naschwerk
+554,Bahnhofsplattform,Bahnsteig
+555,Landschaft bei Pfäfers SG,Calfeisental
+556,Frühpensionierung,Vorruhestand
+557,Frauenname,Irmtraud
+558,Föderation,Staatenbund
+559,Unsinn reden,schwaetzen
+560,ugs. sehr lockiges Haar,Wuschelkopf
+561,Teil des Nackens,Halswirbel
+562,König der Belgier,Philippe
+563,TV-Sendung,Fernsehfilm
+564,nordital. Landschaft,Venetien
+565,"resolut, forsch",entschlossen
+566,ecuadorian. Inselgruppe,Galapagos
+567,Weggelaufener,Ausreisser
+568,Kurzschwanzwiesel,Hermelin
+569,ugs.: langweiliges Gerede,Gesuelze
+570,Witzfigur (2 W.),KleinErna
+571,Pizza mit Tomaten und Käse,Margherita
+572,Federzinkenbesen für Blätter,Laubrechen
+573,Strassenentwässerung,Rinnstein
+574,polit. Mächtiger,Oligarch
+575,Steine als Straßenbelag,Pflaster
+576,ital. Dessert (2 W.),PannaCotta
+577,Entscheidungstreffer beim Fussball,Siegestor
+578,gehaltvoller machen,anreichern
+579,zusammenschnüren,buendeln
+580,"ohne Aufsicht, herrenlos",unbewacht
+581,Essiggurken,Cornichons
+582,Schließöffnung am Hemd,Knopfloch
+583,uriger Treff auf der Piste,Skihuette
+584,Kastanienmehlkuchen,Castagnaccio
+585,"hochnässig, arrogant",blasiert
+586,schweiz. Zigarrensorte,Brissago
+587,Pflanzenteil,Baumrinde
+588,"Verwirklichung, Ausführung",Umsetzung
+589,Küchenutensil,Kaffeesieb
+590,med. Dokument,Impfpass
+591,Landstreicher,Vagabund
+592,Austausch der Pneus,Radwechsel
+593,Utensil zum Verzieren von Backwerk,Spritzbeutel
+594,Straßenführung für ampelfreie Kreuzungen,Kreisverkehr
+595,Installationsbetrieb,Klempnerei
+596,Quellsee westlich von Ulm,Blautopf
+597,Zugangscode am Rechner,Passwort
+598,amerik. Horrorkomödie: Beetlejuice ...,Beetlejuice
+599,Vorstufe eines glänzenden Gewebes,Rohseide
+600,Aufwickler für eine Elektroleitung,Kabelrolle
+601,gegenseitige Unterstützung von Behörden,Amtshilfe
+602,rotierendes Utensil des Töpfers,Drehscheibe
+603,insektenfressende Pflanze,Sonnentau
+604,"vereiteln, zum Scheitern bringen",verhindern
+605,"törichtes Verhalten, Mangel an Einsicht",Unvernunft
+606,Wegschaffung,Abtransport
+607,Mitbegründer d. Band Dire Straits (Mark),Knopfler
+608,Trupp für Arbeiten im Freien,Baukolonne
+609,Mühlenprodukt für z. B. Polenta,Maismehl
+610,dt. Wort für: Leasing,Mietkauf
+611,Beurteilung der Lernleistung von Kindern,Schulnote
+612,Flachland,Tiefebene
+613,"Trends, Richtungen",Tendenzen
+614,Transportfehler im Kopierer,Papierstau
+615,Zuschauer am Rande,Zaungast
+616,Teil einer Anlage für den Schiffsverkehr,Hafenbecken
+617,Baugrube erstellen,ausschachten
+618,"Fremdwort: umfassend, ausgedehnt",extensiv
+619,Zug für weite Strecken,Fernbahn
+620,erlebnishungrige Draufgängerin,Abenteuerin
+621,nach Art eines Wanderhirten,nomadenhaft
+622,fachgerecht beurteilen,evaluieren
+623,ortsgebunden,stationaer
+624,Übergabe von Verbrechern,Auslieferung
+625,Einrichtung auf Flughäfen,Gepaeckband
+626,"unterwürfig, servil",kriecherisch
+627,im Bett zur Ruhe kommen,einschlafen
+628,"Hetzer, Aufwiegler",Scharfmacher
+629,nicht offenes Auto,Limousine
+630,Republik am Gelben Meer,Suedkorea
+631,"vorweisen, z. B. den Pass",herzeigen
+632,niedrigere Berge am Rand eines Massivs,Vorgebirge
+633,"privater Ermittler, Geheimpolizist",Detektiv
+634,Biolandwirt,Oekobauer
+635,"einkreisen, umzingeln",belagern
+636,Wintersportort im Kt. BE,Kandersteg
+637,im Tagebau geförderter Brennstoff,Braunkohle
+638,Kurs zu Erziehungsfragen,Elternschule
+639,pädagog. Themenwanderweg,Waldlehrpfad
+640,Bereich im Kraftfahrzeug,Motorraum
+641,Maschine zum Vermengen von Baustoffen,Betonmischer
+642,Farbton wie feuchte Erde,Dunkelbraun
+643,Flächenmaßeinheit,Quadratmeter
+644,Ausklang einer Jahreszeit,Spaetsommer
+645,Bereich für Anlieferer,Ladezone
+646,Errichtung von Gebäuden a. e. Grundstück,Bebauung
+647,Eintragung als Ausgabe auf ein Konto,Abbuchung
+648,Verhältnis von Angebot und Nachfrage,Marktlage
+649,Mal- und Schreibgerät,Buntstift
+650,Ausflügler im Tierpark,Zoobesucher
+651,starke Verletzung,Verwundung
+652,in Frage stellen,anzweifeln
+653,unglaublich,hanebuechen
+654,Beginn des Unterrichts nach Ferien,Schulanfang
+655,in Geheimschrift abfassen,chiffrieren
+656,scherzh. Bez. für: Regierungschefin,Landesmutter
+657,"absolut notwendig, unverzichtbar",unabdingbar
+658,"Bez. für Klüver, Spinnaker, Fock u. a.",Vorsegel
+659,Musicalfilm: Die Regenschirme von ...,Cherbourg
+660,Marktpreis eines Edelmetalls,Goldkurs
+661,2. Vorname der Schauspielerin  Deneuve,Fabienne
+662,Teamführerin,Kapitaenin
+663,Ferienorte,Reiseziele
+664,traditionelles ital. Mandelgebäck,Cantuccini
+665,Eckchen eines Kleidungsstücks,Rockzipfel
+666,"dehnbar, flexibel",elastisch
+667,Überschrift zu einer längeren Erzählung,Romantitel
+668,nächtliches Ruhelager für eine Person,Einzelbett
+669,engl. Neuling,newcomer
+670,Sichwiderspiegeln v. Gefühlen i d. Mimik,Mienenspiel
+671,kleiner Teppich aus Naturfasern,Kokoslaeufer
+672,ein vorgespieltes Lied wiederholen,nachsingen
+673,Art von Bassin,Wasserbecken
+674,rechtswissenschaftlich,juristisch
+675,letzter Fertigungsabschnitt,Endmontage
+676,Spanische Wand,Raumteiler
+677,Schrift des Paulus im NT,Galaterbrief
+678,Stuhl mit schrägen Beinen,Stabelle
+679,Abonnentinnen,Leserinnen
+680,früherer Name von Burkina Faso,Obervolta
+681,Insel der Maskarenen im Indischen Ozean,Rodrigues
+682,scharf und durchdringend,stechend
+683,Sportstätte,Turnhalle
+684,chirurgisches Messer,Skalpell
+685,Teil d. Radiostudios,Senderaum
+686,Bez. für eine der 3 Waldstätte,Urkanton
+687,"konkret, unleugbar",handfest
+688,engl. Geistlicher,reverend
+689,die Rechtsprechung,Judikative
+690,schützendes Polster im menschl. Körper,Fettgewebe
+691,Opernlied,Bassarie
+692,Erwerb mit Gewährung einer Zahlungsfrist,Zielkauf
+693,Getränk aus einem Brauereibehälter,Fassbier
+694,Glockenturm,Kampanile
+695,saure Flüssigwürze für Dressings,Salatessig
+696,"grob, ohne Manieren",ungehobelt
+697,die Lautstärke höher stellen,aufdrehen
+698,geformte Backzutat,Hefewuerfel
+699,bürgerlicher Nachname v. Sängerin Dalida,Gigliotti
+700,"Neuling, Unerfahrener",Anfaenger
+701,Stadt in der Nordschweiz,Winterthur
+702,norddt. Tatar,Hackepeter
+703,Fluss in Hinterpommern (Polen),Persante
+704,Süßmittel aus Laubbaumsaft,Ahornsirup
+705,Bahn zum Springreiten,Parcours
+706,Bäckerin feiner Backwaren,Konditorin
+707,Licht auf etwas werfen,anleuchten
+708,"Frau, die etwas vortäuscht",Blenderin
+709,"besonders kleine Menge, Sache",Winzigkeit
+710,spitzartige Hunderasse mit dichtem Fell,Eurasier
+711,ugs. westeurop. Sprache,Hollaendisch
+712,"Auflehnung, Protest",Widerstand
+713,Ablehnen von etwas,Neinsagen
+714,"Schuldvermutung, Argwohn",Verdacht
+715,Angestellter mit Ausbildung,Facharbeiter
+716,"Seeanemone, Qualle oder Koralle",Nesseltier
+717,gefülltes Nidwaldner Gebäck,Anisstange
+718,drittrangig,tertiaer
+719,Kunsthandwerkerin,Toepferin
+720,sportl. Zusammenhalt,Teamgeist
+721,Spitzname von US-Präsident Carter (2W.),ErdnussJimmy
+722,Beleuchtungsgegenstand,Kuechenlampe
+723,amerik. Säugetier,Rotluchs
+724,"schwarzbraune Körnerfrucht, Delikatesse",Wildreis
+725,theolog. Begriff,Erbsuende
+726,lästiges Geschiebe/Gezerre,Draengelei
+727,max. Beurteilung (Mz.),Bestnoten
+728,Immenstöcke,Bienenkoerbe
+729,Kampfhandlung,Feuergefecht
+730,neue Entwicklungs- oder Moderichtung,Trendwende
+731,bildlicher Ausdruck für: Gebäudevielzahl,Haeusermeer
+732,zweiter Mann der Mutter,Stiefvater
+733,Adressat einer Postsendung,Empfaenger
+734,"in Verwahrung geben, hinterlegen",deponieren
+735,hochgradige Erhitzungsform,Weissglut
+736,blass werden,erbleichen
+737,Vorname der TV-Moderatorin Slomka,Marietta
+738,seltene Mineralien,Edelsteine
+739,anregend Erzählender,Plauderer
+740,Stausee im Kanton St. Gallen,Gigerwaldsee
+741,Mannschaftskollege,Mitspieler
+742,wenn auch,obgleich
+743,Beleuchtungsgegenstand,Taschenlampe
+744,Fachbereich der Medizin,Orthopaedie
+745,"Stimmung, Fluidum, Ausstrahlung",Atmosphaere
+746,Stadt a. d. Burgenstraße bei Heidelberg,Schwetzingen
+747,"Dienstzimmer, z. B. für Poliere",Baubuero
+748,Buch mit lyrischer Literatur,Gedichtband
+749,Stromzufuhr der E-Loks,Oberleitung
+750,Bremsverfahren bei Flugzeugen,Schubumkehr
+751,Mittel in Spraydosen,Treibgas
+752,Vogelart,Zwergohreule
+753,eine Backmasse,Sauerteig
+754,Überspanntheit,Hysterie
+755,Kaschmirschal,Pashmina
+756,Art und Weise der Erledigung,Modalitaet
+757,opt. Glasgefäss,Kuevette
+758,wenig befahren,verkehrsarm
+759,Herausgeber,Verleger
+760,keine Mühe machen,leichtfallen
+761,"riesig, gewaltig",unermesslich
+762,alkohol. Mixgetränk,Weinschorle
+763,ugs. eine geldliche Einbuße erleiden,draufzahlen
+764,besonders gemütlicher Teil eines Raumes,Kuschelecke
+765,Aufgeregtheit vor Urlaubsbeginn,Reisefieber
+766,"anders machen, umgestalten",veraendern
+767,"Geschmacklosigkeit, taktlose Äußerung",Entgleisung
+768,"Unter, Bube in Kartenspielen",Scharwenzel
+769,Lehrkörper einer Schule,Kollegium
+770,Gemeinde im Kt. Aargau,Wettingen
+771,engl. Produktneugestaltung,relaunch
+772,psychodiagnostisches Therapieverfahren,Scenotest
+773,"lästig, verhasst",unliebsam
+774,bizarr,schrullig
+775,Ort im Kanton Uri,Erstfeld
+776,saures Würzmittel,Apfelessig
+777,"Ranzen, Tornister",Schultasche
+778,leicht berühren,touchieren
+779,verschiedenfarbig schillern,changieren
+780,"ansehnlich, groß",stattlich
+781,Vorname des Schauspielers Klaws,Alexander
+782,aus Metall geprägtes Zahlungsmittel,Muenzgeld
+783,Beistand oder Zeuge beim Zweikampf,Sekundant
+784,nebenan wohnende Frau,Nachbarin
+785,Tournee einer Musikergruppe,Konzertreise
+786,Ausscheidungsprodukt der Immen,Bienenwachs
+787,"kompliziert, schwierig",knifflig
+788,Teil der Geflügelinnereien,Huehnerleber
+789,Gebiet im südlichen Mittelitalien,Abruzzen
+790,Wolframdraht in Leuchtkörpern,Gluehfaden
+791,amerik. Innenstadt,downtown
+792,spielerischer Zank,Kabbelei
+793,Filmstadt bei Rom,Cinecitta
+794,zwangsrechtlich einfordern,betreiben
+795,ital. Direktor,direttore
+796,lebhaft unterstützen,anfeuern
+797,"stigmatisieren, vorverurteilen",abstempeln
+798,Arbeitertrupp,Baukolonne
+799,überbackene Weißbrotscheibe,Kaesetoast
+800,bestimmender Grundsatz,Leitlinie
+801,Wirrwarr in Verlängerungsschnüren,Kabelsalat
+802,Kneifwerkzeug,Beisszange
+803,Umtausch von illegalen Gewinnen,Geldwaesche
+804,"eine techn. Anlage einbauen, anschließen",installieren
+805,z. B. Rügen,Ostseeinsel
+806,einen Hund festbinden,anleinen
+807,"richtig, wahr",zutreffend
+808,"dt. Dressurreiterin, Jessica von (2 W.)",BredowWerndl
+809,zynisch,bitterboese
+810,"dt. Vierschanzentourneesieger, Sven",Hannawald
+811,"dt. Vierschanzentourneesieger, Jens",Weissflog
+812,"dt. Vierschanzentourneesieger, Jochen",Danneberg
+813,"dt. Vierschanzentourneesieger, Hans-G.",Aschenbach
+814,"Vierschanzentourneesieger, Jens",Weissflog
+815,"Vierschanzentourneesieger, Risto",Laakkonen
+816,"Vierschanzentourneesieger, Matti",Nykaenen
+817,"Vierschanzentourneesieger, Jochen",Danneberg
+818,"Vierschanzentourneesieger, Hans-Georg",Aschenbach
+819,"Vierschanzentourneesieger, Torgeir",Brandtzaeg
+820,"Vierschanzentourneesieger, Ryoyu",Kobayashi
+821,"Vierschanzentourneesieger, Sven",Hannawald
+822,"Vierschanzentourneesieger, Andreas",Widhoelzl
+823,nicht natürl. Grünfläche,Kunstrasen
+824,Kultfigur der Musik,Popikone
+825,Platz für den Hauptrechner in Netzwerken,Serverraum
+826,Fleischspeise,Kalbsbries
+827,Art von Gewässerboden,Kiesbett
+828,durch Sonnenenergie angetriebenes Kfz,Solarauto
+829,Gold- oder Silberdistel,Eberwurz
+830,südeurop. Regionalsprache,Baskisch
+831,kleine Servierschüssel,Sauciere
+832,geograf. Begriff,Klimazone
+833,schriftlich fordern,beantragen
+834,Blätter der Zitterpappel,Espenlaub
+835,"Gartenstrauch, Sauerdorn",Berberitze
+836,früher: Regierungsvertreter,Statthalter
+837,Täuschung zu falschen Annahmen,Irrefuehrung
+838,Rettungstür,Notausgang
+839,ökologischer Begriff,Energiewende
+840,Singvogelart,Bachstelze
+841,als Ganzes bestehend,ungeteilt
+842,rasch verlöschende Begeisterung,Strohfeuer
+843,Großereignis in Tallin,Saengerfest
+844,Wahrzeichen von Kuala Lumpur (.. Towers),Petronas
+845,"Erfinder der Pizza Margherita, Raffaele",Esposito
+846,überreich mit Können bedacht,begnadet
+847,"ganz genau, in allen Details",haargenau
+848,kleiner landwirtschaftlicher Betrieb,Bauernhof
+849,Vorführung mit Raketen und Knallkörpern,Feuerwerk
+850,im Spiel unehrlich sein,schummeln
+851,etwas sehr nachlässig tun,schlampen
+852,"rechtlos, versklavt",unterdrueckt
+853,"werden, sich bilden",entstehen
+854,Stadt in der Ukraine (AKW),Tschernobyl
+855,ohne Leitung,drahtlos
+856,Titelfigur bei Jonathan Swift,Gulliver
+857,"genervt, unter Druck",gestresst
+858,Debütroman von Asa Larsson,Sonnensturm
+859,"deutlich spürbar, einschneidend",drastisch
+860,Berliner Stadtteil,Grunewald
+861,"Held bei ""Star Wars"" (Luke)",Skywalker
+862,vertonte Lektüre,Hoerbuch
+863,Vorschulhort,Kindergarten
+864,allergische Erkrankung,Heuschnupfen
+865,"reich, begütert",vermoegend
+866,Wirtschaftsunterstützung,Subvention
+867,Teil einer unterirdischen Straße,Tunnelroehre
+868,Flüssigkeit aus Obst herauspressen,entsaften
+869,med. Ausstopfung,Tamponade
+870,Luftsport mit Kleinstmaschinen,Modellflug
+871,Teil des Rückgrats im Halsbereich,Nackenwirbel
+872,elektron. Gerät im Supermarkt,Scannerkasse
+873,Material für asiat. Sandalen und Matten,Reisstroh
+874,Vorname der Schauspielerin Darc,Mireille
+875,dt. Politthriller,Turmschatten
+876,kosmet. Enthaarung,Epilation
+877,"Mitgift, Heiratsgut der Frau",Aussteuer
+878,"hintertreiben, vereiteln",sabotieren
+879,eine der Pelagischen Inseln,Lampedusa
+880,med. Gerät zum Einatmen von Heilmitteln,Inhalator
+881,Fangkorb für Wassertiere,Fischreuse
+882,"flache, gewässerreiche Gegend",Seenplatte
+883,"nicht tragbar, nicht vertretbar",unannehmbar
+884,einen Brief verschließen,zukleben
+885,"aussichtslos, ausgeschlossen",unerreichbar
+886,grosser Laubbaum,Bergulme
+887,Zürcher Attraktion im Dezember,Maerlitram
+888,Frucht e. Gewürzpflanze,Lorbeere
+889,Hauskobold oder Spukwesen,Poltergeist
+890,krank machende Darmbakterien,Salmonellen
+891,"Schutz, Förderung",Protektion
+892,Wiesen- und Weideflächen,Gruenland
+893,Durcheinander,Tohuwabohu
+894,engl. letzter Liefertermin,deadline
+895,akute Strassenglätte,Blitzeis
+896,der Kritik aussetzen,anprangern
+897,Form des Energietankens,Sonnenbad
+898,Küchengerät,Nussknacker
+899,aufwärts bewegend,steigend
+900,Treffer der anderen Elf,Gegentor
+901,sehr schnell gefrorenes Regenwasser,Blitzeis
+902,Flüssigkeitsbehälter entleeren,ausgiessen
+903,ital. Bauchspeck vom Schwein,Pancetta
+904,Verbindungsstück für Elektroleitungen,Kabelmuffe
+905,elektr. Masseinheit,Kilowatt
+906,tiefer Zugang zu einer Sache,Einblick
+907,"Debütantin, Neueinsteigerin",Newcomerin
+908,Fellpflege beim Pferd,striegeln
+909,mit Preisen versehen,auszeichnen
+910,sommerliche Fußbekleidung,Sandaletten
+911,kleines Gebiet,Landstrich
+912,schott. Felseninsel (2 W.),BassRock
+913,"keinen Sinn ergebend, verworren",ungereimt
+914,faltbares Möbelstück,Klapptisch
+915,Gegner im Redestreit,Opponent
+916,"ugs. abbrechen, absagen",abblasen
+917,berühmtes Festival in Ottawa,Winterlude
+918,Sport mit Pferden und Sulkys,Trabrennen
+919,"Firma, die ein Haus für Dritte errichtet",Bautraeger
+920,früher: ein Kerker,Hungerturm
+921,lit. Hafenstadt an der Ostsee,Klaipeda
+922,Abschiedsgruß,Tschuess
+923,"kräftig, derb",handfest
+924,"gesellig, heimelig",gastlich
+925,astrolog. Zukunftsdeutung,Horoskop
+926,Ergebenheit in das Schicksal,Fatalismus
+927,kleine Hartwurst,Salametti
+928,in siedendem Wasser brühen,blanchieren
+929,zu grosses Engagement,Uebereifer
+930,tägliches Informationsmedium,Tageszeitung
+931,Gerichtsmedizin,Forensik
+932,nord. Sprache,Islaendisch
+933,wissenschaftl. Bearbeiter e. Landkarte,Kartograf
+934,offizielle Erlaubnis,Genehmigung
+935,Datenträger für ein Zeiterfassungsgerät,Stechkarte
+936,in launiger Weise eigenwillig,kaprizioes
+937,z. B. Champions Suchender,Pilzsammler
+938,Schulnoten,Zensuren
+939,boshafte Sprüche machen,Sticheln
+940,Blumensträuße,Bouquets
+941,"Streit, Zank",Zwietracht
+942,Gruppe im Parlament,Fraktion
+943,Körnerfrüchte,Getreide
+944,"wirklich, vorhanden",existent
+945,Einrichtung für Audioaufnahmen,Tonstudio
+946,Stadt in Südengland,Salisbury
+947,monatlicher Mindestbeitrag,Grundgebuehr
+948,in Fäulnis übergehen,verwesen
+949,"Wegzehrung, Verpflegung",Proviant
+950,Geräte- oder Bodensportlerin,Turnerin
+951,Schmuckstück für die Hand,Fingerring
+952,wärmendes Kleidungsstück,Pelzmantel
+953,"beseitigen, z. B. gefährlicher Abfall",entsorgen
+954,"amtlich, beglaubigt, verbürgt",offiziell
+955,Art von Schauschrank,Glasvitrine
+956,Lohn- oder Gehaltsempfänger,Arbeitnehmer
+957,"erbärmlich, deprimierend schlecht",trostlos
+958,"Kraftaufwand, Strapaze",Anstrengung
+959,Ständer für Schneidewerkzeuge (Küche),Messerblock
+960,"Balkan-Gebäck, Kuchen",Gibanica
+961,ugs. stark beschädigt,ramponiert
+962,"höher gelegen, über",oberhalb
+963,Teil der Rostocker Heide,Schnatermann
+964,Himmelsbedeckung,Bewoelkung
+965,"ruhig, langsam",gemaechlich
+966,Reklamespruch,Werbeslogan
+967,Produktionsstätte,Fabrikhalle
+968,"Trödelware, Zeug",Geruempel
+969,Zierpflanze,Bartnelke
+970,"Bittschrift, Eingabe",Petition
+971,nach nichts riechend,geruchlos
+972,Anzahl der dt. Bundesländer,sechzehn
+973,ugs. schwere Arbeit,Rackerei
+974,"harte, eintönige Routinearbeit",Plackerei
+975,spitzbübisch,schalkhaft
+976,spitzbübisch,verschmitzt
+977,"anfechtbar, noch nicht geklärt",umstritten
+978,als lästig empfundenes Klingeln,Bimmelei
+979,hist. Oderlandschaft,Schlesien
+980,Hptst. in Südamerika,Brasilia
+981,zylindr. Leuchte mit zäher Flüssigkeit,Lavalampe
+982,"beiläufig, ohne besonderen Nachdruck",nebenbei
+983,"zustimmen, genehmigen",erlauben
+984,Medizinerin eines Fachgebiets,Urologin
+985,Roman von Günter Grass,Hundejahre
+986,"Sühne, Sanktion",Bestrafung
+987,Vorname der Sängerin Mathieu,Mireille
+988,selbstverständl. wiederkehrende Handlung,Gewohnheit
+989,"Fachmann, Experte",Spezialist
+990,finanzielle Hilfe,Zuschuss
+991,Himmelsverfärbung im Westen,Abendrot
+992,"Gebilde, Zusammensetzung",Konstrukt
+993,Double beim Film,Stuntman
+994,"dauerhaft, konstant",bleibend
+995,"eilig, unaufschiebbar",dringend
+996,"ungewandt, ungeschickt",unbeholfen
+997,Öffnung für das Ruder am Schiffsheck,Hennegatt
+998,Utensil für ein Spiel auf Rummelplätzen,Wurfring
+999,Feuchtgebiet im Südosten von Nordamerika,Everglades
+1000,Teil eines Gotteshauses,Kirchturm
+1001,bemittleidenswert,erbaermlich
+1002,Gebrauchsgegenstand im Labor,Glaskolben
+1003,Austausch von Reifen samt Felgen,Radwechsel
+1004,ein Mineral,Flussspat
+1005,Vorrichtung an Kameraobjektiven,Lichtfilter
+1006,gehoben: munter werden,erwachen
+1007,Winterquartier der Igel,Laubhaufen
+1008,"Figur aus ""Vom Winde verweht"" (Vorname)",Scarlett
+1009,dt. Adelsgeschlecht (Hochadel),Ludowinger
+1010,Wanderweg im Thüringer Wald,Rennsteig
+1011,jemandem zu viel zumuten,ueberfordern
+1012,"Nebendarsteller, Statist",Komparse
+1013,Ort für Verabredungen,Treffpunkt
+1014,herzhaftes Laugengebäck,Salzbrezel
+1015,"aus tiefster Seele, herzlich",inniglich
+1016,Gebäck für eine Kaltspeise,Eiswaffel
+1017,gefrorene Süssspeise,Eistorte
+1018,sich irren,taeuschen
+1019,Beschuldigungen,Anklagen
+1020,Beschuldigungen,Vorwuerfe
+1021,"Brille, Bildschirmlupe",Lesehilfe
+1022,Bergsteigen,Alpinismus
+1023,Zwangslage,Bredouille
+1024,die Hygiene betreffend,Sanitaer
+1025,schwimmendes Stück gefrorenes Süßwasser,Eisscholle
+1026,südslawische Sprache,Bulgarisch
+1027,sein Körpergewicht steigern,zunehmen
+1028,"Mediziner, Dermatologe",Hautarzt
+1029,Attribut eines Meeresgottes,Dreizack
+1030,nicht geöffnet,geschlossen
+1031,staunend anerkennender Betrachter,Bewunderer
+1032,Leuchte mit Schirm und Fuß,Stehlampe
+1033,noch nicht geklärt oder entschieden,strittig
+1034,Essen: gehaltvoll,nahrhaft
+1035,"in Obhut nehmen, umsorgen",betreuen
+1036,Frauenberuf im Etagenbereich von Hotels,Hausdame
+1037,Belag für Terrassen,Steinboden
+1038,voller Pusteln,pickelig
+1039,Staat mit Flotte,Seemacht
+1040,MDR-Talkshow,Riverboat
+1041,Beiname der Großstadt Frankfurt,Mainhattan
+1042,den Beruf wechseln,umschulen
+1043,Großbauer,Gutsherr
+1044,Dessert aus einer Getreideart,Reispudding
+1045,Abgabe für die Abfallentsorgung,Muellgebuehr
+1046,"Autorin der ""Pippi Langstrumpf""",Lindgren
+1047,Tropf,Infusion
+1048,"gastronomischer Service, Kellner",Bedienung
+1049,Terminus in einem Spezialgebiet,Fachausdruck
+1050,Identitätsnachweis für ein Haustier,Hundemarke
+1051,Disziplin im Kraftdreikampf,Bankdruecken
+1052,anspruchsloses Tanzvergnügen,Ringelpiez
+1053,starrsinniger Mensch,Dickkopf
+1054,"zu betreten, zugänglich",begehbar
+1055,die Zukunft vorhersagen,hellsehen
+1056,Kinder gleicher Eltern,Geschwister
+1057,Holm eines Steiggerätes,Leiterbaum
+1058,Automat zum Abstempeln von Fahrkarten,Entwerter
+1059,"amerik. Skirennfahrerin, Andrea † (2 W.)",MeadLawrence
+1060,bewegliches Teil im Ruderboot,Rollsitz
+1061,erster Ratenbetrag beim Kauf,Anzahlung
+1062,Bruder z. B. der Oma,Grossonkel
+1063,Platz am Eiffelturm,Marsfeld
+1064,zum selben Zeitpunkt,zugleich
+1065,Epos des Mittelalters,Gudrunlied
+1066,Harry Potters Gegenspieler,Voldemort
+1067,Spirituosenfabrik,Brennerei
+1068,kurzes Sinn- oder Spottgedicht,Epigramm
+1069,Freund der Weisheit,Philaleth
+1070,offen und seiner Sache sicher,rundheraus
+1071,Ergebnis bei der Addition von Beträgen,Gesamtsumme
+1072,höchst unvernünftig und gefährlich,irrsinnig
+1073,Aschenputtel (engl.),Cinderella
+1074,"Ausbesserung, Wiederherstellung",Reparatur
+1075,Kleidungsstück aus Wollgewebe,Strickjacke
+1076,satirischer Bühnenkünstler,Kabarettist
+1077,Befüllen von Hochöfen,Beschickung
+1078,übertrieben umsorgen u. so verweichl.,verzaerteln
+1079,Herrenunterhemd,Leibchen
+1080,"Ausbilderin für Walzer, Tango u. a.",Tanzlehrerin
+1081,"wirkungsvoll, wirksam",effektiv
+1082,Sparte bäuerlicher Erwerbstätigkeit,Viehhaltung
+1083,mit einer Schnur befestigen,anbinden
+1084,Ausserbetriebnahme,Abschaltung
+1085,Affe aus dem südlichen Afrika,Meerkatze
+1086,geschmortes Kernobst,Bratapfel
+1087,historisches Genfer Stadtfest Fête de l',Escalade
+1088,engl. Nachspielzeit,Overtime
+1089,durch Erhitzen keimfrei machen,abkochen
+1090,violettes Gemüse,Aubergine
+1091,Gemeinde im Kanton Uri,Erstfeld
+1092,Hausrindrasse,Simmentaler
+1093,durch K. o. besiegen (Boxen),ausknocken
+1094,Sehenswürdigkeit in Basel,Muenster
+1095,Gebrauchtwarenladen,Brockenhaus
+1096,gefülltes Schnitzel (2 W.),CordonBleu
+1097,Stadt an der Nordsee,Cuxhaven
+1098,Stadt an der Nordsee,Bremerhaven
+1099,weiße Haube auf frischem Zapfbier,Schaumblume
+1100,Benzintyp,Bleifrei
+1101,die um einen Tisch sitzenden,Tafelrunde
+1102,Tödlichkeit,Letalitaet
+1103,Pralinenüberzug,Schokolade
+1104,Kellnerin hinter der Theke,Barkeeperin
+1105,Getränk mit Kohlensäure,Limonade
+1106,Gemeinde am Bodensee,Rorschach
+1107,arbeitend,berufstaetig
+1108,Ragout als Füllung (span.),Salpikon
+1109,"Arzt, Heilkundiger",Mediziner
+1110,Arbeitsgruppe (2 W.),TaskForce
+1111,oriental. Darbietung,Bauchtanz
+1112,"missglückt, fehlgeschlagen",gescheitert
+1113,in der Fantasie ablaufende Vorgänge,Kopfkino
+1114,Vorname der Schauspielerin Kramer (2 W.),AnnKathrin
+1115,großblättrige essbare Pflanze,Rhabarber
+1116,"Kurs, Route",Richtung
+1117,Bereich der Haustechnik (Jargon),Sanitaer
+1118,Kochstelle in einem Camp,Lagerfeuer
+1119,kultur. Horizont (ugs.),Tellerrand
+1120,Beweggrund,Tatmotiv
+1121,"Kanüle, med. Gerät",Hohlnadel
+1122,repräsentieren,vertreten
+1123,scharfes Gemüse,Chilischoten
+1124,Lehrbeauftragte an der Uni,Dozentin
+1125,"Rivale, Widersacher",Gegenspieler
+1126,Geldbetrag auf einem Konto,Guthaben
+1127,"Fingerhut, Arzneipflanze",Digitalis
+1128,anderes Wort für: Projektor,Bildwerfer
+1129,in kleinen Förmchen gebackene Gebäck,Schokomuffin
+1130,bejahend,zustimmend
+1131,opt. Verformung,Verzerrung
+1132,"Gegnerschaft, Kampf um den Vorrang",Rivalitaet
+1133,"gehoben: in Wirklichkeit, tatsächlich",realiter
+1134,"sich schämen, gehemmt sein",genieren
+1135,"uneinsichtig, unbelehrbar, engstirnig",borniert
+1136,"schräg, quer",diagonal
+1137,"Bedarf haben, brauchen",benoetigen
+1138,Formation eines Sportteams,Aufstellung
+1139,"Lehre v. d. Methoden, Probleme zu lösen",Heuristik
+1140,"Kissen, zusätzlich zum Kopfkissen",Nackenrolle
+1141,mehr Plätze reservieren als vorhanden,ueberbuchen
+1142,Schleif- und Poliermittel,Bimsstein
+1143,"linkisch, steif und ungeschickt",hoelzern
+1144,Möglichkeit zur persönl. Entfaltung,Freiraum
+1145,Soldat der UN-Friedenstruppe,Blauhelm
+1146,kleiner Rundbau,Pavillon
+1147,"ugs. sehr vergnügt, lustig, ausgelassen",mopsfidel
+1148,Stadt in Südafghanistan,Kandahar
+1149,"beklommen, leicht betäubt",benommen
+1150,unbedingt gehorchen,parieren
+1151,Ankunft nach langer Reise,Rueckkehr
+1152,dt. Weinbaugebiet,Rheinhessen
+1153,"Planer, Gestalter",Organisator
+1154,altägypt. Bilderschrift,Hieroglyphen
+1155,"kurzer, geistvoller Spruch",Aphorismus
+1156,"Talar, Robe",Amtstracht
+1157,starke Gebrauchsspuren aufweisend,abgenutzt
+1158,eine Fläche mit Pflanzen versehen,begruenen
+1159,Flüssigkeit: in winzigen Mengen,tropfenweise
+1160,Lebensabschnitt eines Menschen,Kindheit
+1161,nicht essbares Waldgewächs,Giftpilz
+1162,Kurs für Paare mit Kind,Elternschule
+1163,z. B. das Spaceshuttle,Raumfaehre
+1164,Singvogel mit Gabelschwanz,Mehlschwalbe
+1165,"zu Beginn, einleitend",eingangs
+1166,Weinlese,Traubenernte
+1167,alter Name von Sizilien,Thrinakia
+1168,Zahlensymbolik,Numerologie
+1169,Rabenvögel,Nebelkraehen
+1170,franz. Modeschöpfer (Jean-Paul),Gaultier
+1171,Leibgardist i. Tower z. London scherzh.,Beefeater
+1172,Gewässer südöstlich des Feldbergs,Schluchsee
+1173,Ableger eines Tumors,Metastase
+1174,Schaufensterwaren,Auslagen
+1175,"abwertend: feige, furchtsam",memmenhaft
+1176,"fordern, verlangen",heischen
+1177,"breit und kräftig, untersetzt",gedrungen
+1178,Restaurant (Fleischgerichte),Steakhaus
+1179,Kleidungsstück für Pferdesportler,Reitjackett
+1180,Drahtknäuel als Schleifmittel,Stahlwolle
+1181,Architektur: verbindendes Element,Schwibbogen
+1182,Anzahl der benötigten Stunden,Zeitaufwand
+1183,"gehoben: absurd, unsinnig",aberwitzig
+1184,Behältnis für eine Violine,Geigenkasten
+1185,Teil einer Stadtmauer,Wehrgang
+1186,mäkeliger Esser,Suppenkasper
+1187,"Grasfläche, speziell für Haustiere",Hundewiese
+1188,Einfühlungsvermögen (Psych.),Empathie
+1189,Gewürzpflanze v. allem in d. ital. Küche,Basilikum
+1190,Platz des Beschuldigten vor Gericht,Anklagebank
+1191,erlebnishungriger Mensch,Abenteurer
+1192,eingeschränkte Augenfunktion,Sehschwaeche
+1193,alle Sportpferde eines Besitzers,Rennstall
+1194,lateinamerik. Maisfladenbrot,Tortilla
+1195,"behäbig, langsam",gemaechlich
+1196,zweisitziges offenes Auto,Roadster
+1197,"betrübt, frustriert",geknickt
+1198,Boxen: Aufwärtshaken (engl.),Uppercut
+1199,letzter Termin vor der Premiere,Generalprobe
+1200,"naiv, albern",kindisch
+1201,sauber machen,reinigen
+1202,"bezahlen, würdigen",honorieren
+1203,erster Abschnitt eines Wettbewerbs,Vorrunde
+1204,niedrige Boxklasse,Federgewicht
+1205,vorsätzlich,willentlich
+1206,regelmäßig alle sieben Tage,woechentlich
+1207,"erstklassig, auserlesen, vorzüglich",exquisit
+1208,aufwendiges privates Schiff,Luxusjacht
+1209,"bewerten, einschätzen, Stellung beziehen",urteilen
+1210,Funktionstüchtigkeit des Auges,Sehkraft
+1211,Westeuropäerin,Franzoesin
+1212,bestimmte Schiedsstelle,Sportgericht
+1213,"neuartig, einfallsreich",innovativ
+1214,"Kurs, Route, Trend, Tendenz",Richtung
+1215,Herstellung von Skulpturen,Bildhauerei
+1216,ugs.: wertloses Zeug,Firlefanz
+1217,"Brillenersatz, Kontaktlinsen",Haftschalen
+1218,überlieferter Sinnspruch zum Wetter,Bauernregel
+1219,"maßregeln, belangen, ahnden",bestrafen
+1220,die Geldmittel betreffend,pekuniaer
+1221,heimischer Laubbaum mit Kapselfrüchten,Rosskastanie
+1222,iron. Bez. für einen sittsamen Menschen,Tugendbold
+1223,Blechkuchen aus Rührteig mit Kirschen,Donauwelle
+1224,abziehbare Entwurfsblätter der Maler,Skizzenblock
+1225,"z. B. Tenor, Alt oder Sopran",Stimmlage
+1226,franz. Weichkkäse,Reblochon
+1227,sorbische Organisation,Domowina
+1228,"Schenkung, Stiftung",Dotation
+1229,Höhenunterschied der Gezeiten,Tidenhub
+1230,dt. Filmkomödie: Chantal im ...,Maerchenland
+1231,"überdies, außerdem",obendrein
+1232,abweichend,nonkonform
+1233,"Zutat zum Kochen, Braten und Backen",Kokosfett
+1234,Formular für eine Zahlenwette,Lottoschein
+1235,Anführer einer Herde,Leittier
+1236,besonders populäres Mannequin,Topmodel
+1237,Wintersportart mit Pferd oder Motorrad,Skijoering
+1238,Prüfung vor einer Einstellung,Eignungstest
+1239,meterolog. Begriff,Windstaerke
+1240,"anders auslegen, neu interpretieren",umdeuten
+1241,alte dt. Tanzform,Allemande
+1242,"Nagetier, Uferschädling",Bisamratte
+1243,"grazil, feingliedrig",zierlich
+1244,schweiz. Region (Berner ...),Oberland
+1245,Gefäss für Schmiermittel,Oelkanne
+1246,Wärmequelle im Biergarten,Heizpilz
+1247,"Steuerband, Zollband",Banderole
+1248,ugs. organisierte Busreise,Kaffeefahrt
+1249,Spielzeug zum Hineinblasen,Pusterohr
+1250,"Benachteiligung, Behinderung",Handycap
+1251,Art von Süßigkeit,Weingummi
+1252,Obstbrand aus einer Steinobstsorte,Kirschwasser
+1253,Sammelordner für lose Blätter,Ringbuch
+1254,dekorative Leuchte,Lavalampe
+1255,Streitkräfte vermindern,abruesten
+1256,Portionierung,Rationierung
+1257,neutrales Getränk zur Mahlzeit,Tafelwasser
+1258,Wohngeld mit regelmäßiger Erhöhung,Staffelmiete
+1259,etwas in konträrer Position,Gegenpol
+1260,leichte Unterhaltung,Geplauder
+1261,südlichster Ort in Istrien,Premantura
+1262,Gewässer im Alpenvorland (Ba.-Wü.),Federsee
+1263,ohne Zurückhaltung,hemmungslos
+1264,kalorienreiches Nahrungsmittel (ugs.),Dickmacher
+1265,"Geltung, Wichtigkeit",Bedeutung
+1266,z. B. eine Aktie oder ein Pfandbrief,Wertpapier
+1267,Elternvertretung,Elternbeirat
+1268,"gesetzwidrig, illegal",strafbar
+1269,allgemein geschätzt,anerkannt
+1270,Tessiner Rotwein,Nostrano
+1271,Braunalgenart,Blasentang
+1272,Teil eines Thermostats,Bimetall
+1273,unbenutzt seit Herstellung,fabrikneu
+1274,in positiver Weise bestärken,ermutigen
+1275,Arbeitsraum eines Handwerkers,Werkstatt
+1276,"Gönner, Mäzen, Förderer, Geldgeber",Wohltaeter
+1277,ugs. grob zurechtweisen,rueffeln
+1278,"großzügig, freigebig",spendabel
+1279,"kindisch, unreif",infantil
+1280,Sport: Anstrengungen zum Gleichstand,Aufholjagd
+1281,Vergnügungsgelände,Freizeitpark
+1282,Beruf,Broterwerb
+1283,"Vagabund, Stromer",Rumtreiber
+1284,festliche Robe,Abendkleid
+1285,duftendes Wasser zum Entspannen,Aromabad
+1286,Randstickerei,Langette
+1287,"paradiesisch, himmlisch (gehoben)",elysisch
+1288,Ausweg,Notluege
+1289,Ausweg,Hintertuer
+1290,Sensibilität im Umgang,Taktgefuehl
+1291,Motorradrennen im Gelände,Motocross
+1292,dreimaliger Torerfolg (Sport),Hattrick
+1293,"Privileg, Vergünstigung",Vorrecht
+1294,Art von Fehlbildung (med.),Senkfuss
+1295,weibl. Adelstitel,Freifrau
+1296,die Zeitungen von heute,Tagespresse
+1297,rauschhafte Gewinnerstimmung,Siegestaumel
+1298,Ziergewächs für das Zimmer,Topfpflanze
+1299,Klebestreifen für Elektriker,Isolierband
+1300,vorherrschend,dominierend
+1301,"Pose, Haltung",Stellung
+1302,Durchsichtigkeit,Transparenz
+1303,Flachsprodukt,Leinsamen
+1304,Vorname des Schauspielers Tramitz,Christian
+1305,"ital. Perl-, Schaum- oder Weißwein",Prosecco
+1306,Gewächs mit nektarinenähnlichen Früchten,Pfirsichbaum
+1307,vermeintl. Kennzeichen für Wohlhabenheit,Statussymbol
+1308,mit d. Fingerspitzen vorsichtig berühren,betasten
+1309,US-Weltraumfahrer,Astronaut
+1310,ein Durchgang beim Ratespiel,Quizrunde
+1311,männl. Wasservogel,Enterich
+1312,"erschütternd, ergreifend",tragisch
+1313,Roman von Louis Stevenson: Die ...,Schatzinsel
+1314,Kinderroman von Kästner: ... und Anton,Puenktchen
+1315,"naiv, unerfahren",unbedarft
+1316,Kernobstgewächs,Birnbaum
+1317,"genügend, hinlänglich",ausreichend
+1318,materielle Hilfe benötigend,beduerftig
+1319,Variete- und Zirkuskunst,Artistik
+1320,Großstadt an der Leine,Hannover
+1321,einzelnes Stückchen von Eisniederschlag,Hagelkorn
+1322,"kurzer Schlaf, meist am Tag",Nickerchen
+1323,Behältnis bei Wohnungswechsel,Umzugskarton
+1324,Aufgaben auf andere übertragen,delegieren
+1325,genaue Einstellung (z. B. einer Waage),Justierung
+1326,mit nackter Brust (bei Frauen),barbusig
+1327,Sitzmöbel am Meer,Strandkorb
+1328,freundlich gesonnen,wohlwollend
+1329,Rettungseinrichtung an der Autobahn,Notrufsaeule
+1330,südkaliforn. Stadt (2 W.),SanDiego
+1331,Seite im rechtwinkligen Dreieck,Hypotenuse
+1332,literarische Darbietungen,Lesungen
+1333,Gemeinde in Schleswig-Holstein,Aasbuettel
+1334,absichtlich dummes Zeug reden,bloedeln
+1335,Schäferspiel mit Chören,Pastorale
+1336,Steinfrucht,Suesskirsche
+1337,Staat in Osteuropa und Nordasien,Russland
+1338,veralt. Detailhändlerin,Kraemerin
+1339,"geschmacklos, fad",ungewuerzt
+1340,sagenhaftes Goldland,Eldorado
+1341,"ehrgeizig, fleißig, ambitioniert",strebsam
+1342,Verzweigung in Bäumen,Astgabel
+1343,Auto mit geringem Hubraum,Kleinwagen
+1344,"horten, sammeln",anhaeufen
+1345,in Brühe langsam garen,schmoren
+1346,Bez. für Dionysos oder Bacchus,Weingott
+1347,"stark vermindern, verringern",dezimieren
+1348,Stadt in Frankreich,Aigurande
+1349,feierlicher Veranstaltungsraum,Festsaal
+1350,Sitzmöbel mit Rädern für Kranke,Rollstuhl
+1351,kleine Säule am Geländer,Baluster
+1352,Vorname des Schauspielers Lambert,Christopher
+1353,Lehrjahre sind keine ...,Herrenjahre
+1354,Stromtankstelle,Ladesaeule
+1355,"beredt, wortreich (gehoben)",eloquent
+1356,allmählicher Verlust des Kopfbewuchses,Haarausfall
+1357,Stadt in Mittelengland,Nottingham
+1358,Änderung der Meinung,Sinneswandel
+1359,kleiner Part auf Bühnen,Nebenrolle
+1360,großes Aufsehen erregend,spektakulaer
+1361,beleibt und schwerfällig,behaebig
+1362,dt. Olympiasieger am Reck,Hambuechen
+1363,Ferienort in Spanien,Benidorm
+1364,anatomisch zerlegen,sezieren
+1365,größte Stadt von Marokko,Casablanca
+1366,altmexikan. Volk,Tolteken
+1367,körperlich schwer arbeiten (salopp),malochen
+1368,Beruf in zool. Gärten,Tierpfleger
+1369,Streit suchen,staenkern
+1370,größter See der Niederlande,Ijsselmeer
+1371,radioaktives chem. Element,Nobelium
+1372,trichterförmige Waffel für Gefrorenes,Eistuete
+1373,"ohne Pause, ohne Halt",nonstopp
+1374,salopp: körperlich schwer arbeiten,malochen
+1375,Umfriedung aus Stachelpflanzen,Dornenhecke
+1376,Bauteil zur Dachentwässerung,Regenrinne
+1377,ital. Vorspeisen,antipasti
+1378,Form der Weiterbildung,Fernstudium
+1379,Geld für elternlose Kinder,Waisenrente
+1380,"direkt, offen",unverbluemt
+1381,Gekonntes vergessen,verlernen
+1382,Stollenzutat,Orangeat
+1383,Norddeutscher,Hamburger
+1384,unbewegtes Gesicht,Pokerface
+1385,Vorgang absichtlicher Beschädigung,Sabotage
+1386,launenhaft,wankelmuetig
+1387,Volk und Staat Nordeuropas,Schweden
+1388,Entnahme einer Absonderung,Abstrich
+1389,dt. Weinbaugebiet,Rheingau
+1390,bayr. Fernsehkoch (Alfons),Schuhbeck
+1391,Kurzurlaub ohne Übernachtung,Tagesreise
+1392,einheim. Schlange,Ringelnatter
+1393,Südwesteuropäerin,Spanierin
+1394,Rostocker Stadtteil,Warnemuende
+1395,Gerät zur Erzeugung von Schwingungen,Oszillator
+1396,redliches Handeln,Lauterkeit
+1397,Behälter für eine Würzflüssigkeit,Essigflasche
+1398,Aufführung eines Musikstücks,Wiedergabe
+1399,Hornplatte an einem Glied der Hand,Daumennagel
+1400,früher: Behältnis für Arbeitsentgelt,Lohntuete
+1401,Areal für Hausbau oder Landwirtschaft,Nutzflaeche
+1402,Gesamtheit der Fahrzeuge einer Firma,Wagenpark
+1403,stummes Gebärdenspiel,Pantomime
+1404,Grünfläche vor dem Haus,Vorgarten
+1405,Ort am Ägerisee,Morgarten
+1406,starkes Schmerzmittel,Morphium
+1407,"Brotbelag, Fleischware",Zungenwurst
+1408,eines Amtes entheben,suspendieren
+1409,"passend, tauglich, verwendbar",geeignet
+1410,"überreden, einwickeln, bezirzen",umgarnen
+1411,behelfsmäßiger Ausweg,Notloesung
+1412,Sprachrohre,Megafone
+1413,Leistungsstärke (Technik),Performance
+1414,nordeurop. Landschaft,Lappland
+1415,kleiner Himmelskörper,Planetoid
+1416,Verringerung von Ausgaben,Einsparung
+1417,Klasse in der Schwerathletik,Federgewicht
+1418,grobes Textilgewebe,Beiderwand
+1419,alte norddt. Münze,Dreiling
+1420,eisenbahntechnische Anlage,Stellwerk
+1421,"weitab, abseits, abgeschieden",entlegen
+1422,"außerordentlich, sehr, besonders",ausnehmend
+1423,norddt. Gebiet,Holstein
+1424,"einfallslos, unkreativ",ideenarm
+1425,leitender Krankenhausmediziner,Chefarzt
+1426,"Erfolgloser, Gescheiterter",Versager
+1427,Kardinalsversammlung für die Papstwahl,Konklave
+1428,amtlich bestätigt und gestempelt,beglaubigt
+1429,bürgerl. Name von Tony Curtis (Bernard),Schwartz
+1430,"Kondolenz, Beileid",Teilnahme
+1431,neuseel. Großstadt,Auckland
+1432,Landschaft in Nordrhein-Westfalen,Ruhrgebiet
+1433,"einfallsreich, ideenreich",erfinderisch
+1434,mehrere zusammengehörende Eilande,Inselgruppe
+1435,Gasthaus einer ländlichen Gemeinde,Dorfschenke
+1436,industrieller Grundstoff,Chemikalie
+1437,jap. Bildrolle,Kakemono
+1438,griesgrämig und kleinlich kritisieren,noergeln
+1439,lange nachdenken,gruebeln
+1440,"Kochnische, sehr kleine Küche",Kitchenette
+1441,"fast, beinahe",annaehernd
+1442,Grosslibelle,Segellibelle
+1443,Grosslibelle,Edellibelle
+1444,Wasserschloss nahe Dresden,Moritzburg
+1445,"Unannehmlichkeit, unnötiger Ärger",Schererei
+1446,"anordnen, bestimmen",befehlen
+1447,Turngerät mit zwei Holmen,Stufenbarren
+1448,"Figur bei den Brüdern Grimm, König ...",Drosselbart
+1449,familiäre Geborgenheit,Nestwaerme
+1450,"unbedarft, naiv",einfaeltig
+1451,ital. Kaffeegetränk,Cappuccino
+1452,Zuflucht für Schiffe,Nothafen
+1453,Konservierungsmittel,Essigsaeure
+1454,letzte Abfallstätte,Endlager
+1455,ruhmreich,triumphal
+1456,Feuerschutzmaßnahme,Brandwache
+1457,größeres Hohlmaß,Hektoliter
+1458,Strasse am Ortsrand,Tangente
+1459,einfaches Wasserfahrzeug,Fellboot
+1460,"ugs. geziert, eigen",etepetete
+1461,"etwas wagen, sich etwas trauen",riskieren
+1462,Zeichen der Unterwerfung,Kniefall
+1463,die Zukunft deuten,wahrsagen
+1464,natürlicher Prozess im Laufe des Lebens,Alterung
+1465,z. B. Ebonit,Hartgummi
+1466,Haus aus Fertigteilen,Plattenbau
+1467,Firma auflösen,liquidieren
+1468,kleinlicher Nörgler,Kritikaster
+1469,nicht leicht zerbrechlich,bruchfest
+1470,eine Kaltwasserkur machen,kneippen
+1471,Gefängnisraum für nur eine Person,Einzelzelle
+1472,Gebilde auf dem Erdtrabanten,Mondkrater
+1473,die Weltanschauung betreffend,ideologisch
+1474,sehr altes schriftliches Dokument,Tontafel
+1475,ugs. kleiner unbedeutender Ort,Posemuckel
+1476,Schaumgebäck mit Schlagrahm,Sahnebaiser
+1477,Inseln im Pazifik,Marianen
+1478,Jagd mit abgerichteten Greifvögeln,Falknerei
+1479,Kabine auf Baustellen,Bauwagen
+1480,"lehren, Kenntnisse vermitteln",unterrichten
+1481,infrage stellen,bezweifeln
+1482,frühe Gesundheitsmaßnahmen,Vorsorge
+1483,weibl. Mittelmeerinselbewohnerin,Zypriotin
+1484,Verwandter mit Nachlass,Erbonkel
+1485,Anbaufläche für Obst und Gemüse,Nutzgarten
+1486,kleines Schienenfahrzeug,Draisine
+1487,Beruf im Handwerk,Bodenleger
+1488,Zufluss der Dnjepr,Beresina
+1489,Gruppe chem. Elemente,Edelgase
+1490,Binnenseeinsel im Chiemsee,Fraueninsel
+1491,Hptst. Sardiniens,Cagliari
+1492,geachtetes Fachbuch zu einem Thema,Standardwerk
+1493,zugeteilte Essensmenge für 24 Stunden,Tagesration
+1494,"Straße, die am Rand e. Ortes vorbeiführt",Tangente
+1495,Strom aus dem Himalaya,Brahmaputra
+1496,ohne Absicht,ungeplant
+1497,ehrenamtlicher Gerichtsbeisitzender,Schoeffe
+1498,Vergütung für langjährige Dienste,Treuepraemie
+1499,Partei ergreifen,plaedieren
+1500,Flughafenfilm von Steven Spielberg,Terminal
+1501,"Degeneration, Verfall, Ruin",Niedergang
+1502,Figur bei Th. Storm (Der kleine ...),Haewelmann
+1503,b. Einzug ins Hotel Formulare ausfüllen,einchecken
+1504,zum Schutz in Papier einschlagen,einwickeln
+1505,von einer Jury Ausgezeichneter,Preistraeger
+1506,opernartiges Werk,Oratorium
+1507,süßes Feingebäck,Sahnetorte
+1508,"sparsam, wirtschaftlich, effizient",oekonomisch
+1509,gegen Entgelt zur Nutzung überlassen,vermieten
+1510,Stadt auf Usedom (dt. Name),Swinemuende
+1511,Gewässer im Kt. OW,Lungerersee
+1512,"einen Künstler buchen, beauftragen",engagieren
+1513,kleine Gaststätte,Cafeteria
+1514,einen Gast umsorgen,bedienen
+1515,transatlantisch,ueberseeisch
+1516,"Linie, z. B. im Gesicht",Hautfalte
+1517,jemandem den Zutritt verweigern,aussperren
+1518,"boshaft-spöttische Anspielung, Bemerkung",Stichelei
+1519,"Behutsamkeit, Milde",Sanftheit
+1520,Heldenkreis um König Artus,Tafelrunde
+1521,"Anruf, Ferngespräch",Telefonat
+1522,"unangenehm, beschämend",peinlich
+1523,Neuenburger Rosinenbrot,Taillaule
+1524,Stadt in Frankreich,Achicourt
+1525,"gruselig, schaurig, nicht geheuer",unheimlich
+1526,"salopp: kleine, unbedeutende Zeitung",Kaeseblatt
+1527,Stadt in Frankreich,Abbeville
+1528,"unterstützen, gutheissen",supporten
+1529,flacher Nordseeküstenstreifen,Wattenmeer
+1530,Gruß zum Abschied,Lebewohl
+1531,Außenbordtreppe (Schiff),Fallreep
+1532,"ruhig, erfahren",abgeklaert
+1533,kleines Gewässer am Albis,Tuerlersee
+1534,gefülltes innerschweiz. Gebäck,Rigibock
+1535,ideales Urlaubseiland,Trauminsel
+1536,Würzsoße für Salate,Dressing
+1537,1. Punkt nach dem Einstand beim Tennis,Advantage
+1538,Hahnenschrei,Kikeriki
+1539,"wie angewurzelt, unbeweglich",erstarrt
+1540,entscheidendes Tor,Siegtreffer
+1541,"arrogant, überheblich",anmassend
+1542,Gesichtspartie mit Fettgewebe,Doppelkinn
+1543,bestimmte Dienstzeit,Buerostunden
+1544,Kleidungsstück für nasses Wetter,Regenjacke
+1545,"nicht Samstag, nicht Sonntag",Wochentag
+1546,ugs. glatt vonstattengehen,flutschen
+1547,Haushaltsutensil,Zapfenzieher
+1548,schmaler Gebirgsweg,Saumpfad
+1549,Edelmetallmünze,Golddukaten
+1550,Leiter eines Vereins (ugs.),Klubchef
+1551,schnelle Pferdegangart,Linksgalopp
+1552,ausgebildetes Suchtier im Gebirge,Lawinenhund
+1553,Meditationsinstrument,Klangschale
+1554,"immergrüner Strauch, Gewürz",Rosmarin
+1555,als Lichtquelle Helligkeit verbreiten,leuchten
+1556,Warenkaufwert zu einem Zeitpunkt,Tagespreis
+1557,"Aufrichtigkeit, Wahrheitsliebe",Ehrlichkeit
+1558,Zeitschrift mit Denksportaufgaben,Raetselheft
+1559,sportliche Kraftprobe,Wettkampf
+1560,Herkunftsgemeinde,Heimatort
+1561,"gemeinsam, gleichzeitig",simultan
+1562,schweiz. Bootssport,Wasserfahren
+1563,Innenauskleidung der Brusthöhle,Rippenfell
+1564,"Schutzbau, Bastion",Bollwerk
+1565,Flugzeugführer,Jetpilot
+1566,Utensil im Auto,Warnweste
+1567,früheres Überlandfahrzeug,Postkutsche
+1568,Teilgebiet der Medizin,Onkologie
+1569,"überlegt, vernünftig",rational
+1570,leuchtende Farbe des Himmels,Azurblau
+1571,"Ermächtigung, Vollmacht",Autorisation
+1572,Zahlungsmittel eines Landes,Waehrung
+1573,"spöttisches, boshaftes Gerede, Klatsch",Hechelei
+1574,"Verpackungs-, Isoliermaterial",Alufolie
+1575,ins Gedächtnis zurückrufen,erinnern
+1576,"vereinsamt, allein",isoliert
+1577,jurist. Begriff,Erblasser
+1578,plötzl. Verschlechterung,Rueckschlag
+1579,nordamerik. Streitaxt,Tomahawk
+1580,Vorführweg bei Modenschauen,Laufsteg
+1581,bemüht,bestrebt
+1582,Geräusch von welkem Laub,Rascheln
+1583,"Streit, Plänkelei",Scharmuetzel
+1584,Tafelgefäß,Teekanne
+1585,Skisportart,Langlauf
+1586,Blütenstand der Weide,Kaetzchen
+1587,geistesabwesend,entrueckt
+1588,Begrenzung eines Fußweges,Bordstein
+1589,Spezialbegriff,Fachausdruck
+1590,Neujahr,Jahresanfang
+1591,Roll- und Eiskunstlauffigur,Rittberger
+1592,ehem. Name von New York (Neu-...),Amsterdam
+1593,"freigebig, grosszügig",generoes
+1594,Käse aus Sumiswald,Nonnenstolz
+1595,Mehlspeise (süddt.),Spaetzle
+1596,"Fieber-, Rauschzustand",Delirium
+1597,Altersversorgung der Beamten,Ruhegehalt
+1598,"Gegenspieler, Widersacher",Antagonist
+1599,deutlich zu merken,spuerbar
+1600,Respektstreffer im Ballsport,Ehrentor
+1601,Gewürzbrot der Leventina,Spampezie
+1602,"unfein, vulgär",ordinaer
+1603,Ablagebrett im Schrank,Einlegeboden
+1604,"Helfer, ""Mädchen"" für alles",Faktotum
+1605,sehr heller Farbton,Blassblau
+1606,"Autor, Verfasser",Schreiber
+1607,Tessiner Brotkuchen (3 W.),TortaDiPane
+1608,Trinkröhrchen (Mate Tee),Bombilla
+1609,"aus der Mode, antiquiert",veraltet
+1610,Liliengewächs,Feuerlilie
+1611,alte Grußform,Handkuss
+1612,ehem. dt. Fußballer (Paul),Breitner
+1613,ital. Nudelsorte,Rigatoni
+1614,"bürgerlich, angepasst",etabliert
+1615,Hühnervogel mit blaugrauem Gefieder,Perlhuhn
+1616,"Landschafts-, Bühnenbild",Szenerie
+1617,Sightseeingtour,Staedtereise
+1618,"leichte, mühelose Tätigkeit",Spielerei
+1619,glorifizieren,verklaeren
+1620,beschönigen,verklaeren
+1621,jemandem ein Organ implantieren,einpflanzen
+1622,Mangel an Unterkünften,Wohnungsnot
+1623,spezialisierter Mediziner,Roentgenarzt
+1624,"bestimmend, beherrschend",dominant
+1625,Einrichtungsgegenstände,Mobiliar
+1626,"Zählung der Jahre, Chronologie",Zeitrechnung
+1627,opt. Zeichen im Straßenverkehr,Lichtsignal
+1628,bunte Einlage im Malstift,Farbmine
+1629,Scheingesang zum Tonband,Playback
+1630,jemandem etwas aufschwatzen,andrehen
+1631,"Urheber, Anstifter",Initiator
+1632,etwas Unübertreffbares,Nonplusultra
+1633,Klebstoff für Holz,Tischlerleim
+1634,"gründen, einrichten",etablieren
+1635,Bienenart,Erdhummel
+1636,flüssige Pflanzenfettsorte,Olivenoel
+1637,den Boden bearbeiten,umgraben
+1638,"Situation, Tatbestand",Sachlage
+1639,transparentes Model zum Backen,Glasform
+1640,verstecktes Mikrofon,Abhoergeraet
+1641,"Stecker, Creolen",Ohrringe
+1642,"irreal, irrig",illusorisch
+1643,Getreidespeicher,Kornsilo
+1644,Getränkebehälter,Bierdose
+1645,Teil einer Buchreihe,Einzelband
+1646,asiat. Speisepilz,Shiitake
+1647,bestimmtes Eintopfgericht,Erbsensuppe
+1648,horizontale Linie,Waagrechte
+1649,"Alpenpflanze, Beifussart",Edelraute
+1650,"Fügsamkeit, Gehorsam",Unterordnung
+1651,Abstand zwischen zwei Tönen,Intervall
+1652,Hohlorgan der Wirbeltiere,Gallenblase
+1653,fertigbringen,hinkriegen
+1654,zweimastiges Segelboot,Marinekutter
+1655,dt. Name Bratislavas,Pressburg
+1656,nicht eingeschriebene Studentin,Gasthoererin
+1657,"Künstler, der Bücher bebildert",Illustrator
+1658,gekonntes Arrangieren von Stoffen,Drapierung
+1659,Schnitt für ein Abendkleid,rueckenfrei
+1660,"Beaufsichtigung, Kontrolle",Ueberwachung
+1661,Spinnentier mit langen Beinen,Weberknecht
+1662,"überlegen, sich den Kopf zerbrechen",nachdenken
+1663,Mittel zum Dekolorieren der Wäsche,Entfaerber
+1664,eingedicktes Fleisch einer Gartenfrucht,Tomatenmark
+1665,Gebiet e. Preisstufe,Tarifzone
+1666,"vorlaut, keck",naseweis
+1667,"sichern, stärken",festigen
+1668,"Vorspiegelung, Trug",Blendwerk
+1669,Büro in einer Behörde,Amtszimmer
+1670,bekannte Käsesorte,Tilsiter
+1671,"Vergnügen, unterhaltsamer Zeitvertreib",Amuesement
+1672,Kaltspeise aus roten Gartenfrüchten,Tomatensalat
+1673,Ausstattung der Wohnung,Einrichtung
+1674,kurzer Erholungsschlaf,Powernap
+1675,ind. Inselgruppe,Nikobaren
+1676,"Geleitwort, Vorbemerkung",Einfuehrung
+1677,gerade aufsteigender Qualm,Rauchsaeule
+1678,"zähes Brathähnchen (scherzhaft, ugs.)",Gummiadler
+1679,Gewährung einer Aussagemöglichkeit,Anhoerung
+1680,Flachland knapp über dem Meeresspiegel,Tiefebene
+1681,Experte in der Pferdebranche,Reitlehrer
+1682,spezielle Kerze zum Warmhalten,Teelicht
+1683,"Gemüse: nicht welk, direkt vom Feld",erntefrisch
+1684,Koch- und Backzutat aus Kolbenfrüchten,Maisstaerke
+1685,"unter die Arme greifen, helfen",beistehen
+1686,Kreislaufversagen (niedrige Temperatur),Kaelteschock
+1687,im Sommer genutztes Bergbauernhaus,Almhuette
+1688,sehr schwere Bürde,Zentnerlast
+1689,alpines Wintersportgerät (2 W.),CarvingSki
+1690,franz. weibl. Vorname,Antoinette
+1691,geschl. PC-Vernetzung,Intranet
+1692,Handarbeitsutensilien,Stricknadeln
+1693,ehrenamtlich,unbezahlt
+1694,"beinahe, annähernd",ungefaehr
+1695,Sprache in Südeuropa,Italienisch
+1696,Reise mit dem Zug,Bahnfahrt
+1697,farbenprächtiges kleines Flugtier,Eisvogel
+1698,durch ein Sieb giessen,abseihen
+1699,Gewebeausrüstung,Appretur
+1700,"Allerlei, Verschiedenes",Diverses
+1701,Make-up für die Augen,Eyeliner
+1702,alkohol. Getränk,Exportbier
+1703,Schienenverkehrsmittel auf Eilanden,Inselbahn
+1704,"klug, verständig, gescheit",intelligent
+1705,länger anhaltender Effekt,Nachwirkung
+1706,elektrisches Kabel,Stromleitung
+1707,"seitwärts strecken, grätschen",spreizen
+1708,"Folge, Konsequenz",Auswirkung
+1709,"umschichtig, alternierend",abwechselnd
+1710,Sumpfgebiet im Süden Floridas,Everglades
+1711,Teigtaschen aus Lateinamerika,Empanadas
+1712,Exkursionen,Lehrfahrten
+1713,"Schutzwall gegen die Brandung, Mole",Hafendamm
+1714,herzloser Blutsverwandter,Rabenvater
+1715,"grünliche Schicht auf Kupfer, Patina",Edelrost
+1716,pfirsichartige Frucht mit glatter Haut,Nektarine
+1717,älteste Kulturstufe der Menschen,Altsteinzeit
+1718,"apart, ästhetisch",ansprechend
+1719,Geschäft für Heimwerkerbedarf,Baumarkt
+1720,"allzu trendiger Mann, Geck",Modenarr
+1721,Behälter für junge Pflanzen,Setzkasten
+1722,halbrundes Schneidegerät,Wiegemesser
+1723,zwölfmonatiger Mutterschaftsurlaub,Babyjahr
+1724,Liederinterpret mit tiefer Stimme,Basssaenger
+1725,"chem. Element, Übergangsmetall",Scandium
+1726,"Aufschneider, Angeber",Wichtigtuer
+1727,Reflektor an der Kfz-Windschutzscheibe,Innenspiegel
+1728,Münzen mit Edelmetallgehalt,Silbergeld
+1729,Teil des Mienenspiels der Augen,Seitenblick
+1730,Sofaauflage aus gegerbter Tierhaut,Lederpolster
+1731,anderes Wort für: Nerv,Reizleitung
+1732,"Förmlichkeit, Äußerlichkeit",Formalie
+1733,"einstig, früher",ehemalig
+1734,stark in Anspruch nehmen,belasten
+1735,kühl werden,erkalten
+1736,Sitz- und Liegemöbel,Ottomane
+1737,Nutzpflanze mit ölhaltigen Samen,Sojabohne
+1738,Segeljacht bestimmter Bauart,Kielboot
+1739,Präsident der FIFA (Gianni),Infantino
+1740,"fähig, in der Lage",imstande
+1741,Stadt in Südfrankreich,Toulouse
+1742,Romanfigur bei Astrid Lindgren,Karlsson
+1743,grosser Besitz,Reichtum
+1744,"Kerosin, Benzin",Treibstoff
+1745,tiefes Mitgefühl,Erbarmen
+1746,hierarich. Einstufungssystem,Rangliste
+1747,rundes bewegliches Turngerät,Rhoenrad
+1748,gedachte Linie längs durch die Erde,Himmelsachse
+1749,"wünschen, erwarten",erhoffen
+1750,"verboten, nicht erlaubt",unzulaessig
+1751,Tür ins Freie bei Gefahr,Notausgang
+1752,Herstellungsbetrieb für Wollstoffe,Tuchfabrik
+1753,Gattin eines Fußballprofis,Spielerfrau
+1754,hinterer Autoteil in bestimmter Form,Stufenheck
+1755,Fremdwort: nicht umkehrbar,irreversibel
+1756,Lebensform des steten Umherziehens,Nomadentum
+1757,"ordentlich, sauber",gepflegt
+1758,Angeber,Grossmaul
+1759,Riegel am Türschloss,Schnapper
+1760,"unglaublich, empörend",unerhoert
+1761,"Gemütsart, Veranlagung",Naturell
+1762,durchsichtig wie geschliffenes Glas,kristallklar
+1763,"unübertroffen, ohne Beispiel",unerreicht
+1764,Drittel eines Schul- oder Studienjahres,Trimester
+1765,"alle Gänge einer Mahlzeit, Menü",Speisenfolge
+1766,Geldschein unserer Währung,Eurobanknote
+1767,Bereich um die Eckfahne beim Fußball,Viertelkreis
+1768,Metropole am Bosporus,Istanbul
+1769,"einfältig, unbedarft",beschraenkt
+1770,scherzhaft: Norddeutscher,Nordlicht
+1771,Dauer des Wasserrückgangs (am Meer),Ebbezeit
+1772,"langes Nachdenken, Tüftelei",Knobelei
+1773,bildlich: in grosser Menge,koerbeweise
+1774,Tabelle der ortsüblichen Wohngelder,Mietspiegel
+1775,"belebend, aufmunternd",anregend
+1776,Kontrolle der Pkw-Emission,Abgastest
+1777,Lernender in derselben Klasse,Schulkamerad
+1778,Verkehrsweg über die Themse in London,Towerbruecke
+1779,zeitl. festgelegte Arbeitsunterbrechung,Mittagspause
+1780,Schleim aus der Lunge entfernen,abhusten
+1781,schriftliche Ergänzungsaufgabe,Lueckentext
+1782,nicht bewiesene Erklärung,Behauptung
+1783,exklusiver Logierbetrieb,Schlosshotel
+1784,"einen Rat ernst nehmen, befolgen",beherzigen
+1785,Gerät für Turner,Sprungkasten
+1786,künstliche Raumbeleuchtung von oben,Deckenlicht
+1787,Servierutensilien für eine Kaltspeise,Salatbesteck
+1788,"ordnen, zerlegen, einteilen",aufgliedern
+1789,ausschweifendes Dasein,Lotterleben
+1790,"Schanzpfahl, Pfahlzaun",Palisade
+1791,"aufsteigen, emporkommen",avancieren
+1792,"veralt. Spass, Vergnügen",Plaesier
+1793,unbedarft,einfaeltig
+1794,"Gravitation, Schwerkraft",Erdanziehung
+1795,ostasiat. Zierpflanze,Hortensie
+1796,Pachthof im Mittelalter,Lehnsgut
+1797,Experiment in künstlicher Umgebung,Laborversuch
+1798,"Angeber, Wichtigtuer",Gernegross
+1799,Angabe zur Stromversorgung,Netzspannung
+1800,Delikatesse vom Geflügel,Gaenseleber
+1801,Stadt in Niedersachsen an der Ilmenau,Lueneburg
+1802,rotbraune Krabbe mit glattem Panzer,Taschenkrebs
+1803,einfache Snackbar auf Rädern,Imbisswagen
+1804,"Genese, Entwicklung",Entstehung
+1805,Verkehrsweg durch den Fuß eines Berges,Basistunnel
+1806,"Ausmaß, Ausdehnung",Dimension
+1807,schick,piekfein
+1808,24 Stunden als Teil einer längeren Tour,Reisetag
+1809,mit Fetzen behängtes Gestell auf Feldern,Scheuche
+1810,nicht belästigt,ungehindert
+1811,"Frischkäse, Weisskäse",Speisequark
+1812,künstl. Wasserstraße zw. zwei Meeren,Seekanal
+1813,Teil eines Oberbekleidungsstücks,Anzughose
+1814,aufsteigender Wasserstrahl,Fontaene
+1815,den Boden entwässern,drainieren
+1816,Tag der Verlegung des Wohnsitzes,Umzugstermin
+1817,Teil einer nikotinhaltigen Pflanze,Tabakblatt
+1818,Spannungserzeuger im Automotor,Zuendspule
+1819,z. B. Besitz von Hunden oder Katzen,Tierhaltung
+1820,Geldstück unserer Währung,Euromuenze
+1821,deutlich zweifarbiger Greifvogel,Gaensegeier
+1822,"altes, wertloses Buch, Schmöker",Scharteke
+1823,Zeichen aus der Wappenkunde,Balkenkreuz
+1824,Teil des Schuhs,Fussbett
+1825,Energiebedarf des ruhenden Menschen,Grundumsatz
+1826,"Zwerg aus ""Gullivers Reisen""",Liliputaner
+1827,kleine Zeitung für die nähere Umgebung,Lokalblatt
+1828,"erreichen, gewinnen",erlangen
+1829,hist. Landschaft an der Nordsee,Flandern
+1830,für das Radio produziertes Musikdrama,Funkoper
+1831,gefrorenes Bergwasser,Gletschereis
+1832,gezielt beeinflussen und lenken,manipulieren
+1833,Kinderhüpfspiel mit einem Strick,Seilspringen
+1834,Dessin bei Strickwaren,Lochmuster
+1835,Teil der Haushaltswäsche,Tischdecke
+1836,meist einheitlich bewachsenes Forststück,Waldbestand
+1837,Begriff im Versicherungswesen,Zeitwert
+1838,Zirkus-Aufführungsort,Rundzelt
+1839,dt. Bezeichnung für Konjunktion,Bindewort
+1840,Erscheinungsvermerk in Zeitungen,Impressum
+1841,"exakt, genau",praezise
+1842,öffentl. Lobrede,Laudatio
+1843,trotzig,verbohrt
+1844,gekochtes Mus aus Hülsenfrüchten,Erbsenbrei
+1845,quengeln,kritisieren
+1846,quengeln,belaemmern
+1847,quengeln,zusetzen
+1848,quengeln,noergeln
+1849,Hannibals Vater,Hamilkar
+1850,Karo (Kartenspiel),Schellen
+1851,langer Stab aus einem schweren Metall,Eisenstange
+1852,Ausstellung eines ärztlichen Rezeptes,Verordnung
+1853,Skigebiet bei Oslo mit Sprungschanze,Holmenkollen
+1854,Animationstruppe b. Sportveranstaltungen,Cheerleader
+1855,Fachfrau für Klima und Wetter,Meteorologin
+1856,bestimmte Regeln weitergeben,tradieren
+1857,Hilfsmittel beim Bügeln,Aermelbrett
+1858,im Frühling blühende Wildpflanze,Huflattich
+1859,"Wiese, Weide",Grasland
+1860,"feste, schützende Umhüllung",Gehaeuse
+1861,sich um die eigene Achse drehen,rotieren
+1862,bewegl. Teil am Zimmereingang,Tuerblatt
+1863,Talsperre im Sauerland,Biggesee
+1864,jemand mit Einkommen,Verdiener
+1865,Textilstreifen,Stoffbahn
+1866,Sternbild,Andromeda
+1867,kleine Pfeffergurke,Cornichon
+1868,"Erstürmung, Eroberung",Einnahme
+1869,"gewinnbringend, lohnend",ertragreich
+1870,"derb, kräftig",handfest
+1871,engl. schimmernd lackiert,metallic
+1872,Singvogel im heimischen Nadelwald,Tannenmeise
+1873,Junge als zeitweiliges Familienmitglied,Pflegesohn
+1874,"amtlich, verbürgt, feierlich, förmlich",offiziell
+1875,Metallstranggeflecht an Zäunen,Stacheldraht
+1876,Passagiere oder Waren an Bord bringen,einschiffen
+1877,festlicher Dienstanzug,Galauniform
+1878,Gebührenaufkleber für Autobahnbenutzung,Mautvignette
+1879,falscher Aufschlag z. B. b. Tischtennis,Netzangabe
+1880,gedanklicher Inhalt z. B. eines Dramas,Ideengehalt
+1881,Suppeneinlage aus Hühnerprodukt,Eierstich
+1882,Geld für etwas zur Verfügung stellen,finanzieren
+1883,"resigniert nachgeben, aufgeben",kapitulieren
+1884,umweltschonende Energiequelle,Erdwaerme
+1885,Beleuchtungsform des Erdtrabanten,Mondphase
+1886,Unterrichtsmedien,Lernmittel
+1887,Altschneefläche,Firnfeld
+1888,"allzu gefühlsbetont, rührselig",sentimental
+1889,durch Reflexion entstandene Helligkeit,Widerschein
+1890,Kleidungsstück der Naturvölker,Lendenschurz
+1891,Art kurzer Bildgeschichte,Comicstrip
+1892,Freund aus demselben Kugelsportverein,Kegelbruder
+1893,Zwischenhändler für bestimmte Getränke,Bierverleger
+1894,Mangel an Notwendigem,Entbehrung
+1895,und so weiter (2 W.),etCetera
+1896,Modelliermasse zum Basteln,Salzteig
+1897,"offen, freiheraus",unumwunden
+1898,"beharrlich, unermüdlich",unentwegt
+1899,"elastische Aufhängung, Pufferung",Federung
+1900,"kleines, nachtaktives Nagetier",Haselmaus
+1901,tragbarer Zeitmesser,Armbanduhr
+1902,freiwillig auf etwas verzichten,entsagen
+1903,Kantenband aus Furnier oder Kunststoff,Umleimer
+1904,Behälter für ein Würzmittel,Salzfass
+1905,ein Formular mit Eintragungen versehen,ausfuellen
+1906,Staubabscheider im Auto,Luftfilter
+1907,Fußbekleidung für Hallensport,Indoorschuh
+1908,Medizinertitel im Krankenhaus,Oberarzt
+1909,Kleidung aus gegerbtem Tierfell,Ledermantel
+1910,zusätzl. Unterricht für Lernschwache,Foerderkurs
+1911,"ungenau, fehlerhaft",inkorrekt
+1912,Stadt am Nordrand der Eifel an der Erft,Euskirchen
+1913,billig Reste aufkaufen,ramschen
+1914,"Elan, Energie",Spannkraft
+1915,Bergübergang an der dt.-österr. Grenze,Achenpass
+1916,größte europ. Scholle,Heilbutt
+1917,Schädling in feuchten Räumen,Schimmelpilz
+1918,Backwerk aus Rührteig,Topfkuchen
+1919,Gebrauchtwarenhandlung,Troedelladen
+1920,Kraftfahrzeugzubehör,Warndreieck
+1921,Maschinen- und Automatenvorbereiter,Einrichter
+1922,Einfuhr von Handelsgütern,Warenimport
+1923,Amateurin in der Küche,Hobbykoechin
+1924,Pässe und Dokumente für Urlaubsfahrten,Reisepapiere
+1925,Sitzplatz für den Sportteambetreuer,Trainerbank
+1926,z. B. ein geschützter alter Baum,Naturdenkmal
+1927,Feldspat als Schmuckstein,Labrador
+1928,"Geruch nach Stall, Dung u. Ä.",Landluft
+1929,Gefängnisflüchtling,Ausbrecher
+1930,seitlicher Teil des Riechorgans,Nasenfluegel
+1931,Wohnwagenart,Reisemobil
+1932,"Ablehnung, Negation",Verneinung
+1933,Unternehmen für Kfz-Vermietungen,Autoverleih
+1934,Vielzahl von zusammengehörigen Eilanden,Inselwelt
+1935,Gesetze zur Gewässernutzung,Wasserrecht
+1936,"ausdrucksvoll, beredt, wortreich (geh.)",eloquent
+1937,rücksichtsloser Eiferer,Fanatiker
+1938,nicht rein,unsauber
+1939,Höfling des Dionysios,Damokles
+1940,Wintersportart,Skeleton
+1941,bauchige Korbflasche,Demijohn
+1942,Zigarren- oder Zigarettenqualm,Tabakrauch
+1943,ital. Nachspeise,Zabaione
+1944,"erstaunlich, unverhofft",ungeahnt
+1945,beharrlich,ausdauernd
+1946,Wintersportfussbekleidung,Skistiefel
+1947,Flecken verursachen,klecksen
+1948,heimliches Gerede,Gemunkel
+1949,roter Farbstoff in Lebensmitteln,Amaranth
+1950,Stätte des Aufwachsens,Elternhaus
+1951,Form der mündlichen Kundeninformation,Durchsage
+1952,Grafik im Wetterbericht,Regenkarte
+1953,"Schwarzseher, Pessimist",Defaetist
+1954,"nicht sicher, dubios",ungewiss
+1955,bei Papier: rechteckig liniert,rautiert
+1956,Laubbaum mit hängenden Zweigen,Trauerweide
+1957,anderes Wort für: Gen,Erbtraeger
+1958,"plötzlicher Gedanke, Idee",Eingebung
+1959,Betrieb zur Rohholzbearbeitung,Saegewerk
+1960,"planmäßige, einheitliche Darstellung",Systematik
+1961,tauchfähiges Kriegsschiff,Unterseeboot
+1962,"Erklärung, Stütze für eine Annahme",Anhaltspunkt
+1963,zu einem späteren Zeitpunkt zustellen,nachliefern
+1964,Teil der Ausgaben für Personal,Lohnkosten
+1965,"mit kurzen, abrupten Bewegungen",ruckweise
+1966,Name vieler Schlösser,Bellevue
+1967,schon ziemlich alt,hochbetagt
+1968,Kfz-Teil,Autotuer
+1969,vom Dienst freistellen,beurlauben
+1970,essenziell,wesentlich
+1971,"ausharren, überstehen, nicht aufgeben",durchhalten
+1972,Gehfläche aus einem Naturmaterial,Holzboden
+1973,"Bedeutung, Inhalt des Daseins",Lebenssinn
+1974,Produktionsort für ein alkohol. Getränk,Bierbrauerei
+1975,"vorhanden sein, bestehen",existieren
+1976,allgemein anerkannte Theorie,Lehrmeinung
+1977,Windleitvorrichtung an Autos,Heckspoiler
+1978,Chinesenviertel in Großstädten,Chinatown
+1979,Anstoßfeld beim Fußball,Mittelkreis
+1980,Gewächs für den Gartenweiher,Teichpflanze
+1981,staatlich geförderte Altersversorgung,Riesterrente
+1982,bestimmtes Handarbeitsprodukt,Haekelei
+1983,flacher Schlupfschuh für Damen,Ballerina
+1984,Postversandstück zur Schnellzustellung,Eilpaket
+1985,Truppenstandort,Garnison
+1986,"beharrlich, eisern",unbeirrt
+1987,"fantastisch, unerfüllbar",utopisch
+1988,"trödeln, flirten",taendeln
+1989,Trockengerät für Getreide,Darrofen
+1990,bäuerl. Feier im Herbst,Erntefest
+1991,Märchenfigur,Cinderella
+1992,"Mangel an Bildung, Unerfahrenheit",Unwissenheit
+1993,milchartige Flüssigkeit,Emulsion
+1994,"Anklang, Widerhall, Zustimmung",Resonanz
+1995,durchsichtiges Gewölbedach,Glaskuppel
+1996,Oper von Georg Friedrich Händel,Atalanta
+1997,weiches Kleidungsstück,Samthose
+1998,Singvogel,Bergfink
+1999,Art von Obstkonserve,Eingemachtes
+2000,Schöpferin eines Werkes,Urheberin
+2001,sehr leichtes trop. Baumaterial,Balsaholz
+2002,bezeugen,ausbreiten
+2003,Internetportal (Enzyklopädie),Wikipedia
+2004,Absonderungssekret,Schweiss
+2005,letzter Zeitabschnitt,Endphase
+2006,Hartschalenfrucht,Pekannuss
+2007,schnell wachsender amerik. Nadelbaum,Douglasie
+2008,"Eigenschaft, Wesensmerkmal",Attribut
+2009,"Zierstaude, Wickelwurz",Bergenie
+2010,"behindernd, hemmend, lästig",stoerend
+2011,"Witterung, bei der Schnee schmilzt",Tauwetter
+2012,"Debatte, Diskussion",Eroerterung
+2013,eine Freiheitsstrafe verbüßen,einsitzen
+2014,Niederschlagsflüssigkeit,Regenwasser
+2015,"Signalvorrichtung, Sirene",Alarmgeraet
+2016,"närrisches, albernes Benehmen",Clownerie
+2017,nicht essbares Sporengewächs,Giftpilz
+2018,Motorradhänger,Beiwagen
+2019,Scherzname für den Bayern,Bajuware
+2020,"sehr fein, zartgliedrig",filigran
+2021,Hilfsmittel zum Wenden von Eisenbahnen,Drehscheibe
+2022,örtliches Versorgungsunternehmen,Stadtwerke
+2023,Gasthaus einer ländlichen Gemeinde,Dorfschaenke
+2024,Unterlage beim Schlafen im Freien,Isoliermatte
+2025,Ankunft des Zuges,Einfahrt
+2026,"großzügig, nicht kleinlich im Geben",generoes
+2027,ein Packen Viehfutter,Heuballen
+2028,"Tüpfel, Punkt, Fleck",Sprenkel
+2029,Umgehungsstrasse,Tangente
+2030,Verkehrsweg an Gewässern,Uferstrasse
+2031,Grünanlage in München,Olympiapark
+2032,"Geltung, Ansehen",Prestige
+2033,immigrieren,zuwandern
+2034,holzverarbeitender Betrieb,Drechslerei
+2035,aufmüpfig,zugeknoepft
+2036,aufmüpfig,unbelehrbar
+2037,aufmüpfig,tadelnswert
+2038,aufmüpfig,halsstarrig
+2039,aufmüpfig,ungehorsam
+2040,aufmüpfig,unbequem
+2041,aufmüpfig,borniert
+2042,aufmüpfig,starrsinnig
+2043,aufmüpfig,starrkoepfig
+2044,aufmüpfig,hartnaeckig
+2045,aufmüpfig,stoerrisch
+2046,Reststoffvermittlung,Abfallboerse
+2047,durchsieben,passieren
+2048,Symbolfigur für Deutschland,Germania
+2049,vorgegebene Leistung,Plansoll
+2050,kleine Amphibie,Laubfrosch
+2051,"Sohn des Zeus, Vater der Niobe",Tantalus
+2052,"alles Ablehnender, Nihilist",Neinsager
+2053,oberer Teil des Riechorgans,Nasenruecken
+2054,Molkereierzeugnis nach einer engl. Stadt,Chesterkaese
+2055,Aufklärung,Erhellung
+2056,geistl. Betreuung,Seelsorge
+2057,Rebsorte,Silvaner
+2058,"zartfühlend, einfühlsam",empfindsam
+2059,Ausfertigung,Triplikat
+2060,Konzept für eine längere Wegfahrt,Reiseplan
+2061,Modell eines Teils vor Serienfertigung,Baumuster
+2062,Medizinerin im Rettungsdienst,Notaerztin
+2063,dt. Bezeichnung für Snackbar,Imbissstube
+2064,"Art, wie Kamele gehen",Passgang
+2065,"schlammig, sumpfig",morastig
+2066,sich extrem beeilen,abhetzen
+2067,nicht professioneller Speisenzubereiter,Hobbykoch
+2068,Wiederholung eines Textes als Übung,Repetition
+2069,veralt. Anrede für Ordensleute,Ehrwuerden
+2070,"Teilnahme, Beteiligung",Mitarbeit
+2071,Stadtteil ohne Geschäftshäuser,Wohnbezirk
+2072,leicht verformbarer Karosseriebereich,Knautschzone
+2073,Druckschrift mit weichem Einband,Broschuere
+2074,Stammsitz einer Herrscherfamilie,Kaiserhof
+2075,Gewährung von Erfinderschutz,Patentierung
+2076,Herstellung eines Objektes,Anfertigung
+2077,"absolut nicht krumm, unverbogen",pfeilgerade
+2078,anordnen,vorschreiben
+2079,ehem. dt. Bundeskanzler,Schroeder
+2080,halb getauter Niederschlag,Nassschnee
+2081,körperliche Reizleitung am Oberschenkel,Ischiasnerv
+2082,Vorrichtung an offenen Kaminen,Rauchabzug
+2083,Baumaschine,Ruettler
+2084,ugs. eigensinniger Mensch,Dickkopf
+2085,"widerlich, abscheulich",ekelhaft
+2086,dt. Model (Marie),Nasemann
+2087,kleine Kugel aus Tischlermaterial,Holzperle
+2088,käuflicher Erwerb,Erstehung
+2089,intimer Freund,Geliebter
+2090,anderes Wort für Taille,Guertellinie
+2091,"Dung-, Stallgeruch",Landluft
+2092,Küchengerät,Kaffeemuehle
+2093,das Dasein eines Dinges,Entitaet
+2094,verkehrstechnischer Begriff,Strassennetz
+2095,instandsetzen,ausbessern
+2096,Stylinggerät für den Kopfbewuchs,Haarglaetter
+2097,"dasselbe bedeutend, wesensgleich",identisch
+2098,Unterkunft für Eier legende Nutztiere,Huehnerstall
+2099,Kunstwerk aus gefrorenem Wasser,Eisskulptur
+2100,Waschmittel,Kernseife
+2101,Schlagwerkzeug für Bolzenköpfe,Niethammer
+2102,elektr. Leitung im Kfz-Motor,Zuendkabel
+2103,durch Qualm übermittelte Information,Rauchsignal
+2104,"kultureller Verfall, Niedergang",Dekadenz
+2105,eine der Moiren (griech.Mythologie),Lachesis
+2106,liebevolles Umsorgen und Betreuen,Umhegung
+2107,Käseveredelung,Affinage
+2108,eine Wissenschaft,Hungaristik
+2109,Hilfsmittel zum Glätten der Wäsche,Buegelbrett
+2110,Bad in Schleswig-Holstein,Oldesloe
+2111,jdm. Erbetenes gewähren,erhoeren
+2112,altind. Gelehrtensprache,Sanskrit
+2113,ausdrucksvoll (Musik),espressivo
+2114,"süsses Backwerk, Konditoreierzeugnis",Nussecke
+2115,beim Hochziehen gefältelter Vorhang,Raffrollo
+2116,voller Bedauern über eine eigene Tat,reumuetig
+2117,Singvogel aus der Familie der Würger,Neuntoeter
+2118,Region in den Bayerischen Alpen,Isarwinkel
+2119,unvermeidliches Wagnis,Restrisiko
+2120,Gattung der Kopffüßer (Perlboot),Nautilus
+2121,Textbuchverfasser von Opern,Librettist
+2122,Gericht aus Reis und Erbsen,Risibisi
+2123,"Eigentümerin, Besitzerin",Inhaberin
+2124,"bestürzt, fassungslos",entgeistert
+2125,Teilgebiet der Landwirtschaft,Getreidebau
+2126,landwirtschaftl. Grossbetrieb,Plantage
+2127,Hptst. von Manitoba,Winnipeg
+2128,Hptst. von Virginia,Richmond
+2129,US-Bundesstaat,Maryland
+2130,Bundesstaat der USA,Maryland
+2131,Balkanbewohnerin,Mazedonierin
+2132,Balkanbewohnerin,Bosnierin
+2133,ungestüme Emsigkeit,Uebereifer
+2134,Leitung an Elektrogeräten,Netzkabel
+2135,Umzug in eine andere Stadt,Ortswechsel
+2136,Hauptbestandteil der Butter,Milchfett
+2137,Elektrogerät für die Teezubereitung,Wasserkocher
+2138,chem. Bausteine,Molekuele
+2139,Bereitschaft (Arzt),Notdienst
+2140,juristisches Teilgebiet,Mietrecht
+2141,Gaststätte mit Musikprogramm,Tanzcafe
+2142,ein körpereigenes Peptid,Endorphin
+2143,Stadt am Südwesthang des Harzes,Osterode
+2144,"jedoch, wiederum, allerdings",hingegen
+2145,fiktionale Erzählung mit neg. Ausgang,Dystopie
+2146,durch ein Pronomen eingel. Wortfolge,Relativsatz
+2147,künstlerisches Töpfereiprodukt,Tonfigur
+2148,Offizieller bei einer Sportart,Zeitnehmer
+2149,Hilfe beim Einbringen der Feldfrüchte,Ernteeinsatz
+2150,vornehm (gehoben),illuster
+2151,"Klugheit, Gewitztheit",Schlaeue
+2152,"eindringlich, nachdrücklich versichern",beteuern
+2153,Backutensil für ein rundes Gebäck,Tortenring
+2154,"jähzornig, leicht erregbar",cholerisch
+2155,"Macht von Wasser, Wind und anderem",Naturkraefte
+2156,Fassadenfläche ohne Sonne,Nordseite
+2157,"ständig, unaufhörlich, unentwegt",immerfort
+2158,südamerik. Nagetier mit wertvollem Fell,Chinchilla
+2159,"Herabsetzung, Zurückstufung",Degradierung
+2160,Diagonale v rechts oben nach links unten,Kantenachse
+2161,Ware für den Eiltransport,Expressgut
+2162,Stück des Leibes,Koerperteil
+2163,Teil des Bettzeugs,Oberbett
+2164,Freitauchen,Apnoetauchen
+2165,schlechtes Gemälde,Pinselei
+2166,nicht unbedingt notwendig,entbehrlich
+2167,Möbel mit Zeitmesswerk,Standuhr
+2168,"Prävention, Prophylaxe, Vorbeugung",Vorsorge
+2169,Spieler auf der Reservebank,Ersatzmann
+2170,"tatkräftig, resolut, vehement",energisch
+2171,Lebensphase nach der Berufstätigkeit,Rentenalter
+2172,"erlesen, ausgewählt",ausgesucht
+2173,Zeiteinheit für kurze Wegstrecken,Gehminute
+2174,Speisekrebs ohne Scheren,Languste
+2175,"nicht eben, bergig",huegelig
+2176,Seilbahnart im Gebirge,Sessellift
+2177,"Einheitlichkeit, Gleichmässigkeit",Uniformitaet
+2178,Gewässer auf der Balkanhalbinsel,Ohridsee
+2179,"in großen Mengen, wie aus Kübeln",eimerweise
+2180,"wenig zurückhaltend, taktlos",indiskret
+2181,"Plage, Strapaze",Schinderei
+2182,"verzweifelt, hoffnungslos",desperat
+2183,Art von Krankenhaus,Tierklinik
+2184,"sozusagen, gewissermaßen",gleichsam
+2185,"erschreckend, schauderhaft",graesslich
+2186,sich Fertigkeiten aneignen,erlernen
+2187,Brei aus einem bestimmten Getreide,Hafergruetze
+2188,Stelle mit nutzbaren Bodenschätzen,Erzlager
+2189,Zubereiterin von Cocktails,Barmixerin
+2190,Kunststück eines Magiers,Zaubertrick
+2191,"nicht erlaubt, verboten (Amtsspr.)",unstatthaft
+2192,auf zeitgemäße Kleidung Wert legend,modebewusst
+2193,in der Sprache der alten Römer,lateinisch
+2194,zwischen Fingerspitzen drehen,zwirbeln
+2195,Luftgebiet,Luftraum
+2196,Mediziner mit Praxis auf dem Dorf,Landarzt
+2197,"Freizeitspiel, -sport",Minigolf
+2198,"dumpfes, rumpelndes Geräusch",Gepolter
+2199,der Allgemeinheit zugänglich machen,eroeffnen
+2200,schal (Getränk),abgestanden
+2201,nach Calvin,calvinisch
+2202,"Teilzahlungsgeschäft, Erwerb",Ratenkauf
+2203,"Insekt, Hautflügler",Grabwespe
+2204,Singvogel,Kohlmeise
+2205,unterwürfiger Mensch,Kriecher
+2206,Grundpreis,Basistarif
+2207,Region in Nordostspanien,Aragonien
+2208,Schulkollegium,Lehrerschaft
+2209,Erfolg bei einer Fußballwette,Tototreffer
+2210,Flexionsmuster,Paradigma
+2211,"jemand, der knifflige Probleme löst",Tueftler
+2212,kleine Gaststätte,Weinstube
+2213,Krallenaffen (Mz.),Tamarine
+2214,Affengattung,Tamarine
+2215,Texterklärer (Mz.),Exegeten
+2216,"schaurig, gruselig",unheimlich
+2217,"Rangordnung, Stufenleiter",Hierarchie
+2218,Denkhilfe in der Umgangssprache,Eselsbruecke
+2219,ein Foto machen,aufnehmen
+2220,regelmäßige E-Mail mit Infos,Newsletter
+2221,altertümlicher Kunstgegenstand,Antiquitaet
+2222,"geschickt lenken, steuern",manoevrieren
+2223,"nötig haben, brauchen",beduerfen
+2224,"gegenstandslos, ungültig",hinfaellig
+2225,elektr. Halbleiterbauelement,Transistor
+2226,letzte Phase,Endstufe
+2227,Handwerksberuf,Segelmacher
+2228,Gegend im Kanton Aargau,Kelleramt
+2229,stilvolle Schönheit,Aesthetik
+2230,"erhöhen, vergrössern",steigern
+2231,Basisentgelt für die Wohnung,Grundmiete
+2232,Sammelplatz für Stalldung,Misthaufen
+2233,Schädigung des Körpers durch Kälte,Erfrierung
+2234,"Straßenbiegung, nicht nach links",Rechtskurve
+2235,etwas dem Meistbietenden verkaufen,versteigern
+2236,"auf etwas bestehen, dringen, beharren",insistieren
+2237,Pflanzen der See,Meeresalgen
+2238,Immobilienvermittlerin,Maklerin
+2239,über 48 Std. dauernd,tagelang
+2240,Süssungsmittel als Zuckerersatz,Agavensirup
+2241,norddt. Gebiet,Wendland
+2242,anders interpretieren,umdeuten
+2243,im Ausland Zeichen der Ehrenpromotion,Doktorhut
+2244,"ugs. kleines, gebogenes Sinnesorgan",Stupsnase
+2245,hess. Heilbad an der Fulda,Hersfeld
+2246,kleiner Käfig,Vogelbauer
+2247,zusätzlich würzen,nachsalzen
+2248,Begriff aus der Schule,Lernerfolg
+2249,Bereich in der Kita,Spielecke
+2250,Sandwichgrundlage,Toastbrot
+2251,ein Kreuzblütler,Hederich
+2252,Heilmethode durch Einrenken,Chiropraktik
+2253,"wenig wirksam, fruchtlos",ineffektiv
+2254,Insekt an Faulobst,Essigfliege
+2255,"rauschhaft, schwärmerisch, außer sich",ekstatisch
+2256,absatzloser Lederschuh,Mokassin
+2257,Wanderpfadsystem,Wegenetz
+2258,die oberste Erdschicht im Garten wenden,umgraben
+2259,"generell, weithin",allseits
+2260,musikal. Zeitmass,Lentando
+2261,"Hellseherin, Prophetin",Wahrsagerin
+2262,heller Schmuckstein,Rosenquarz
+2263,alle Mitarbeiter einer Firma,Belegschaft
+2264,"nicht relevant, nicht bedeutsam",unwichtig
+2265,anderes Wort für: Zauberer,Hexenmeister
+2266,"Sache, die lange Zeit aktuell ist",Dauerbrenner
+2267,dünnes Buch mit liniertem Papier,Schreibheft
+2268,Reittier,Zirkuspferd
+2269,Bodenfläche eines Ozeans,Meeresgrund
+2270,mit einer Note bewerten,zensurieren
+2271,Zusammentreffen von Kompetenz und Fleiss,Tuechtigkeit
+2272,Inselstaat im Südwestpazifik,Neuseeland
+2273,"erträglich, wenn auch schwierig",zumutbar
+2274,"erwidern, antworten",entgegnen
+2275,Schiffsleinwand an 2. Position am Mast,Marssegel
+2276,öffentliche Einrichtung,Institution
+2277,Hptst. von Jamaika,Kingston
+2278,sehr gross (Menschen),baumlang
+2279,sicher den Rhythmus einhaltend,taktfest
+2280,Freizeitanlage für Wasserfreunde,Spassbad
+2281,"reich, wohlhabend, vermögend",beguetert
+2282,Verkaufsraum im Einzelhandel,Ladenlokal
+2283,zweite Frau des Vaters,Stiefmutter
+2284,Bürgervertreterin bei Behörden,Ombudsfrau
+2285,falsch gesetzter Buchstabe,Druckfehler
+2286,Plattfisch aus der Familie der Schollen,Rotzunge
+2287,ital. Süssspeise mit getränkten Biskuits,Tiramisu
+2288,Stadt am Harz (Niedersachsen),Osterode
+2289,sportl. Vergnügen,Ballspiel
+2290,"Bauhandwerker, Blechschmied",Klempner
+2291,Wärme entziehen,abkuehlen
+2292,Kontrakt zwischen Verheirateten,Ehevertrag
+2293,Rückkunft,Wiederkehr
+2294,"zuteil werden lassen, bezeigen",erweisen
+2295,schilfartige Sumpf- und Uferpflanze,Rohrkolben
+2296,scherzhaft: einfach zu bedienen,narrensicher
+2297,Lkw für den Transport von Hausrat,Moebelwagen
+2298,Sichtsperre am Pferdezaum,Scheuklappe
+2299,einer spontanen Eingebung folgend,intuitiv
+2300,Figur aus der Zauberflöte,Sarastro
+2301,"faul, müssig",untaetig
+2302,Kreisstadt in Schleswig-Holstein,Rendsburg
+2303,Kreisstadt in Schleswig-Holstein,Pinneberg
+2304,Kreisstadt in Sachsen,Freiberg
+2305,Bezeichnung für Ratte oder Maus,Nagetier
+2306,der Zahl nach,numerisch
+2307,anderes Wort für: entfernen,wegraeumen
+2308,natürlicher Verschleiß,Abnutzung
+2309,Kategorie bei Wasserfahrzeugen,Bootsklasse
+2310,"guter Ruf, Ansehen, Leumund",Renommee
+2311,"Putz-, Säuberungsmittel",Reiniger
+2312,"Naturwissenschaftler im M.A., Alchemist",Goldmacher
+2313,leitender Verlagsangestellter,Cheflektor
+2314,"nächtigen, schlafen",uebernachten
+2315,Mediziner mit Praxis in dörfl. Umgebung,Landarzt
+2316,"Gestell, Ständer",Stellage
+2317,funkelnder Kleidungsstil (ugs.),Glitzerlook
+2318,einer der Eisheiligen,Mamertus
+2319,Vertrag zw. Kantonen,Konkordat
+2320,Tal oberhalb des Brienzersees,Oberhasli
+2321,Autoaggregat,Schaltung
+2322,Kreisstadt in Mecklenburg-Vorpommern,Greifswald
+2323,"ausreichend, annehmbar",leidlich
+2324,Gewährsmann,Informant
+2325,"ausgefüllt, innerlich ausgeglichen",zufrieden
+2326,starke Temperaturerhöhung,Erhitzung
+2327,älterer Mann als Vorbild,Vaterfigur
+2328,Begriff aus der Musik,Durdreiklang
+2329,"hin und wieder, vereinzelt",sporadisch
+2330,dekorative Verbundlinie an der Kleidung,Ziernaht
+2331,"sich zutragen, geschehen (sich ...)",ereignen
+2332,"feminin, nicht männlich",weiblich
+2333,"nicht übereinstimmend, verschieden",ungleich
+2334,"Truppenrastort, -camp",Heerlager
+2335,"anweisen, befehlen",vorschreiben
+2336,Arzneiverkaufsstelle,Apotheke
+2337,Philippineninsel,Mindanao
+2338,TV-Ratespiel,Quizshow
+2339,engl. Handelsmarke,Trademark
+2340,ärgster Widersacher,Erzrivale
+2341,"Sprecher, Ansager",Conferencier
+2342,"Selbstgefälligkeit, Dünkel, Spott",Sueffisanz
+2343,Geflügelgericht aus Pfanne oder Ofen,Entenbraten
+2344,Begriff aus der Meteorologie,Niederschlag
+2345,"nichtssagend, phrasenhaft",inhaltsleer
+2346,"nichtssagend, phrasenhaft",inhaltslos
+2347,russ. Hafenstadt in Ostasien,Wladiwostok
+2348,Unterbrechung des Gefängnisaufenthalts,Hafturlaub
+2349,Fleischspezialität aus dem Aargau,Buuretopf
+2350,körperlich schmal gebaut,engbruestig
+2351,Teil der Bestuhlung,Sitzreihe
+2352,"Fleck, Punkt, Tupfen",Sprenkel
+2353,Norm,Massstab
+2354,aufhören zu brennen,erloeschen
+2355,nördliche Nachbarstadt von Duisburg,Dinslaken
+2356,Konditoreiprodukt mit Früchten,Obsttorte
+2357,anderes Wort für Süssigkeit,Leckerei
+2358,zufällig zu fassen bekommen,erwischen
+2359,eigener Durchgang für Verlierer (Sport),Trostrunde
+2360,Bereich an der Peripherie einer Region,Randgebiet
+2361,Sitzbereich in einer Eisenbahn,Einzelabteil
+2362,"Jogging, Trimmtrab",Dauerlauf
+2363,Rankengewächs,Kletterrose
+2364,duschen,abbrausen
+2365,triviales literarisches Werk,Arztroman
+2366,Langfinger in Kaufhaus oder Supermarkt,Ladendieb
+2367,eingedickter Süssholzsaft,Lakritze
+2368,"näher erläutern, darlegen",erklaeren
+2369,gewissenhaft und genau,sorgfaeltig
+2370,"Antwort, Entgegnung",Erwiderung
+2371,einarbeiten,anlernen
+2372,"Edelstein (0,2 Gramm)",Einkaraeter
+2373,glänzender merzerisierter Stickfaden,Perlgarn
+2374,"gefühllose, verspottende Äußerung",Haenselei
+2375,Heilbeh. mit hoher Flüssigkeitszufuhr,Trinkkur
+2376,gemächlich Wassersport treiben,Wanderrudern
+2377,franz. Stadt an der Maas,Vaucouleurs
+2378,langstielige Schnittblume,Gladiole
+2379,"benommen, schwindelig",taumelig
+2380,altes Luftdruckmass,Millibar
+2381,Befreiung aus einer Gefahr,Errettung
+2382,franz. Stadt an der Maas,Neufchateau
+2383,"voreingenommen, nicht objektiv",einseitig
+2384,"Ampel, Verkehrslicht",Signalanlage
+2385,sehr niedriges Arbeitsentgelt,Dumpinglohn
+2386,"ohne Vorbehalt, bereitwillig",bedenkenlos
+2387,Schutz d. Diplomaten vor Strafverfolgung,Immunitaet
+2388,Spinnfaser aus Zellulose,Zellwolle
+2389,Urteil über die eigene Epoche,Zeitkritik
+2390,ungenutzte Energie bei techn. Prozessen,Abwaerme
+2391,dünne ital. Bandnudeln,Tagliatelle
+2392,arktische Dauerfrostdecke,Polareis
+2393,festliche Süßspeise,Eisbombe
+2394,"malerisches Bei-, Füllwerk",Staffage
+2395,Musikrichtung,Afrobeat
+2396,wissenschaftlicher Beruf,Chemiker
+2397,mit Schinken gefülltes Schnitzel,Saltimbocca
+2398,botan. Anlage für Gemüse und Obst,Nutzgarten
+2399,Lebensbereich z. B. des Einhorns,Fabelwelt
+2400,ohne Unterbrechung,pausenlos
+2401,ehem. Band von Polo Hofer †,Rumpelstilz
+2402,krautige Pflanze,Goldrute
+2403,Geborgenheit des Kindes in der Familie,Nestwaerme
+2404,Anzeigegerät im Flugzeugcockpit,Hoehenmesser
+2405,sauer eingelegtes Gemüse,Senfgurke
+2406,andere Bezeichnung für die Nase,Riechorgan
+2407,oberer Teil einer Scheune,Heuboden
+2408,Verkehrsgebühr für Stadtzentren,Citymaut
+2409,Stätte zur Deponierung von Waren,Lagerraum
+2410,wadenlanges Beinkleid für Damen,Caprihose
+2411,letzter Trunk vor dem Nachhausegehen,Absacker
+2412,"aufsässig, widersetzlich",renitent
+2413,"unvermeidlich, unabänderlich",unentrinnbar
+2414,Sportgerät,Bodyboard
+2415,"Aufgabenstellung, Leitgedanke",Thematik
+2416,blauer oder blaugrüner Edelstein,Aquamarin
+2417,zusätzlich eingesetzte Bahn,Sonderzug
+2418,Wohnsitzverlegungsmitteilung,Abmeldung
+2419,Stadt in Baden-Württemberg,Leonberg
+2420,Roman von Stephen King (2 W.),MindControl
+2421,Felsweg mit Eisenstiften,Klettersteig
+2422,Schicht der Muschelschale,Perlmutter
+2423,Tabakanbauregion auf Kuba (2 W.),SemiVuelta
+2424,See in Kalifornien (2 W.),LakeTahoe
+2425,zum Narren halten,lackmeiern
+2426,Zeichen der Versöhnung,Regenbogen
+2427,Teil der weibl. Tracht,Dirndlbluse
+2428,kurze Einleitung im Film,Vorspann
+2429,jmdn. durch Worte zu etwas veranlassen,ueberreden
+2430,Art der Essenszubereitung,grillieren
+2431,landschaftlich,provinziell
+2432,Erfüllung eines Auftrags,Erledigung
+2433,Vorrichtung zum Lenken,Steuerung
+2434,Besitztum in Form von Geld,Barvermoegen
+2435,Schmierstoffreservoir des Motors,Oelwanne
+2436,"sich bilden, entwickeln",entstehen
+2437,Metall glätten,abfeilen
+2438,Zeitabschnitt,Halbjahr
+2439,Verkehrsmittel zur Personenbeförderung,Reisezug
+2440,glänzendes Schuhmaterial,Lackleder
+2441,"giftige, krautige Waldpflanze",Einbeere
+2442,von Grund auf instand stellen,sanieren
+2443,etwas auf eine Frage erwidern,antworten
+2444,Essgerät für ein Schweizer Käsegericht,Fonduegabel
+2445,Bundesstaat in den USA,Delaware
+2446,Begriff aus der Harmonielehre,Durtonart
+2447,Gebiet über dem Erdbebenherd,Epizentrum
+2448,durch Aufführungen Geld einbringen,einspielen
+2449,beschämende Kränkung,Demuetigung
+2450,Vollmechanisierung,Automation
+2451,Märchenfigur der Brüder Grimm,Joringel
+2452,ugs. zahlen,berappen
+2453,der Kontinent mit den Anden,Suedamerika
+2454,widerrechtl. Reproduktion eines Films,Raubkopie
+2455,"unecht, z. B. beim Lächeln",gezwungen
+2456,Skilangläufer und Schütze,Biathlet
+2457,Vorführkunst eines Spaßmachers,Clownerie
+2458,sehr unangenehm wirkend,widerlich
+2459,"intern, diskret",vertraulich
+2460,wachsam (mit ...),Argusaugen
+2461,Landschaft der USA,Ostkueste
+2462,stark an Gewicht verlieren,abmagern
+2463,fernmündlich,telefonisch
+2464,Pullover mit bestimmtem Muster,Rippenpulli
+2465,ohne jedes Mitleid,kaltherzig
+2466,"neulich, kürzlich",letztens
+2467,Erdloch für flüssigen Dünger,Jauchegrube
+2468,Lehre v. Bewegungsapparat,Orthopaedie
+2469,Fleckenentferner,Kleesalz
+2470,schott. süßes Mürbeteiggebäck,Shortbread
+2471,Richtung des Garns im Gewebe,Fadenlauf
+2472,"Pannenzubehör, Reserverad",Ersatzreifen
+2473,halbfetter Hartkäse,Parmesan
+2474,Explosionsphänomen,Druckwelle
+2475,Schreibgeräteart,Kopierstift
+2476,"schlagfertig, wortgewandt",redebegabt
+2477,akad. Prüfungen,Dokotrate
+2478,als Gästebett nutzbares Möbel,Schlafsofa
+2479,würzige Knabberware,Erdnussflips
+2480,Meditationshaltung,Lotossitz
+2481,Fehler beim Tischtennis,Netzangabe
+2482,Dreikampf im Sport,Triathlon
+2483,transparenter Model zum Backen,Glasform
+2484,"juxen, spaßen",scherzen
+2485,süddt. Großstadt,Nuernberg
+2486,neuer Bekleidungsstil,Modetrend
+2487,wissenschaftl. Beruf,Atomphysiker
+2488,Gefahr für Schiffe an Küsten,Treibsand
+2489,als Richtschnur dienend,normativ
+2490,Nachschlagewerk für den Verseschmied,Reimlexikon
+2491,für die Rasur vorbereiten,einseifen
+2492,Bereich der Hornplatte am Finger od. Zeh,Nagelwurzel
+2493,mit langjähriger Erfahrung,altgedient
+2494,größere Auslauffläche für Geflügel,Huehnerhof
+2495,"gehörig, tüchtig",weidlich
+2496,Prosafigur,Romangestalt
+2497,engl. Luftpirat,Hijacker
+2498,Text bei einem Schwur,Eidesformel
+2499,"von jedem, bei jedem",allseits
+2500,Widerstandsaktion,Hungerstreik
+2501,"beobachten, bemerken",wahrnehmen
+2502,weissgraue Pferderasse,Lipizzaner
+2503,Geräusch im Wald,rascheln
+2504,ein Haustier,Brieftaube
+2505,kleine tierische Schädlinge,Ungeziefer
+2506,"verhaften, festnehmen",ergreifen
+2507,Stadt in Baden-Württemberg,Tettnang
+2508,reservierter Platz im Lokal,Stammtisch
+2509,schrilles Schreien,Gekreisch
+2510,Berührungslinien,Tangenten
+2511,ugs. Schnorrer,Nassauer
+2512,Gasthaus in ländlicher Umgebung,Dorfkrug
+2513,Nutzpflanze,Nussbaum
+2514,zu erwarten,absehbar
+2515,Teil des Beins,Kniekehle
+2516,großer Raum für Tanzfeste,Ballsaal
+2517,leichte Kopfbedeckung,Strohhut
+2518,scherzhaft für Bücherfreund,Leseratte
+2519,Energieträger,Mineraloel
+2520,sprachbegabter afrik. Vogel,Graupapagei
+2521,"Grundlage, Nährboden",Substrat
+2522,Teil einer Abschlussprüfung,Diplomarbeit
+2523,Filmapparat im Flugzeug,Bordkamera
+2524,Teil des Innenohrs,Gehoergang
+2525,rundes Behältnis für ein Kohleprodukt,Teerfass
+2526,Auftritt auf fremder Bühne,Gastspiel
+2527,Stadt am oberen Neckar,Rottweil
+2528,kleiner Vorsprung,Nasenlaenge
+2529,Art von Wand,Betonmauer
+2530,Laubbaumbestand,Eichenwald
+2531,Kreuzung Pferdehengst/Eselin,Maulesel
+2532,zerlegbare Behausung der Wanderhirten,Nomadenzelt
+2533,Gewinnnummern in einem Glücksspiel,Lottozahlen
+2534,Kopfschmuck,Haarband
+2535,"Nachbarin, Anliegerin",Anwohnerin
+2536,einen Pferdewagen lenkende Person,Kutscher
+2537,Umsteigebereich im Flughafen,Transitzone
+2538,Markt mit wenigen großen Anbietern,Oligopol
+2539,"Demut, dienende Treue",Ergebenheit
+2540,"aufdringlich, lästig",penetrant
+2541,"tun, machen, erledigen",taetigen
+2542,"einsetzen, gebrauchen",handhaben
+2543,Säugetierordnung zu d. Faultiere gehören,Zahnarme
+2544,dünnes Buch mit Bildergeschichten,Comicheft
+2545,Schicht aus Gefrorenem,Eispanzer
+2546,"fest stehend, unbeweglich",statisch
+2547,mit Egoismus verbundene Eitelkeit,Eigenliebe
+2548,Gewinn bringen,rentieren
+2549,heikel und peinlich,verfaenglich
+2550,bestimmtes flüssiges Speisefett,Erdnussoel
+2551,mittlerer Witterungsablauf im Großraum,Makroklima
+2552,"Beziehung, Verhältnis",Relation
+2553,ein Sprengkörper,Zeitbombe
+2554,Name zweier Rotweinrebsorten,Cabernet
+2555,Büchsengetränk,Dosenbier
+2556,auf Fehlern beruhend,irrtuemlich
+2557,"wiederholt, aufs Neue",nochmals
+2558,Sicherheitselement,Reflektor
+2559,Erträge der Landwirtschaft,Erntegut
+2560,Bundesstaat der USA,Minnesota
+2561,zum Eintreten auffordern,hineinbitten
+2562,ein Stern (poet.),Sonnenball
+2563,Henkel,Topfgriff
+2564,"nervös, unruhig",aufgeregt
+2565,"entbehren, nicht haben",ermangeln
+2566,Rebsorte,Rulaender
+2567,Dauerbezieherin,Abonnentin
+2568,"weichherzig, sensibel",mitfuehlend
+2569,"einschläfernd, eintönig, beschwerlich",ermuedend
+2570,mit dem Verstand nicht erfassbar,irrational
+2571,Zeitmessgerät mit Ziffernanzeige,Digitaluhr
+2572,"größere Geräte handhaben, steuern",bedienen
+2573,"entschlossen, entschieden, konsequent",zielbewusst
+2574,"schicksalhaft, unabwendbar",vorbestimmt
+2575,Ersatz defekter Ware,Umtausch
+2576,Ausweg (ugs.),Hintertuer
+2577,Teil der Karpaten,Beskiden
+2578,"ausdenken, ersinnen",erdichten
+2579,Schwierigkeit (Sport),Schikane
+2580,quengelnd kritisieren,noergeln
+2581,mit etwas umhüllen,ummanteln
+2582,Teilgebiet der Physik,Magnetik
+2583,Austauschspieler,Ersatzmann
+2584,kindliche Lebensphase,Spielalter
+2585,aussergewöhnlich,ungemein
+2586,Wintersportlerin,Biathletin
+2587,Höfling von Dionysios,Damokles
+2588,Kauf eines Areals,Grunderwerb
+2589,"Knauser, Pfennigfuchser",Geizhals
+2590,kostenlose Tour,Gratisfahrt
+2591,Dunstgebilde,Nebelwolke
+2592,ugs. ganz und gar gleichgültig,piepegal
+2593,Gartenblume,Samtnelke
+2594,festl. Männerkleidung,Abendanzug
+2595,elektr. Leitung am Motor,Zuendkabel
+2596,Schaffhauser Touristenziel,Rheinfall
+2597,"allmählich schwächer werden, nachlassen",abflauen
+2598,"unecht, nachgemacht",imitiert
+2599,für etwas halten (gehoben),erachten
+2600,Ohren der Rehe,Lauscher
+2601,entspannter Schlaf,Nachtruhe
+2602,schweiz. Käsegericht,Raclette
+2603,eine Siegestrophäe,Wanderpokal
+2604,berühmter Felsvorsprung in Norwegen,Trolltunga
+2605,Teil des Rennens,Endspurt
+2606,Fachbereich der Medizin,Chirurgie
+2607,kleines Schiff,Weidling
+2608,feinster Oberflächenschaden,Haarriss
+2609,"Deutlichkeit, Unterscheidbarkeit",Klarheit
+2610,"harmlos, zahm, nicht gefährlich",gutartig
+2611,Dunstschwaden,Nebelbank
+2612,Vogel in der Nähe grösserer Gewässer,Lachmoewe
+2613,alkoholisches Getränk,Eierlikoer
+2614,Sitzbereich im Zug,Einzelabteil
+2615,Staat in Westeuropa,Niederlande
+2616,"zögernd, widerwillig antworten",drucksen
+2617,ausgebaute Bob- oder Rodelbahn,Eiskanal
+2618,einen Posten innehaben,amtieren
+2619,kosmet. Behandlung,Schaelkur
+2620,trop. Echse,Komodowaran
+2621,um Auskunft bitten,erkundigen
+2622,schwimmendes Seezeichen,Bakentonne
+2623,Stadt in Nordrhein-Westfalen,Ennepetal
+2624,fotometr. Basisgrösse,Lichtstaerke
+2625,Art von Prothese,Glasauge
+2626,Darbietung mit Tüchern,Schleiertanz
+2627,eine Strasse abstecken,trassieren
+2628,Spassmacherei,Witzelei
+2629,"unanständig, derb",unflaetig
+2630,keine Gefühle aufweisend,emotionslos
+2631,kleiner Ölbaumwald,Olivenhain
+2632,Nervenzellen betreffend,neuronal
+2633,größtes Binnengewässer Europas,Ladogasee
+2634,Nomen,Dingwort
+2635,Zug um eine Stadt herum,Ringbahn
+2636,markieren,kennzeichnen
+2637,Einrücktaste einer Tastatur,Tabulator
+2638,klassisches Lied,Opernarie
+2639,zeitlich zu erfassen,datierbar
+2640,grundlegend wichtig,essenziell
+2641,"einfallsreich, fantasievoll",innovativ
+2642,Anhänger einer bestimmten Staatsform,Monarchist
+2643,"auffällig, sensationell",eklatant
+2644,Tiefpunkt im Gebirge,Talsohle
+2645,hineingehen,eintreten
+2646,Fähigkeit des Auges,Sehkraft
+2647,künstlerische Veranstaltung,Liederabend
+2648,"Hilfe, Beistand",Assistenz
+2649,"jauchzen, vor Freude jubeln",frohlocken
+2650,"reden, plaudern",parlieren
+2651,Gegenstand von Heiligen,Reliquie
+2652,Speisen durch ein Sieb pressen,passieren
+2653,"beseitigen, wegbringen",entsorgen
+2654,"Faktum, wirkl. Sachverhalt",Tatsache
+2655,ugs. lustige Person,Ulknudel
+2656,"elendig, karg",armselig
+2657,"verwunderlich, überraschend",erstaunlich
+2658,sienafarbig,rotbraun
+2659,"unartig, sich widersetzend",unfolgsam
+2660,Stromerzeugungsbetrieb,Kraftwerk
+2661,felsig abfallendes Ufer,Steilkueste
+2662,"stolz, von sich überzeugt, hochmütig",eingebildet
+2663,Verlängerung einer Frist,Aufschub
+2664,gesetzgebende Staatsgewalt,Legislative
+2665,"Ehrenband, Taillenband",Schaerpe
+2666,"Gegner, Widersacher",Opponent
+2667,Wohnraumtotalkosten,Warmmiete
+2668,"wirklich, faktisch",tatsaechlich
+2669,Unbescholtenheit,Integritaet
+2670,Tierfett als Zutat im Dresdner Stollen,Rindertalg
+2671,Büroutensil,Heftmaschine
+2672,Büroutensil,Computer
+2673,Büroutensil,Aktendeckel
+2674,Büroutensil,Heftklammer
+2675,wiederholter Beginn,Neustart
+2676,gehässig reden,laestern
+2677,Dienst-Kfz für Brief- und Paketzusteller,Postauto
+2678,Versandbehälter aus Naturmaterial,Holzkiste
+2679,"widerlicher, abstoßender Mensch",Fiesling
+2680,fahler Farbton,aschgrau
+2681,"mündig, volljährig",erwachsen
+2682,"Schuft, Schurke",Kanaille
+2683,ugs.: ein Vorhaben absagen,abblasen
+2684,Motodrom,Rennbahn
+2685,widerstandsfähig (Gewebe),reissfest
+2686,Abendstern in der griech. Mythologie,Hesperos
+2687,Metropole in Israel,Jerusalem
+2688,Küchenbegriff,Karkasse
+2689,internat. mittlerer Witterungsablauf,Weltklima
+2690,"Ruhemöbel, Couch",Bettsofa
+2691,"knospen, hervorwachsen",spriessen
+2692,inselreiches finn. Gewässer,Inarisee
+2693,franz. Süssspeise (2 W.),CrepeSuzette
+2694,Ausstattungsteile,Zubehoer
+2695,duftende Zierpflanze,Tuberose
+2696,Büro des amerik. Präsidenten (2 W.),OvalOffice
+2697,"genau, gerade da",ebendort
+2698,kleines Raubtier,Steinmarder
+2699,Ozean,Weltmeer
+2700,Produkt der Landwirtschaft,Heumilch
+2701,Ankündigung,Voranzeige
+2702,Mann mit hoher Stimme,Tenorist
+2703,nicht mit Briefmarken freigemacht,unfrankiert
+2704,alter Name des Novembers,Nebelmond
+2705,eintüten,abpacken
+2706,flaches Trinkgefäß,Sektschale
+2707,"Abscheu, Ekel",Widerwille
+2708,Stadt an der Murg in Baden,Gaggenau
+2709,einem Feuer den Sauerstoff entziehen,ersticken
+2710,ein Farbton,Laubgruen
+2711,Vogelart mit grossen Augen,Waldkauz
+2712,Geocachen,Schatzsuche
+2713,"grunderneuern, modernisieren",sanieren
+2714,"zu Beginn, am Anfang, einleitend",eingangs
+2715,ein Sternbild,Eridanus
+2716,Stadt im Bayerischen Wald,Grafenau
+2717,lose im Sand steckende Koralle,Seefeder
+2718,übel nehmen (gehoben),verargen
+2719,Tierart des Alpenraums,Gamswild
+2720,klangmäßig,akustisch
+2721,"anspornen, Mut zusprechen",ermuntern
+2722,Münze,Geldstueck
+2723,Gasgemisch in der Lunge,Atemluft
+2724,aufwühlend,dramatisch
+2725,kleine Schaufel (Lebensmittel),Scheffel
+2726,"Erläuterung, Erklärung",Darlegung
+2727,stützender Körperzellenverbund,Bindegewebe
+2728,"in sich gekehrt, verschlossen",ungesellig
+2729,Verbot im Bereich des Sports,Platzsperre
+2730,Prävention gegen Feuerschäden,Brandschutz
+2731,"einen Anspruch haben, verdienen",zustehen
+2732,"auch so, sowieso, oder so",ohnedies
+2733,"vollendet, beendet",erledigt
+2734,"unterwürfig, kriecherisch",lakaienhaft
+2735,Bezeichnung für Barren oder Reck,Turngeraet
+2736,grobe Ungezogenheit,Flegelei
+2737,Teamspiel im Parcours,Lasertag
+2738,Gefahrenhinweis,Flutwarnung
+2739,Teamspiel mit Infrarotsignalen,Lasertag
+2740,eng am Staatsrand gelegen,grenznah
+2741,"einwandfrei, mustergültig",lupenrein
+2742,ältere wahlverwandte Freundin,Nenntante
+2743,Kenntnis durch eigenen Augenschein,Einblick
+2744,Gewässer in Oberitalien,Gardasee
+2745,Himmelsfärbung (schönes Wetter),Abendrot
+2746,Zypressengewächs,Mammutbaum
+2747,Zypressengewächs,Wacholder
+2748,"Zyniker, Lästerer",Spoetter
+2749,zynisch,schadenfroh
+2750,zypr. Stadt,Lapethos
+2751,zynisch,ironisch
+2752,Zwickmühle,Konflikt
+2753,Zwischenmahlzeit,Fingerfood
+2754,Zwischenmahlzeit,Brettljause
+2755,Zwiespalt,Widerspruch
+2756,Zwerghund,Rehpinscher
+2757,Zwischenstück,Bindeglied
+2758,zwielichtiger Bereich,Grauzone
+2759,Zwischensumme,Uebertrag
+2760,Zwielicht,Halbdunkel
+2761,zwingen,noetigen
+2762,Zwiespältigkeit,Widerspruch
+2763,Zwischenspiel,Intermezzo
+2764,Zwiebelzierpflanze,Amaryllis
+2765,Zwillingssöhne des Zeus,Dioskuren
+2766,Zyane,Kornblume
+2767,zweite Berufsausbildung,Umschulung
+2768,Zweirad,Motorrad
+2769,Zweifler,Skeptiker
+2770,Zweig der Mathematik,Geometrie
+2771,Zweig der Landwirtschaft,Rinderzucht
+2772,Zweig der Naturwissenschaft,Teratologie
+2773,zweisprachig,bilingual
+2774,zweistellige Zahl,vierzehn
+2775,zweitrangig,sekundaer
+2776,zweitgrösste Insel der Erde,Neuguinea
+2777,zweirädriges Transportgerät,Sackkarre
+2778,zweiter Sonntag im Mai,Muttertag
+2779,"zweifellos, feststehend",unstreitig
+2780,Zweiheit,Dualismus
+2781,Zweig der Technik,Maschinenbau
+2782,Zweiterwerb,Nebenberuf
+2783,zweiflüglige Insekten,Dipteren
+2784,zweifelhaft,fraglich
+2785,"zweckmäßig, wirtschaftlich",rationell
+2786,Zwanzigflächner,Ikosaeder
+2787,"Zuteilung, Dosierung",Bemessung
+2788,Zuwiderhandlung,Vergehen
+2789,zweifelhaft,unsicher
+2790,"Zustand, Situation",Sachlage
+2791,Zuwiderhandlung,Verstoss
+2792,Zwang,Verlangen
+2793,Zuwiderhandlung,Uebertretung
+2794,zustimmend,beifaellig
+2795,zustimmend,bejahend
+2796,zuwiderhandeln,uebertreten
+2797,Zustand ohne Hungergefühl,Sattheit
+2798,zuweilen,manchmal
+2799,zuwege bringen,deichseln
+2800,"zweckmässig, sinnvoll",angebracht
+2801,Zustellung per Post,Einsendung
+2802,Zustimmung durch Zuruf,Akklamation
+2803,zweiarmiges Wiegegerät,Balkenwaage
+2804,"Zutat, Bestandteil",Ingredienz
+2805,zuteilwerden lassen,erweisen
+2806,Zwangslage,Notstand
+2807,Zuversicht,Lebensmut
+2808,zuwider,entgegen
+2809,zuwiderhandeln,abweichen
+2810,zweckmässig,praktisch
+2811,Zuwiderhandlung,Verfehlung
+2812,zwanglose Unterhaltung,Geplauder
+2813,zustehen,gebuehren
+2814,Zutat bei der Tofuherstellung,Sojamehl
+2815,zuwiderhandeln,missachten
+2816,zweckdienlich,geeignet
+2817,zuvorkommend,hilfsbereit
+2818,Zutrittsöffnung,Einstieg
+2819,Zuwiderhandlung,Missachtung
+2820,zwei Felsentempel am Nil (2 W.),AbuSimbel
+2821,zuvorkommend,hoeflich
+2822,zuversichtlich,frohgemut
+2823,zuwiderhandeln,suendigen
+2824,Zweck,Funktion
+2825,Zusatz in Firmennamen,Gebrueder
+2826,Zuspielart beim Fußball,Steilpass
+2827,Zuschauersessel,Sitzplatz
+2828,zusätzliche Gebühr,Zuschlag
+2829,Zusammengehörigkeitsgefühl,Solidaritaet
+2830,zusätzliches Teil des Schiffszubehörs,Notanker
+2831,Zustand der Beständigkeit,Stetigkeit
+2832,zusammengestellte Melodienfolge,Potpourri
+2833,Zustand heftiger Gefühlsbewegung,Erregung
+2834,zusätzliche Schwierigkeit,Erschwernis
+2835,zusammenkommen,versammeln
+2836,Zustand des Nicht-mehr Weiterwissens,Ratlosigkeit
+2837,zusammenzählen,addieren
+2838,zusätzliche Tätigkeit,Nebenamt
+2839,zusammenpressen,quetschen
+2840,Zustand,Wohlbefinden
+2841,zusammensetzen,stueckeln
+2842,zusätzliche Bahn,Sonderzug
+2843,Zustand der hellen Freude,Entzueckung
+2844,Zusprecher im Leid,Troester
+2845,Zustand aufgebrachter Gefühle,Erregung
+2846,zusätzlich,nebenbei
+2847,Zusammenzählung,Summierung
+2848,Zusatz bei der Käseherstellung,Milchsaeure
+2849,zusätzlich ausgeübte Tätigkeit,Nebenamt
+2850,Zusatz zu Anstrichmitteln,Abtoenfarbe
+2851,zusammenfassend wiederholen,resuemieren
+2852,Zürcher Stadtteil,Riesbach
+2853,zusammengehörende Eilande,Inselkette
+2854,zurückschlagen,abwehren
+2855,zur Begrüßung das Knie beugen,knicksen
+2856,zurückstrahlen,reflektieren
+2857,Zurücknahme,Widerruf
+2858,zur Post geben,absenden
+2859,zurückschlagen,erwidern
+2860,zurücknehmen,widerrufen
+2861,"zurücknehmen, widerrufen",revozieren
+2862,zusammenarbeitend,kooperativ
+2863,Zurückweisung,Ablehnung
+2864,zur Verfügung gestellter Firmen-Pkw,Dienstwagen
+2865,zurückhaltend,reserviert
+2866,zur Nacht unbewölkt,sternenklar
+2867,zusammenfügen,vereinen
+2868,zurückziehen,widerrufen
+2869,zur Familie gehörend,verwandt
+2870,"Zurechtweisung, Verweis",Belehrung
+2871,Zungenzahnlaut,Alveolar
+2872,zurücktreten als König,abdanken
+2873,zur Folge haben,bewirken
+2874,zurückführen auf,ableiten
+2875,zur Gratisteilnahme ermuntern,einladen
+2876,zurechtweisen,massregeln
+2877,Zusammenfassung,Resuemee
+2878,zurückkehren,heimkommen
+2879,zurückhaltende Phase bei Kindern,fremdeln
+2880,zum Kotzen,anwidernd
+2881,zum Kotzen,widerwaertig
+2882,zum Thema gehörig,einschlaegig
+2883,zukommen lassen,erteilen
+2884,zum Dienst auf einem Schiff anwerben,anheuern
+2885,zum Dank mit etwas beschenken,belohnen
+2886,Zughaltevorrichtung,Notbremse
+2887,Zügelung des Übermuts,Daempfer
+2888,zügellos,ungehemmt
+2889,Zuneigung zur Kreatur,Tierliebe
+2890,zum Bersten voll sein,strotzen
+2891,Zugreise,Bahnfahrt
+2892,Zuhörerschaft,Auditorium
+2893,zugestehen,einraeumen
+2894,Zumutung,Ansinnen
+2895,zum Meer hin,seewaerts
+2896,zugrunde gerichtet,ruiniert
+2897,Zukunft vorhersagen,hellsehen
+2898,zum Hals heraushängen,anwidern
+2899,Zugmaschine,Diesellok
+2900,Zughaltevorrichtung bei Gefahr,Notbremse
+2901,zugespitzt,pointiert
+2902,zum Schein (2 W.),ProForma
+2903,Zugvogel,Mauersegler
+2904,zum Herz führendes Gefäß,Blutader
+2905,zügellos,enthemmt
+2906,zugeschnittenes Material zum Renovieren,Tapetenbahn
+2907,zum Müll geben,wegwerfen
+2908,zum Servieren vorbereitet,tischfertig
+2909,zugkräftiges Angebot,Attraktion
+2910,zum Schutz mitgehen,begleiten
+2911,zuflüstern,soufflieren
+2912,Zug in Schiffsnähe,Hafenbahn
+2913,Zugangsöffnung,Einstieg
+2914,Zufluss des Amazonas (2 W.),RioNegro
+2915,Zufluss der Oder,Klodnitz
+2916,zugänglich,begehbar
+2917,züchtigen,bestrafen
+2918,Züchtung von Pflanzen,Gartenbau
+2919,Zubehör beim Dartspiel,Wurfpfeil
+2920,Zuchthuhn,Legehenne
+2921,Zubehör zum MP3-Player,Ohrhoerer
+2922,zufließende Kaufkraft,Einkommen
+2923,Zuchtfisch,Setzling
+2924,zu wissen bekommen,erfahren
+2925,Zubereitung von Arzneimitteln,Rezeptur
+2926,zu zwölf Stück,dutzendweise
+2927,zu stark,erdrueckend
+2928,Zucht,Gehorsam
+2929,Zuflucht für Schiffe mit Problemen,Nothafen
+2930,zögern,retardieren
+2931,zu Herzen gehend,ruehrend
+2932,zu etwas anregen,inspirieren
+2933,Zollstock,Messstab
+2934,zu etwas neigen,tendieren
+2935,Zitrusfrucht,Clementine
+2936,zu befördernde Ware,Frachtgut
+2937,Zittern,Tatterich
+2938,zu einer Fabrik gehörend,werkseigen
+2939,zu bestätigen,belegbar
+2940,zu Hause gewonnener Wettkampf,Heimsieg
+2941,zorniger Mensch,Wueterich
+2942,zu erlangen suchen,erstreben
+2943,Zoologie,Tierkunde
+2944,Zölibat,Ehelosigkeit
+2945,Zornausbruch,Wutanfall
+2946,zu Hilfsbereitschaft führendes Mitgefühl,Erbarmen
+2947,zu gebrauchen,verwendbar
+2948,Zollstock,Meterstab
+2949,zu Bösem überreden,anstiften
+2950,zu Eis erstarren,gefrieren
+2951,Zofe,Dienerin
+2952,zu einem späteren Zeitpunkt (ein ...),andermal
+2953,zu den Süßgräsern zählende Pflanzenrt,Flunkerbart
+2954,zu betreten,begehbar
+2955,zittrige Schrift,Krakelei
+2956,zu einem bestimmten Verhalten anleiten,erziehen
+2957,zögernder Mann,Zauderer
+2958,zu einem Erdteil gehörend,asiatisch
+2959,zu den Akten legen,abheften
+2960,Zone von zwölf Sternbildern,Tierkreis
+2961,Zigarettenmarke,Splendid
+2962,Zigarettenmarke,Marlboro
+2963,Zierpflanze,Ranunkel
+2964,Ziervogel,Fischerwitwe
+2965,Zimmerausblick,Eckfenster
+2966,Zimmereinrichtung,Moeblierung
+2967,Zinne,Mauerkrone
+2968,Zierstrauch,Rhododendron
+2969,Zimmerpflanze,Fensterblatt
+2970,Zimmerpflanze,Gloxinie
+2971,Zigarettenmarke,Parliament
+2972,Zirkuskünstlerin,Artistin
+2973,Zigarrenhülle,Deckblatt
+2974,zitieren,befehlen
+2975,Zirkuskünstler,Kunstreiter
+2976,Zimmerausblick an zwei Hausseiten,Eckfenster
+2977,Zimmer,Esszimmer
+2978,Zigarren und Zigaretten,Tabakwaren
+2979,Zigarettenmarke,Rothmans
+2980,Zierstrauch,Hortensie
+2981,Zimmerpflanze,Wachsblume
+2982,Zierpflanze,Tuberose
+2983,Zigarettenmarke,Superkings
+2984,Zierpflanze,Anthurie
+2985,Zimmerpflanze,Buntwurz
+2986,Zigarettenmarke,Davidoff
+2987,Zigarettenmarke,Stuyvesand
+2988,Zigarettenmarke,Overstolz
+2989,Zigarettenmarke,Brookfield
+2990,Zierpflanze,Zinerarie
+2991,Zierpflanze mit großen Blüten,Chrysantheme
+2992,Zierpflanze,Chinagras
+2993,Zimmerleuchte,Stehlampe
+2994,Zierspargel,Asparagus
+2995,Zigarettenmarke,Eckstein
+2996,Zierpflanze,Fetthenne
+2997,Zierstrauch,Hamamelis
+2998,Zigarettenmarke,Parisienne
+2999,Zigarettenmarke,Springwater
+3000,Zigarettenmarke,Gauloises
+3001,Zigarettenmarke,Sobranie
+3002,Zimmerpflanze,Gruenlilie
+3003,Zigarettenmarke,Winfield
+3004,Zimmerpflanze,Drachenlilie
+3005,Zirkuskünstlerin,Akrobatin
+3006,Zigarettenanzünder,Feuerzeug
+3007,Zierschlinge,Schleife
+3008,zimperliche Schamhaftigkeit,Pruederie
+3009,Zierstrauch,Essigbaum
+3010,"Zimmerpflanze, Flamingoblume",Anthurie
+3011,Zierspange für Frisuren,Haarnadel
+3012,Ziesel,Erdhoernchen
+3013,Zimmerpflanze,Efeutute
+3014,Zigarettenmarke,Chesterfield
+3015,Zigarettenmarke,Caballero
+3016,Zimmerpflanze,Echeveria
+3017,Zierpflanze,Sternblume
+3018,zielstrebig Handelnder,Aktivist
+3019,Zerstörung,Demolierung
+3020,zielbewusst Handelnder,Aktivist
+3021,Zeugnis,Dokument
+3022,Ziererei,Umgangsform
+3023,Zierpflanze,Windroeschen
+3024,Zierelement der romanischen Baukunst,Rundstab
+3025,Zierbildchen,Vignette
+3026,Zerstreuung,Ablenkung
+3027,"zerstreut, abgelenkt",unaufmerksam
+3028,Zierblumengattung,Sauerklee
+3029,Zierpflanze,Kalanchoe
+3030,Zerwürfnis,Zwietracht
+3031,Ziergrundstück,Blumengarten
+3032,Zerstörung,Destruktion
+3033,Zerwürfnis,Widerstreit
+3034,"zerzaust, wirr",strubbelig
+3035,zielstrebige Wissensaufnahme,Lerneifer
+3036,Zerstörungswut,Vandalismus
+3037,zierliches Riechorgan,Stupsnase
+3038,ziellos wandern,stromern
+3039,Zierde vieler Gärten,Gartenzwerg
+3040,Zerstörung eines Hohlkörpers,Implosion
+3041,Ziegenjunges,Zicklein
+3042,Ziergehölz,Hundsbeere
+3043,"Zier-, Schnittblume",Inkalilie
+3044,zentraler Bereich eines Gebiets,Kernzone
+3045,zentraler Ort in einer Ansiedlung,Marktplatz
+3046,Zentrum,Innenstadt
+3047,Zeppelin,Luftschiff
+3048,zentrales Bauteil des Kernreaktors,Brennelement
+3049,zerstörerische Kraft eines Orkans,Naturgewalt
+3050,zerknirscht,reuevoll
+3051,Zellverbund im Körper,Bindegewebe
+3052,Zerstäuber,Atomiseur
+3053,zerstörerische Naturgewalt,Unwetter
+3054,"zerrüttet, vernichtet",ruiniert
+3055,zentralafrik. Gewässer,Albertsee
+3056,zentraler Grundgedanke,Leitidee
+3057,zerschlagene Teile,Truemmer
+3058,zerstäuben,spruehen
+3059,zermürben,aufreiben
+3060,zermürbt,entnervt
+3061,zerstört,demoliert
+3062,zerknirscht,reumuetig
+3063,zentrale Gestalt,Protagonist
+3064,Zensurenerteilung,Benotung
+3065,zensieren,beurteilen
+3066,Zentrum eines Feuers,Brandherd
+3067,Zeitungsrubrik,Feuilleton
+3068,Zeitmesser auf Schiffen,Glasenuhr
+3069,Zeitlupe,Filmtrick
+3070,"Zeitvertreib, z. B. Domino",Legespiel
+3071,Zeiterfassungsgerät,Stechuhr
+3072,Zeittabelle,Kalender
+3073,Zeitungsanzeigenaufgeber,Inserent
+3074,Zeitung am späten Nachmittag,Abendausgabe
+3075,Zeiteinheit in der Astronomie,Sterntag
+3076,Zeiteinteilung,Managing
+3077,Zellglas,Zellophan
+3078,Zeitungsbote,Austraeger
+3079,zeitweilige Strassenverlegung,Umleitung
+3080,Zeitungswesen für die Region,Lokalpresse
+3081,Zeitungsbeilage,Supplement
+3082,Zeitungen von heute,Tagespresse
+3083,zeitlich beschränken,befristen
+3084,zeitlich festlegen,terminieren
+3085,Zeitraum vor dem Abitur,Oberstufe
+3086,zeitlich begrenzt,befristet
+3087,Zeitpunkt vor dem Abend,Tagesende
+3088,Zeitrechnung,Chronologie
+3089,zeitlich,temporal
+3090,zeitgemäße Frisuren,Haarmode
+3091,Zeitmaßlehre,Rhythmik
+3092,Zeitmesser,Standuhr
+3093,Zeitungsabonnent,Bezieher
+3094,zeitgemäße Accessoires,Modeartikel
+3095,Zeitanzeiger,Standuhr
+3096,Zeitangabe im Verkehr,Parkdauer
+3097,zeitlich unregelmäßig,azyklisch
+3098,Zeitmesser für Frauen,Damenuhr
+3099,zeitlich fortgeschritten,gealtert
+3100,Zeitgenosse,Mitmensch
+3101,Zeitungsträger,Zubringer
+3102,Zeitraum von sechs Monaten,Halbjahr
+3103,Zellkern,Zytoblast
+3104,Zeitmessgerät,Quarzuhr
+3105,Zeittafel  (Zug),Fahrplan
+3106,Zeitkontrollgerät,Stechuhr
+3107,Zaunmaterial,Stacheldraht
+3108,Zeichner,Grafiker
+3109,Zeit der Sommersonnenwende,Mittsommer
+3110,Zeichen der Herrschaft,Insignien
+3111,Zeitabstand,Intervall
+3112,Zeit der Sonnenwende im Juni,Mittsommer
+3113,Zeit verschwenden,troedeln
+3114,Zaubernuss,Hamamelis
+3115,Zeichen der Promotion,Doktorhut
+3116,Zauberkünstler,Mentalist
+3117,Zeit der Geschlechtsreife,Pubertaet
+3118,Zeichnung der Pneus,Reifenprofil
+3119,Zauberwort,Simsalabim
+3120,Zeichen des Tierkreises,Wassermann
+3121,Zedent,Glaeubiger
+3122,Zeichen bei Zuchttieren,Ohrmarke
+3123,Zebraspinne,Wespenspinne
+3124,Zeichen des Tierkreises,Jungfrau
+3125,Zeit der Lohnstagnation,Nullrunde
+3126,Zeichen der Zuneigung,Liebesbrief
+3127,Zehnpfennigstück,Groschen
+3128,Zeichen der Geneigtheit,Gunstbeweis
+3129,zahlungsunfähig,illiquid
+3130,zahlenmässig,numerisch
+3131,Zahlwort,Numerale
+3132,Zahlungsverpflichtungen,Schulden
+3133,Zahnärzte,Dentisten
+3134,Zapfstellenbediener,Tankwart
+3135,Zahlungsmittel,Geldkarte
+3136,zahm,friedlich
+3137,Zarin,Katharina
+3138,Zauberer der Artusrunde,Klingsor
+3139,zartfühlend,empfindsam
+3140,"zart, fein",zierlich
+3141,zähmen,baendigen
+3142,zärtliche Anrede für einen Mann,Liebster
+3143,Zahnfleischentzündung,Gingivitis
+3144,Zahlungsmittel bei Naturvölkern,Muschelgeld
+3145,Zahlungsfähigkeit,Bonitaet
+3146,zarter Blumengeruch,Fliederduft
+3147,Zahlungsaufschub,Stundung
+3148,"zärtliche, liebevolle Äußerung",Kosewort
+3149,Zauberin,Magierin
+3150,Zarenname,Alexander
+3151,Zahlung des Arbeitsentgelts,Loehnung
+3152,Zarenherrschaft,Zarismus
+3153,Zahlwort,Siebente
+3154,"Zank, Streit",Unfriede
+3155,Zahlungsunfähigkeit,Insolvenz
+3156,z. B. dreimal pro Woche,tageweise
+3157,Zahl mit neun Nullen,Milliarde
+3158,Zahlenglücksspiel,Lotterie
+3159,z. B. Vormittag,Tageszeit
+3160,z. Respiration benötigtes Gasgemisch,Atemluft
+3161,z. B. Schnecke,Weichtier
+3162,Zahlenfolge für Fernsprechteilnehmer,Rufnummer
+3163,z. B. Schwefel und Kohlenstoff,Nichtmetalle
+3164,Yogahaltung,Lotossitz
+3165,z.B. Kohlendioxid,Klimagas
+3166,Yucca,Palmlilie
+3167,"z. B. Tenor, Alt, Sopran",Stimmlage
+3168,zähe Geduld,Ausdauer
+3169,zähflüssiges Bienenprodukt,Honigseim
+3170,z. B. Kuh oder Schaf,Nutztier
+3171,"z. B. Kuh, Schwein oder Schaf",Nutzvieh
+3172,z. B. Kohlendioxid,Treibhausgas
+3173,wütend,widerwaertig
+3174,Zahlen nach unten glätten,abrunden
+3175,Zahlenfolge für das Telefon,Rufnummer
+3176,z. B. Russland,Gusstaat
+3177,"z. B. Golf, Fußball",Rasensport
+3178,Wunschbild,Hochziel
+3179,Würfelqualle,Seewespe
+3180,würziger Weichkäse,Limburger
+3181,Würztunke,Marinade
+3182,"Wunsch, andere zu übertreffen",Wetteifer
+3183,Würfelspiel,Backgammon
+3184,Würzmittel,Meersalz
+3185,wünschen,intendieren
+3186,"würdevoll, erhebend",feierlich
+3187,Wurzelfüsser,Testazee
+3188,Wunsch,Ansinnen
+3189,wünschen,erhoffen
+3190,Würzzusatz,Glutamat
+3191,Wust,Unordnung
+3192,"würzig, wohlriechend",aromatisch
+3193,Wurfmaschine,Katapult
+3194,Würzsubstanz für Suppen und Konserven,Glutamat
+3195,würzig-süßes Gebäck,Honigkuchen
+3196,wundervoll,himmlisch
+3197,"Wunsch, oft wegzufahren",Reiselust
+3198,Wunsch etwas zu erwerben,Kauflust
+3199,Wundpuder,Streupulver
+3200,Würzmittelbehälter,Salzfass
+3201,Wurzelgemüse,GelbeRuebe
+3202,Würzflüssigkeit,Obstessig
+3203,wörtlich anführen,zitieren
+3204,Wortwechsel,Gespraech
+3205,Wucherung,Verdickung
+3206,Wunderblumengewächs,Bougainville
+3207,Wortgefecht,Kabbelei
+3208,Wortgefecht,Streiterei
+3209,Wortteil,Stammsilbe
+3210,Wörterverzeichnis im Fremdsprachenkurs,Vokabelheft
+3211,wortgewandt,beredsam
+3212,wunderbar,herrlich
+3213,wortlos,nonverbal
+3214,Wucherer,Kredithai
+3215,Wörterverzeichnis,Vokabular
+3216,Wortfolge mit indem,Modalsatz
+3217,Worte eines Singstücks,Liedtext
+3218,Wortschatz,Vokabular
+3219,wortkarg,einsilbig
+3220,wörtlich wiedergeben,zitieren
+3221,Wörterbuch für eine Mundart,Idiotikon
+3222,Wortschwall,Redefluss
+3223,Wohngemeinschaft,Haushalt
+3224,Wohnwagen,Reisemobil
+3225,wohlriechendes Wachslicht,Duftkerze
+3226,Wort der Verkehrsplaner,beampeln
+3227,wohltätige Organisation,Hilfswerk
+3228,Wohnsitz eines Waldbeamten,Forsthaus
+3229,Wohltätigkeitsorganisation,Hilfswerk
+3230,Wollstoff,Kammgarn
+3231,Wohnung eines Eremiten,Einsiedelei
+3232,Wohngeld mit Heizung,Warmmiete
+3233,wollenes Beinkleid,Tuchhose
+3234,Wohlstand,Reichtum
+3235,Wohnortwechsler,Umsiedler
+3236,Wohlwollen,Gewogenheit
+3237,Wohngebäudeeingang,Haustuer
+3238,wolkenlos während der Nacht,sternenklar
+3239,wolkenlos in der Nacht,sternklar
+3240,wollig,flauschig
+3241,Wolfsfuß,Baerlapp
+3242,Wölbung,Ausbuchtung
+3243,Wölbung über dem Portal,Torbogen
+3244,Wolfsmilchgewächs,Christusdorn
+3245,wohnhaft,ansaessig
+3246,Wölfin in der Fabel,Gieremund
+3247,Wollstoffweberei,Tuchfabrik
+3248,Wohnungsnehmerin,Mieterin
+3249,Wohngebäude,Reihenhaus
+3250,Wohnmöbel,Garnitur
+3251,Wohn- oder Geschäftshaus,Gebaeude
+3252,Woilach,Satteldecke
+3253,wohltätig,karikativ
+3254,Wohnzimmermöbel,Sideboard
+3255,Wischlappen,Staubtuch
+3256,wissenschaftl. Aufsatz,Abhandlung
+3257,"Wissen, Erfahrung",Kenntnis
+3258,Witterung bei einer Fahrt in den Urlaub,Reisewetter
+3259,witzige Erzählung,Anekdote
+3260,wissenschaftl. Theorem,Lehrsatz
+3261,wohlhabend,vermoegend
+3262,Wissenschaftler,Demograf
+3263,Wissenschaftsgruppe an der Uni,Fakultaet
+3264,Wohllaut,Euphonie
+3265,wohlhabend,beguetert
+3266,woanders deponieren,verlagern
+3267,wissentlich,mutwillig
+3268,wohlproportioniert,ebenmaessig
+3269,Witterung an der See,Meeresklima
+3270,Witzbold,Spassvogel
+3271,Witzzeichner,Cartoonist
+3272,Wisent,Wildrind
+3273,Wohlbefinden,Gesundheit
+3274,wissenschaftl. Aussage,Lehrsatz
+3275,wissenschaftl. Versuch,Experiment
+3276,witziger Reklameeinfall,Werbegag
+3277,"Wissenschaftler, Forscher",Gelehrter
+3278,wispern,fluestern
+3279,wissenschaftl. Entdecker,Forscher
+3280,Wissensdurst,Neugierde
+3281,"witzig, spaßig",humorvoll
+3282,Wochentag mit viel Niederschlag,Regentag
+3283,witziges Geschichtchen,Anekdote
+3284,"Wissensdurst, Wissensdrang",Neugierde
+3285,wissenschaftl. Denker,Philosoph
+3286,witzige Wörterverdrehung,Wortspiel
+3287,wohl durchdacht,ueberlegt
+3288,Wochentag,Dienstag
+3289,Winzerpflanze,Rebstock
+3290,Wintersportutensil,Eisstock
+3291,Wirkung,Einfluss
+3292,Wirtschaftszweig,Industrie
+3293,wirtschaftlich,oekonomisch
+3294,Wintersportgebiet,Skiregion
+3295,wirkungsvoll,effektiv
+3296,Wirtschaftszweig,Einzelhandel
+3297,winziger Tropfen,Spritzer
+3298,wirtschaftl. Situation,Finanzlage
+3299,Wintersportgerät,Eisstock
+3300,Wintersportgerät,Snowboard
+3301,"wirklicher, gegebener Umstand, Faktum",Tatsache
+3302,Wirkungsstätte Albert Schweitzers,Lambarene
+3303,Wirtschaftlichkeit,Oekonomie
+3304,Wintersportstätte,Eispalast
+3305,wirksam und wirtschaftlich,effizient
+3306,Wirkungsweise,Funktion
+3307,wirklicher Umstand,Tatsache
+3308,Wirt,Gastgeber
+3309,winzige Menge,Quentchen
+3310,Wintersportgerät (2 W.),CarvingSki
+3311,Wirklichkeitssinn,Realismus
+3312,Wintersportgerät,Zweierbob
+3313,winzige Märchengestalt,Daeumling
+3314,wirtschaftl. Stagnation,Nullwachstum
+3315,Wirklichkeit,Realitaet
+3316,Wirkungskraft,Vermoegen
+3317,Wintersportler,Biathlet
+3318,Wintersporttrainer,Skilehrer
+3319,wirkungsvoll,effektvoll
+3320,wirbelloses Tier,Regenwurm
+3321,Wintersportzubehör,Skistock
+3322,Wirbelsturm,Windhose
+3323,Wintersportferien,Skiurlaub
+3324,wirr,verworren
+3325,"wirkungsvoll, rationell",effizient
+3326,Winzerbetrieb,Kelterei
+3327,Winzer,Weinbauer
+3328,Winzerarbeit,Weinanbau
+3329,Wirbelsturmerscheinung,Wasserhose
+3330,Wirkungsort von Albert Schweitzer,Lambarene
+3331,"wirtschaftlich, effektiv",rationell
+3332,wirr,zottelig
+3333,Wirkung zeigen,reagieren
+3334,Wirbelsäule,Rueckgrat
+3335,wirklichkeitsecht,lebensnah
+3336,Wintersportanlage,Skipiste
+3337,Windrichtungsanzeiger,Wetterhahn
+3338,Wintersportart,Eislaufen
+3339,Winterendivie,Eskariol
+3340,Winterniederschlag,Altschnee
+3341,Windfahne auf Kirchtürmen,Wetterhahn
+3342,Wintersportanlage,Rodelbahn
+3343,Windtuch an der Mastquerstange,Rahsegel
+3344,Wintersportart,Eiskunstlauf
+3345,Wille zur Hingabe,Opfermut
+3346,Wintersportart,Eissegeln
+3347,willkürlich,arbitraer
+3348,willfährig,gehorsam
+3349,Wintersportart,Skispringen
+3350,Winkelmesser,Goniometer
+3351,Wintersportart,Skiwandern
+3352,Wintersportdisziplin,Skeleton
+3353,Winterfahrzeug,Schneemobil
+3354,Wintersportanlage,Kunsteisbahn
+3355,Winter-Fußbekleidung,Pelzschuh
+3356,Winkelfunktion,Kosekans
+3357,Winkelfunktion,Kotangens
+3358,Winterapfel,Jonathan
+3359,Wintersport bei Flutlicht,Nachtskilauf
+3360,Wintersportanlage,Eisstadion
+3361,Wintersportdisziplin,Skicross
+3362,Wintersportart,Eisschiessen
+3363,willenlos,gehorsam
+3364,Wind nach Südosten,Nordwest
+3365,winterl. Wettlauf,Skirennen
+3366,Winterspaß,Eisbaden
+3367,winterliche Figur,Schneemann
+3368,windbewegter Sandhügel,Wanderduene
+3369,winterliches Gebilde,Eiszapfen
+3370,winterlicher Wettkampf,Bobrennen
+3371,willfährig,gefuegig
+3372,Wikinger,Waraeger
+3373,Wikingerstadt,Haithabu
+3374,wildes Dickicht,Gestruepp
+3375,Wildgericht,Rehkeule
+3376,Wiesenkraut,Geissfuss
+3377,Wildabschussperiode,Jagdzeit
+3378,Wiesenpflanze,Schafgarbe
+3379,Wiener U-Bahn-Station,Gasometer
+3380,Wiesenblume,Brunelle
+3381,Wiesenfläche,Grasland
+3382,wildes Herumtoben,Tollerei
+3383,Wildkraut auf Wiesen,Sauerampfer
+3384,Wiesenpflanze,Dotterblume
+3385,Wildform der Rinder,Auerochse
+3386,Wiesenpflanze,Hornklee
+3387,Wiesenpflanze,Loewenzahn
+3388,Wildfrucht,Sanddorn
+3389,Wildblume,Heckenrose
+3390,Wiener Bezirk,Grinzing
+3391,Wiesenblume,Braunelle
+3392,Widerwille,Widerstreben
+3393,Widerstand,Beschwerde
+3394,Widerstand,Festigkeit
+3395,Widerspruchsgeist,Krakeeler
+3396,wie ein Elternteil geliebte Frau,Ersatzmutter
+3397,wie betäubt,benommen
+3398,Widerstandsfähigkeit,Resistenz
+3399,widerstandsfähig,beharrlich
+3400,widerstandslos,resigniert
+3401,widerspenstig,verschlossen
+3402,Widerwärtigkeit,Ungemach
+3403,Widerstand,Bockigkeit
+3404,widerwillig,verhasst
+3405,Widerspruchsgeist,Noergler
+3406,Widerstreit,Kollision
+3407,wiederholtes Essen von Süssem,Nascherei
+3408,widerstandsfähig,resistent
+3409,Widerstand,Empoerung
+3410,widerstandsfähig,gestaehlt
+3411,widerstrebend,unfreiwillig
+3412,widerwärtig,widerlich
+3413,Widerstand,Sperenzchen
+3414,Widerstand,Anfechtung
+3415,Widersprechung,Einspruch
+3416,Widerwille,Aversion
+3417,Widerspruch,Paradoxie
+3418,Widerstandsfähigkeit,Zaehheit
+3419,widerstehen,ausharren
+3420,Widerstand,Ablehnung
+3421,Widerspruch,Entgegnung
+3422,widerwärtig,scheusslich
+3423,Widerspenstigkeit,Ungehorsam
+3424,Widerspruchsgeist,Knurrhahn
+3425,widerstandsfähig,geschuetzt
+3426,widersprüchlich,inkonsequent
+3427,Widerstand,Ungehorsam
+3428,Widerspruchsgeist,Meckerer
+3429,Widerstand,Sabotage
+3430,widerstandslos,gefuegig
+3431,Widerspruchsgeist,Schreier
+3432,Widerstand,Resistenz
+3433,Widerspruchsgeist,Zankteufel
+3434,widerstandsfähig,unbeugsam
+3435,Widerstreit,Zwiespalt
+3436,widerstandsfähig,energisch
+3437,widersprechen,entgegnen
+3438,Widerstand,Reaktion
+3439,widerstandsfähig machen,festigen
+3440,Widerwille,Schauder
+3441,widerwärtig,furchtbar
+3442,widerstandsfähig,gediegen
+3443,Widerstand,Hindernis
+3444,widerstandsfähig,hartnaeckig
+3445,widerstandsfähig machen,staehlen
+3446,Widersprüchlichkeit,Inkonsistenz
+3447,widerstandsfähig,bruchfest
+3448,widerstandsfähig,kraftvoll
+3449,widerspenstig,renitent
+3450,Wiederauftreten,Comeback
+3451,wie es sich gehört,gebuehrend
+3452,Widerstandsfähigkeit,Immunitaet
+3453,Widerwille,Ueberdruss
+3454,widerstandsfähig,unermuedlich
+3455,Widerwort,Einspruch
+3456,Widerstand,Meuterei
+3457,Widerstandsfähigkeit,Haltbarkeit
+3458,Widerstreit,Gegensatz
+3459,Widerstand leisten,bekaempfen
+3460,Widerstandskämpfer,Partisan
+3461,widersprüchlich,kontraer
+3462,widerstandsunfähig,zermuerbt
+3463,widerspiegeln,reflektieren
+3464,Widerstandsfähigkeit,Robustheit
+3465,Widerstand,Aufstand
+3466,Widerspruchsgeist,Murrkopf
+3467,wieder verflüssigter Dampf,Destillat
+3468,widerwillig,scheusslich
+3469,Widerstand,Defensive
+3470,widerstrebend,widerwillig
+3471,Widerwille,Ablehnung
+3472,Widerstand,Hinderung
+3473,widerstrebend,ablehnend
+3474,widerwillig,abgeneigt
+3475,widersprechend,kontraer
+3476,widersprechen,dementieren
+3477,widerstandsfähig,krisenfest
+3478,Widerstreit,Konflikt
+3479,Widerspruchsgeist,Miesmacher
+3480,widersprechen,anfechten
+3481,Widerspruch,Paradoxon
+3482,"widerwärtig, scheusslich",abstossend
+3483,Widerstand,Abneigung
+3484,widerwärtig,unschoen
+3485,Widerstand,Gegenwirkung
+3486,Widerspruchsgeist,Quengler
+3487,Widerstand,Verteidigung
+3488,Widerstand,Auflehnung
+3489,Widerstand,Gegenwind
+3490,Widerspruchsgeist,Rechthaber
+3491,Widerstand leisten,torpedieren
+3492,Widerstand,Rebellion
+3493,widerwärtig (2 W.),EkelErregend
+3494,widerwärtig,schleimig
+3495,Widerstand,Antagonismus
+3496,Widerspruchsgeist,Raesonierer
+3497,Widerspruchsgeist,Kritiker
+3498,Widerstand,Widerstreben
+3499,Widerspruchsgeist,Wortklauber
+3500,widerstehen,aushalten
+3501,Widmung,Zueignung
+3502,Widerstand,Verweigerung
+3503,Widerspruchsgeist,Kampfhals
+3504,widerwillig,widerwaertig
+3505,widersprechen,bestreiten
+3506,widerstandsfähig,unnachgiebig
+3507,Widerwärtigkeit,Schlamassel
+3508,wiederherstellbar,reparabel
+3509,Widerstreit,Antagonismus
+3510,Widerstand,Feindschaft
+3511,widerwärtig,abscheulich
+3512,wie zu Hause,heimisch
+3513,Widerstand leisten,blockieren
+3514,widerstandslos,kampflos
+3515,Wiederhersteller von Kunstwerken,Restaurator
+3516,widerstandsfähig,zielstrebig
+3517,Widerstand,Starrsinn
+3518,widerstandsfähig,durchhaltend
+3519,wieder in Ordnung bringen,sanieren
+3520,Widerwille,Missbehagen
+3521,Widerspruchsgeist,Meckerfritze
+3522,Widerstandsmesser,Ohmmeter
+3523,Widerspruch,Diskrepanz
+3524,widerspenstig,trotzkoepfig
+3525,Widerstand leisten,verhindern
+3526,Widerstreit,Kontrast
+3527,Widerspruch,Opposition
+3528,Widerstand,Gegendruck
+3529,Widerspruch,Einspruch
+3530,widerwärtig,ekelhaft
+3531,widerstandsfähig,baumstark
+3532,Widerstandsbewegung,Guerilla
+3533,widerstandsfähig,standfest
+3534,Widerstand leisten,vereiteln
+3535,Widerstand,Weigerung
+3536,widerstandsfähig,langlebig
+3537,widerstandsfähig,unangreifbar
+3538,widerstehen,straeuben
+3539,widerspenstig,unbequem
+3540,widerwärtig,graesslich
+3541,widerstandsfähig,standhaft
+3542,Wiederaushändigung,Rueckgabe
+3543,widerstrahlen,reflektieren
+3544,Widerstand,Renitenz
+3545,widersprüchlich,inkonsistent
+3546,widerstehen,durchhalten
+3547,widersprechen,opponieren
+3548,Widerstand,Gegenkraft
+3549,Widerstand,Opposition
+3550,Widerstand leisten,unterbinden
+3551,widerstandsfähig machen,immunisieren
+3552,Widerstand,Einspruch
+3553,widerstandsfähig,zaehlebig
+3554,widerwärtig,abschreckend
+3555,Widerspenstigkeit,Renitenz
+3556,Widerspiegelung,Reflexion
+3557,widerstrebend,angewidert
+3558,widerwärtig,degoutant
+3559,Widerspruchsgeist,Sonderling
+3560,widerstandsfähig,wehrhaft
+3561,widerstandsfähig,ausdauernd
+3562,Widerspruchsgeist,Streithammel
+3563,Widerspruchsgeist,Streithahn
+3564,widersprechen,protestieren
+3565,Widerstandsbewegung,Untergrund
+3566,widerwillig,abscheulich
+3567,widerstandsfähig,bestaendig
+3568,Widerspruch,Gegenrede
+3569,widerwillig,aergerlich
+3570,Widerwille,Verdruss
+3571,Wiederverwendung,Recycling
+3572,Widerstand,Widerspruch
+3573,wiederverwerten,recyceln
+3574,Widerspruch,Gegensatz
+3575,widerstandsfähig,abgehaertet
+3576,widerwärtig,haesslich
+3577,Widerspruchsgeist,Krittler
+3578,widerstrebend,abgeneigt
+3579,Widerwille,Abneigung
+3580,Widerstand,Gegensatz
+3581,widerstandsfähig,dauerhaft
+3582,Widerspruchsgeist,Besserwisser
+3583,wie ein Gitterstoff,netzartig
+3584,widerstandsfähig,athletisch
+3585,widersprechen,aufbegehren
+3586,widerstandsfähig,stahlhart
+3587,widersprechen,gegenreden
+3588,Widerhalt,Gegenkraft
+3589,widersetzen,revoltieren
+3590,widerlegen,entkraeften
+3591,widersetzen,querlegen
+3592,widerborstig,aufsaessig
+3593,widersinnig,verfehlt
+3594,Widder,Schafbock
+3595,widerrechtlicher Nachdruck,Raubdruck
+3596,Widerrede,Einspruch
+3597,widerfahren,zustossen
+3598,Widersacher,Konkurrent
+3599,widersinnige Behauptung,Paradoxon
+3600,widerrechtlich,illegitim
+3601,widerrechtliche Veröffentlichung,Raubdruck
+3602,"widerfahren, sich ereignen",passieren
+3603,Wettstelle auf Rennplätzen,Totalisator
+3604,widerspenstig,bockbeinig
+3605,widerrechtlich,ungesetzlich
+3606,Widersacher,Antagonist
+3607,widerborstig,ungehorsam
+3608,Widerschein des Polareises,Eisblink
+3609,Widerrede,Entgegnung
+3610,widersetzen,aufmucken
+3611,widerrechtlich,rechtswidrig
+3612,wichtig,vorrangig
+3613,Wettkampfstätte,Sportfeld
+3614,widerlich,verhasst
+3615,widerspenstig,unfuegsam
+3616,widerspenstig,aufsaessig
+3617,Widersacherin,Gegnerin
+3618,Widersacher,Kontrahent
+3619,Widersinn,Absurditaet
+3620,Wettkampfart im Radsport,Tandemrennen
+3621,widerrechtlich,irregulaer
+3622,widersetzen,auflehnen
+3623,Widerpart,Gegenseite
+3624,widersetzen,rebellieren
+3625,Wetterlage am Äquator,Tropenklima
+3626,Wichtigkeit,Importanz
+3627,Wettschein,Tippzettel
+3628,widerrechtliche Besitzergreifung,Usurpation
+3629,Widerschein,Spiegelung
+3630,wichtiger Baustein der Eiweisskörper,Aminosaeure
+3631,widerspenstig,stoerrisch
+3632,Widersacher,Widerpart
+3633,wetterkundlicher Begriff,Kaeltesturz
+3634,wichtig,wissenswert
+3635,Widersacher,Gegenpart
+3636,Widerborstigkeit,Ungehorsam
+3637,widerrufen,stornieren
+3638,widerlich,abstossend
+3639,widerrufen,revozieren
+3640,Widerruf,Berichtigung
+3641,wider,entgegen
+3642,widerlich,grauenhaft
+3643,Widerrufung eines Auftrags,Stornierung
+3644,widersetzen,aufmurren
+3645,Widerruf,Zuruecknahme
+3646,widerspenstig,refraktaer
+3647,widersinnig,unbegruendet
+3648,widersetzen,opponieren
+3649,widerrufen,annullieren
+3650,widersinnig,unlogisch
+3651,Wettkampf im Pferdesport,Reitturnier
+3652,widersetzlich,stoerrisch
+3653,Wettkampfprinzip (2 W.),KoSystem
+3654,Wetterschutz,Regendach
+3655,Widernatürlichkeit,Perversitaet
+3656,widerlich,greulich
+3657,Widerpart,Opponent
+3658,widerlich,ekelhaft
+3659,Widersinnigkeit,Absurditaet
+3660,widerrufen,dementieren
+3661,Wettkampflehre,Athletik
+3662,wetterkundlicher Begriff,Kaeltewelle
+3663,widerborstige Person,Kratzbuerste
+3664,widersetzlich,aufsaessig
+3665,widerborstig,renitent
+3666,widerlich,haesslich
+3667,widersetzlich,rebellisch
+3668,wetterkundlicher Begriff,Kaltfront
+3669,Wettprognose,Tototipp
+3670,Wickelwurz,Bergenie
+3671,widerspenstig,widerborstig
+3672,widerrechtlich,gesetzwidrig
+3673,Wichtigkeit,Relevanz
+3674,wichtiges Ereignis,Erlebnis
+3675,Widerpart,Antipode
+3676,widerfahren,geschehen
+3677,widerrechtlich,verboten
+3678,widerlich,abscheulich
+3679,widerspenstig,querkoepfig
+3680,Widersacher,Gegenspieler
+3681,Widerrufung eines Auftrags,Abbestellung
+3682,widerspenstig,halsstarrig
+3683,widersetzen,straeuben
+3684,Widersacher,Opponent
+3685,Wickenart,Saubohne
+3686,Widerschall,Spiegelung
+3687,widerspenstig,aufmuepfig
+3688,widersetzlich,ungehorsam
+3689,wider Willen,gewaltsam
+3690,Wichtiges kurz aufschreiben,notieren
+3691,Widerling,Scheusal
+3692,widerrechtlich,unbefugt
+3693,Widersinnigkeit,Paradoxie
+3694,Widerruf,Annullierung
+3695,wichtig,elementar
+3696,Widersacher,Erzfeind
+3697,Widersinnigkeit,Paradoxon
+3698,widerspenstig,ungehorsam
+3699,wichtige Arterie,Halsader
+3700,Widerpart,Antagonist
+3701,widerborstig,unfreundlich
+3702,widerborstig,abweisend
+3703,Widerschall,Reflexion
+3704,widerlich,geschmacklos
+3705,widerborstig,aufmuepfig
+3706,wichtiges Geldinstitut,Grossbank
+3707,widersetzlich,renitent
+3708,Widersacher,Antipode
+3709,Wichtigtuer,Maulheld
+3710,"wichtiger Teil, Kern",Herzstueck
+3711,widersetzen,aufbegehren
+3712,widerspenstig,starrsinnig
+3713,Widerhall,Resonanz
+3714,Widerrede,Widerspruch
+3715,Widerruf,Revokation
+3716,westgerman. Volksstamm,Cherusker
+3717,Westeuropäer,Franzose
+3718,Wetterbegriff,Sturmtief
+3719,Wettbewerb,Konkurrenz
+3720,westgerman. Volksstamm,Alemannen
+3721,westeurop. Grossstadt,Marseille
+3722,westslaw. Volk,Tschechen
+3723,westfranz. Badeort (2 W.),SaintMalo
+3724,Westfranzösin,Bretonin
+3725,Wetterbekleidungsstück,Lodenmantel
+3726,westfranz. Halbinsel,Bretagne
+3727,wetterfeste Kleidung,Regenmantel
+3728,westgerman. Volksstamm,Angelsachsen
+3729,westeurop. Grossstadt,Sheffield
+3730,westind. Insel,Guadeloupe
+3731,Westgermane,Alemanne
+3732,westenähnliches Überkleid,Chasuble
+3733,westfranz. Landschaft,Normandie
+3734,westgerman. Volksstamm,Langobarden
+3735,Westasiat,Pakistani
+3736,Westafrikaner,Senegalese
+3737,Westafrikanerin,Nigerianerin
+3738,Westafrikaner,Nigerianer
+3739,wertloses Wertpapier,Nonvaleur
+3740,wertvolles Essbesteck,Tafelsilber
+3741,wertloses Zeug,Kleinkram
+3742,Wertloses,Wenigkeit
+3743,wertender Beurteiler,Kritiker
+3744,Wertpapierbesitzer,Aktionaer
+3745,wesentliche Überlegung,Kerngedanke
+3746,wertvolles Tischlermaterial,Edelholz
+3747,wertvolles Produkt trop. Bäume,Ebenholz
+3748,wertvoller Möbelbaustoff,Eschenholz
+3749,Wertpapierverwahrungsentgelt,Depotgebuehr
+3750,Wertpapierkäuferin,Anlegerin
+3751,wertvoller Möbelbaustoff,Eichenholz
+3752,wertvolles Mineral,Edelstein
+3753,Werkzeugmaschine,Drehbank
+3754,Wertpapierinhaber,Aktionaer
+3755,Wertpapiernotierung,Aktienkurs
+3756,Wespenart,Grabwespe
+3757,Wespenspinne,Zebraspinne
+3758,Werber in einer Zeitung,Inserent
+3759,Werkzeug der Bolzen,Nietpresse
+3760,Werkzeug,Loetkolben
+3761,"Werkstatt für Dentalprothesen, Kronen",Zahnlabor
+3762,Werkzeug,Drillbohrer
+3763,Werkzeug zum Reifenwechseln,Radkreuz
+3764,Werkzeug des Fleischers,Hackbeil
+3765,Werk eines Malers,Gemaelde
+3766,Werkzeug,Stecheisen
+3767,Werkzeug,Holzfeile
+3768,Werkstoff für getönte Scheiben,Rauchglas
+3769,"werbewirksam, auffällig",plakativ
+3770,Werbeschrift,Flugblatt
+3771,Werktätiger,Arbeiter
+3772,Werbeschrift,Prospekt
+3773,Werkstoff für Scheiben,Hartglas
+3774,Werkzeug,Lochzange
+3775,Werkzeug im Auto,Wagenheber
+3776,Werkzeug für Bolzenköpfe,Nietpresse
+3777,Werkzeug zum Graben,Schaufel
+3778,Werkstoff für Kfz.-Scheiben,Autoglas
+3779,Werkzeug zum Entrinden von Bäumen,Schaeleisen
+3780,Werk des Xenophon,Anabasis
+3781,Werkzeug für Holzarbeiten,Laubsaege
+3782,Werfall,Nominativ
+3783,Werkzeug,Sammetmesser
+3784,Werk von Martin Walser,Heimatlob
+3785,Werk der Unterhaltungsliteratur,Trivialroman
+3786,Werkzeug im Auto,Radkreuz
+3787,Weltanschauung,Kommunismus
+3788,Welser Wahrzeichen,Ledererturm
+3789,weltfremder Mensch,Traeumer
+3790,Weltwirtschaftsfaktor,Oelpreis
+3791,"Weltgegend, Fernost",Ostasien
+3792,wenigstens,zumindest
+3793,wenig intelligent,duemmlich
+3794,weltweit,universal
+3795,wenden,umkehren
+3796,Werbepapier,Faltblatt
+3797,wenn es sein muss,notfalls
+3798,weltanschaulich,ideologisch
+3799,Werbefläche,Plakatwand
+3800,wenig wirksam,ineffektiv
+3801,wenig redend,wortkarg
+3802,Weltgeschichte,Historie
+3803,weltfremder Theoretiker,Ideologe
+3804,weniger wichtige Romangestalt,Nebenfigur
+3805,Weltraumfahrt,Astronautik
+3806,weniger bedeutend,nachgeordnet
+3807,Werbemittel des Einzelhandels,Schaufenster
+3808,Weltmeer,Atlantik
+3809,Wende um die eigene Achse,Umdrehung
+3810,Welt der Kleinlebewesen,Mikrokosmos
+3811,weniger konzentriert,verduennt
+3812,Weltenbummler,Globetrotter
+3813,wendig,gelenkig
+3814,wenn es keine andere Möglichkeit gibt,notfalls
+3815,wenigen zugänglich,versteckt
+3816,weniger bedeutsam,nachgeordnet
+3817,weltgrößte Landmasse,Eurasien
+3818,Wellness-Vergnügen,Aromabad
+3819,Weltraum,Universum
+3820,Weissweinsorte,Scheurebe
+3821,weitere Buchauflage,Neudruck
+3822,weiterhin,kuenftig
+3823,Weitertransport im Reiseverkehr,Transfer
+3824,weitmaschige Unterwäsche,Netzhemd
+3825,weiter nichts als,lediglich
+3826,weisses Pferd,Schimmel
+3827,weithin hörbar,lauthals
+3828,Weißkäse,Speisequark
+3829,Weisung,Massgabe
+3830,weiter Einzugsbereich,Grossraum
+3831,Weitwinkelobjektiv,Fischauge
+3832,weithin hörbar sein,schallen
+3833,weithin hörbar,lautstark
+3834,weite Flugentfernung,Langstrecke
+3835,Weiterbestand,Fortdauer
+3836,Weisung,Direktive
+3837,Weiterführung,Fortsetzung
+3838,Weisswein aus Mittelitalien,Frascati
+3839,weit entfernt von allem,entlegen
+3840,Weissfisch,Rotfeder
+3841,"weitersagen, preisgeben",verraten
+3842,Weinschaumcreme,Zabaione
+3843,Weinsorte,Cabernet
+3844,Weissagungstalent,Sehergabe
+3845,Weinschaumsoße,Chaudeau
+3846,Weinpresser,Kelterer
+3847,Weissagung,Prophezeiung
+3848,Weinpflanze,Rebstock
+3849,Weinprädikat,Spaetlese
+3850,Weinsorte,Frankenwein
+3851,Weintraubenart,Rebsorte
+3852,Weinort in Rheinhessen,Nierstein
+3853,weisse Gemüsewurzel,Pastinake
+3854,Weinort an der Ruwer,Sommerau
+3855,Weinbaufachmann,Oenologe
+3856,weinerlich nörgeln,quengeln
+3857,Weingeist,Spiritus
+3858,Weinbäuerin,Winzerin
+3859,Weinberg,Rebenhuegel
+3860,Weihnachtssymbol,Christbaum
+3861,Wein vom Bodensatz abgiessen,dekantieren
+3862,Weingebiet im Kt. VD,Chablais
+3863,Weinernte am Ende des Herbstes,Spaetlese
+3864,Weihnachtsgebäck,Spekulatius
+3865,Weinkaraffe,Dekanter
+3866,Weihnachtsgebäck,Lebkuchen
+3867,weinerlich,larmoyanz
+3868,weibl. Handwerkertitel,Meisterin
+3869,Weidenlaubsänger,Zilpzalp
+3870,weibl. Hormon,Oestrogen
+3871,weiches Tierhautprodukt,Ziegenleder
+3872,Weichlot,Loetzinn
+3873,weibl. Hormone,Oestrogene
+3874,weibl. Märchenfigur,Rosenrot
+3875,weibl. Waldtier,Rehgeiss
+3876,weibl. Juristenberuf,Richterin
+3877,weibl. Organ,Eileiter
+3878,weiches Wollgewebe,Kaschmir
+3879,weibl. Vorgesetzte,Leiterin
+3880,weibl. Marder,Daechsin
+3881,weibl. Vorgesetzte,Direktorin
+3882,weibl. Magier,Zauberin
+3883,weibl. Senatsmitglied,Senatorin
+3884,weibl. Kind,Maedchen
+3885,weich,flauschig
+3886,weibl. Leinwandstar,Filmdiva
+3887,Weide,Grasland
+3888,weicher Katzenfuss,Samtpfote
+3889,weibl. Schreitvogel,Stoerchin
+3890,wehmütig,elegisch
+3891,Wehranlage,Bollwerk
+3892,weibl. Geflügeltier,Perlhuhn
+3893,Wehranlagenteil,Stadttor
+3894,weibl. Geschlechtshormon,Oestrogen
+3895,Wehrturm,Bergfried
+3896,weibl. Adelstitel,Herzogin
+3897,weibl. Figur in Carmen,Mercedes
+3898,weibl. Geflügeltier,Haushuhn
+3899,weibl. Grautier,Eselstute
+3900,Wechselaussteller,Trassant
+3901,Wegnahme,Entwendung
+3902,wegfließen,ablaufen
+3903,Wechsel in eine höhere Spielklasse,Aufstieg
+3904,Wechselstromwiderstand,Impedanz
+3905,wechselhafte Witterung,Aprilwetter
+3906,Weggefährte,Begleiter
+3907,Weggenosse,Gefaehrte
+3908,Wegzeichen für Schiffe,Leuchtturm
+3909,Weg eines Stromes,Flusslauf
+3910,Wegfahrsperre für Parksünder,Radkralle
+3911,Wechselnehmer,Remittent
+3912,wegbringen,fortschaffen
+3913,Wechsel von Schauer und Sonnenschein,Aprilwetter
+3914,wechselseitiges Verhältnis,Beziehung
+3915,Wassermangel haben,duersten
+3916,Wasserschutzwall,Vordeich
+3917,Wassersportler,Windsurfer
+3918,Wasserkäfer,Gelbrand
+3919,Wasserverunreinigung,Truebung
+3920,Wasservogel,Wildente
+3921,Wasserstrasse,Aermelkanal
+3922,Wasserpflanze,Tannenwedel
+3923,Wasserreservoir,Wasserturm
+3924,Wassersturz bei Schaffhausen,Rheinfall
+3925,Wasserpflanze,Gruenalge
+3926,Wasserpflanzenforscherin,Algologin
+3927,Wassersportgerät,Surfbrett
+3928,Wasserverbrauchsmesser,Wasseruhr
+3929,Wasserreinigungsbecken,Klaeranlage
+3930,Wasservogel,Eistaucher
+3931,Wassersportanlage,Wellenbad
+3932,Wassernixe,Meerfrau
+3933,Wasserstrasse,Meerenge
+3934,wässrige Lösung im Fotolabor,Entwickler
+3935,Wasservogel,Moorente
+3936,Wassersportler,Schwimmer
+3937,"Wat-, Schnepfenvogel",Uferlaeufer
+3938,Wasserpflanze,Teichrose
+3939,Wassersportart,Wasserski
+3940,Wassernixe,Meerjungfrau
+3941,"WC, Waschraum",Toilette
+3942,was dies betrifft,insofern
+3943,Wäschestück,Kissenbezug
+3944,Wasserfahrzeugtyp,Bootsart
+3945,wasserdichter Seemannshut,Suedwester
+3946,Waschmaschinenart,Toplader
+3947,Wäschestück,Bettlaken
+3948,Wäschestück,Unterhemd
+3949,wasserhaltig,waessrig
+3950,Warte,Wachtturm
+3951,wasserabweisendes Gewebe,Wachstuch
+3952,Wasserfahrzeug,Lastkahn
+3953,Warteplatz für Mietautos,Taxistand
+3954,Wäschestück,Saunatuch
+3955,Wasserfarbenbild,Aquarell
+3956,Wasserbaumaßnahme,Stauwehr
+3957,Waschmittel,Gallseife
+3958,Wasserflugzeug,Flugboot
+3959,Wäschestück,Unterkleid
+3960,Wäscheherstellerin,Naeherin
+3961,Wasserfahrzeug mit Pedalantrieb,Tretboot
+3962,Wasserglätte,Aquaplaning
+3963,wasserdichter Stoff,Waterproof
+3964,Wasser aller Ozeane,Weltmeer
+3965,wärmedämmender Baustoff,Gasbeton
+3966,Warenangebot,Sortiment
+3967,wärmeunempfindlich,hitzefest
+3968,Ware,Handelsgut
+3969,Warenordner,Sortierer
+3970,warnend,widerlich
+3971,Warenzusteller,Lieferant
+3972,Warnsignal am Strand,Sturmball
+3973,warmes Herbstlicht,Oktobersonne
+3974,warmes Halstuch,Wollschal
+3975,Wärmegrad,Temperatur
+3976,Wangenknochen,Jochbein
+3977,warmes Getränk,Gluehwein
+3978,Wärmespender,Kachelofen
+3979,wärmendes Schlafzubehör,Wolldecke
+3980,Waren einführen,importieren
+3981,Warenhersteller,Fabrikant
+3982,Waranenart (2 W.),JemenWaran
+3983,Warendatenträger,Strichcode
+3984,Wärmespender,Radiator
+3985,Warmluftgebläse im Kfz.,Defroster
+3986,Warnsignal,Alarmzeichen
+3987,Wannenvorleger,Badematte
+3988,Warendepot,Lagerraum
+3989,Wärme verlieren,erkalten
+3990,Wappenzeichen,Wogenfeh
+3991,Warmluftgebläse an Kfz-Scheiben,Defroster
+3992,Waren erwerben,einkaufen
+3993,Warmwasserbehälter,Bettflasche
+3994,Warenkäufer,Abnehmer
+3995,Warenauslage,Schaufenster
+3996,Warenhaus mit Heimwerkerbedarf,Baumarkt
+3997,Wappentier,Doppeladler
+3998,wärmedämmendes Material für Fenster,Isolierglas
+3999,Wärmespender,Heizdecke
+4000,Warmhalter mit Kerze,Stoevchen
+4001,Wanddekorhandelsform,Tapetenrolle
+4002,Wanderprediger,Evangelist
+4003,Wanderweg mit Schautafeln,Lehrpfad
+4004,Walküre bei Wagner,Ortlinde
+4005,Wandbelag aus Zellstoff,Vliestapete
+4006,Wand aus in Boden gerammten Holzpfählen,Palisade
+4007,Wanderung im Gebirge,Bergtour
+4008,walzenförmig,zylindrisch
+4009,Wanderhändler,Hausierer
+4010,Walküre,Gerlinde
+4011,Wandergepäck,Rucksack
+4012,Wandverkleidung,Taefelung
+4013,Walliser Käsegericht,Raclette
+4014,Waldrebe,Clematis
+4015,Waldsturmschaden,Windbruch
+4016,Waldrebe,Klematis
+4017,Waldsportweg,Trimmpfad
+4018,Waldprodukt,Nutzholz
+4019,Waldwart,Foerster
+4020,Waldmeisterkaltgetränk,Maibowle
+4021,Waidwerk,Hasenjagd
+4022,Waldfacharbeiter,Forstwirt
+4023,Wahrzeichen von Wien (Ö),Stephansdom
+4024,Wahrzeichen von Rio de Janeiro,Zuckerhut
+4025,Wahrzeichen von Lübeck,Holstentor
+4026,während,indessen
+4027,während der Arbeitswoche,werktags
+4028,Wahlverwandter,Nennonkel
+4029,wahrscheinliche Siegerin,Favoritin
+4030,Wahrsagetalent,Sehergabe
+4031,wahrnehmbar,merklich
+4032,Wagneroper,Siegfried
+4033,Wahlmöglichkeit,Alternative
+4034,Wahrzeichen der Schweiz,Matterhorn
+4035,Währung im Wert senken,abwerten
+4036,wahrnehmen,erkennen
+4037,Wahrsager,Hellseher
+4038,waghalsiger Unternehmer,Spekulant
+4039,wahrscheinlich,vermutlich
+4040,waghalsige Kletterei,Turnerei
+4041,waghalsige Frau,Abenteurerin
+4042,wahr,zutreffend
+4043,Wahrzeichen von Kassel,Herkules
+4044,wahrnehmen,bemerken
+4045,Wahlkreis des Kantons Luzern,Entlebuch
+4046,Wahrzeichen von Augsburg,Perlachturm
+4047,wahlfrei,beliebig
+4048,wagen,riskieren
+4049,Waffe der Piraten,Enterhaken
+4050,waagrecht,horizontal
+4051,Waffe der Piraten,Enterbeil
+4052,waagerechte Koordinatenachse,Abszisse
+4053,Waffe südamerik. Indianer,Blasrohr
+4054,Vulkanausbruch,Eruption
+4055,wadenlange Kleidung,Midimode
+4056,Waffe bei Naturvölkern,Giftpfeil
+4057,Wächter,Aufpasser
+4058,Wachsmalerei,Enkaustik
+4059,Wache stehen (Gaunersprache),Schmiere
+4060,vulkan. Binnengewässer,Kratersee
+4061,Wächter des Nibelungenhortes,Alberich
+4062,Waffe,Streitaxt
+4063,Waffel für Gefrorenes,Eistuete
+4064,Vulkan in Indonesien,Krakatau
+4065,Vorzeichen für Niederschläge,Regenwolke
+4066,vorweisen,herzeigen
+4067,Vulkan auf Martinique (2 W.),MontPelee
+4068,Vorweihnachtsgebäck,Lebkuchen
+4069,vorzeitig beenden,abkuerzen
+4070,Vortäuschung,Simulation
+4071,Vorspiegelung,Blendwerk
+4072,Vortäuschung,Gaukelei
+4073,Vortragskünstler,Humorist
+4074,Vorschriften bei der Hauserrichtung,Baurecht
+4075,vorsichtig berühren,betasten
+4076,vorurteilslos,unbefangen
+4077,vorübergehend wohnen,logieren
+4078,Vorspeise mit Teigwaren,Nudelsuppe
+4079,Vorsprung ausgleichen,einholen
+4080,vorteilhaft wirkend,kleidsam
+4081,Vorsprung am Berg,Felsnase
+4082,Vorstufe eines Drehbuchs,Treatment
+4083,Vorschlag,Anregung
+4084,Vorspiel einer Oper,Ouvertuere
+4085,Vorstellung vom Leben,Weltbild
+4086,Vorstand,Direktorium
+4087,vorübergehende Lösung,Notbehelf
+4088,Vorstellung künftiger Ereignisse,Erwartung
+4089,vorspringender Gesteinsbrocken,Felsnase
+4090,vorsätzliches Zerstören,Sabotage
+4091,vorsichtig,behutsam
+4092,vorsichtiges Taktieren,Eiertanz
+4093,vorteilhafte Wirkung,Nutzeffekt
+4094,Vortäuschung,Heuchelei
+4095,Vortrag an der Uni,Vorlesung
+4096,Vorschlussrunde,Semifinale
+4097,vorteilhaft,profitabel
+4098,vortragen,dozieren
+4099,Vorteil beim Tennis,Advantage
+4100,vorsichtig anfassen,antasten
+4101,Vorstellung vom Gegner,Feindbild
+4102,Vorwärtsrücken gegen Widerstände,Vorstoss
+4103,Vorschrift,Anweisung
+4104,vortragende Frau,Rednerin
+4105,vortragen,referieren
+4106,vorstellbar,erdenklich
+4107,Vorstellungskraft,Fantasie
+4108,Vorname von Kopernikus,Nikolaus
+4109,Vorraussetzung,Praemisse
+4110,Vornehmheit,Noblesse
+4111,Vorrichtung am Fahrrad,Freilauf
+4112,Vorort von Los Angeles,Pasadena
+4113,Vorortzug,Lokalbahn
+4114,Vorrichtung zum Lenken eines Schiffes,Steuerruder
+4115,Vorort von Los Angeles,Hollywood
+4116,Vorrang haben,vorgehen
+4117,Vorsatz,Vorhaben
+4118,Vorsager beim Theater,Souffleur
+4119,Vorort von Thun,Steffisburg
+4120,"Vorräte anlegen, horten",hamstern
+4121,Vorort,Stadtrand
+4122,Vorratsverwalter,Lagerist
+4123,vornehm,illuster
+4124,vorragendes Schutzdach,Ueberbau
+4125,Vorräte ansammeln,hamstern
+4126,Vorratsschädling,Mehlmotte
+4127,Vorname von amerik. Filmstar Stallone,Sylvester
+4128,"Vorrecht, Sonderrecht",Privileg
+4129,Vorname der Schauspielerin Herfurth,Karoline
+4130,Vorname des TV-Moderators Jauch,Guenther
+4131,Vorname der Schauspielerin Theron,Charlize
+4132,Vorname des schweiz. Mathematiker Euler,Leonhard
+4133,Vorname des Autors Morgenstern,Christian
+4134,Vorname der Schauspielerin Elsner,Hannelore
+4135,Vorname der Schauspielerin Stumph,Stephanie
+4136,Vorname der Schauspielerin Chaplin,Geraldine
+4137,Vorname der Knef,Hildegard
+4138,Vorname der Tatortermittlerin Lindholm,Charlotte
+4139,Vorname der Schauspielerin Daniel,Floriane
+4140,Vorname des Schauspielers Rush,Geoffrey
+4141,"Vorname der TV-Moderatorin, Kiesbauer",Arabella
+4142,vorhanden sein,existieren
+4143,Vorgebirge von Rügen (2 W.),KapArkona
+4144,Vorgang der Selbststeuerung,Automatik
+4145,vorgeblich,nominell
+4146,Vorgang in der Logistik,Umladung
+4147,vorherrschen,dominieren
+4148,Vorgang nach einer Geburt,Abnabeln
+4149,vorgeschobene Person,Strohmann
+4150,vorlaut sich einmischend,naseweis
+4151,vorherrschendes Merkmal,Dominante
+4152,vorläufige Ernennung,Designation
+4153,Vorlegebesteckteil,Kaesemesser
+4154,vorlaut,naseweis
+4155,Vorhersage,Prognose
+4156,Vorhersage bei der Fußballwette,Tototipp
+4157,vorläufig,einstweilig
+4158,Vorhersage einer Entwicklung,Prognose
+4159,vormalig,bisherig
+4160,Vorgang in der Autoelektrik,Zuendung
+4161,Vormerkung,Notierung
+4162,Vorhangart,Raffrollo
+4163,Vorherrschaft,Dominanz
+4164,Vorgang vor der Landung,Sinkflug
+4165,Vorgang der Rekonvaleszenz,Genesung
+4166,"vorhanden, wirklich",existent
+4167,Vorderasiat,Armenier
+4168,Vorfahrengemälde,Ahnenbild
+4169,vor noch gar nicht langer Zeit,unlaengst
+4170,Vorbau an Gebäuden,Hauserker
+4171,vonstatten gehen,ablaufen
+4172,Vorderasiat,Libanese
+4173,Vorführfläche für Mode,Laufsteg
+4174,vor der Geburt,praenatal
+4175,Vordruck,Formblatt
+4176,vorenthalten,entziehen
+4177,von materieller Armut zeugend,duerftig
+4178,vor sich hin träumen,daemmern
+4179,vorderasiat. Meerenge,Dardanellen
+4180,von zweifelhaftem Ruf,anruechig
+4181,von jemandem erwerben,abkaufen
+4182,Vorderansicht,Schauseite
+4183,Vorderansicht,Stirnseite
+4184,von Moses herrührend,mosaisch
+4185,von Geburt an,angeboren
+4186,Vorbereitung beim Sport,Warmlaufen
+4187,Vorderteil des Bettes,Fussende
+4188,vorbereitende Tätigkeit,Zuarbeit
+4189,von Illusionen befreien,ernuechtern
+4190,Vorderasiatin,Orientalin
+4191,vorantreiben,forcieren
+4192,vorantreiben,ankurbeln
+4193,Vorführer von Herrenkleidung,Dressman
+4194,Vorfahr,Urgrossvater
+4195,vorausschauender Blick,Weitsicht
+4196,vorausschauende Fähigkeit,Weitblick
+4197,vor Augen führen,aufzeigen
+4198,von übergroßer Härte,unbillig
+4199,von Wichtigkeit,bedeutsam
+4200,von großer Menge,umfangreich
+4201,voreingenommen,subjektiv
+4202,Vorgang am Herd,anbraten
+4203,Vorführung von Modellkleidern,Modenschau
+4204,von zwei Arten,beiderlei
+4205,Voralpengewässer,Walchensee
+4206,von wenig Verstand zeugend,geistarm
+4207,vorab,zunaechst
+4208,"voreingenommen, befangen",parteiisch
+4209,von minderer Qualität,drittklassig
+4210,Vorbehalt,Bedenken
+4211,vorantreiben,foerdern
+4212,voreingenommen,befangen
+4213,Vorgang bei Gewitter,Entladung
+4214,vorderasiat. Volk,Armenier
+4215,von sich eingenommen,snobistisch
+4216,von einer Summe abziehen,abrechnen
+4217,von schlechter Qualität,minderwertig
+4218,völlig gleich,identisch
+4219,von besonderer Art,speziell
+4220,volljährig,erwachsen
+4221,voller Sehnsucht nach alten Zeiten,nostalgisch
+4222,vom Weg abweichender Fahrer,Abbieger
+4223,völlige Verlassenheit,Einsamkeit
+4224,vom Pferd steigen,absitzen
+4225,vollwertiger Ersatz,Aequivalent
+4226,vollkommene Schöpfung,Meisterwerk
+4227,voller Dornen,stachelig
+4228,von Bergen umschlossenes Flachland,Talkessel
+4229,vom Irrtum abbringen,belehren
+4230,Volksverführer,Demagoge
+4231,"völlig, im Innersten",zutiefst
+4232,von der Regel abweichend,abnormal
+4233,voller Einfälle,ideenreich
+4234,vollkommen passend,treffend
+4235,vom Nachlass ausschliessen,enterben
+4236,völlige wirtschaftliche Abhängigkeit,Sklaverei
+4237,Volljähriger,Erwachsener
+4238,Vollendung,Perfektion
+4239,vollkommene Verbundenheit,Einssein
+4240,völlige Lähmung,Paralyse
+4241,von einem Fahrzeug ins andere wechseln,umsteigen
+4242,volkstümliche Sängerin,Jodlerin
+4243,volkstüml. für betrunken,hackevoll
+4244,vollziehende Gewalt,Exekutive
+4245,völlig unmöglich,illusorisch
+4246,volkstümliche Sportart,Tauziehen
+4247,völlige Übereinstimmung,Einssein
+4248,vollständig,komplett
+4249,vom Boden aufnehmen,aufheben
+4250,völlig ausgetrocknet,verdorrt
+4251,von einem Reittier steigen,absitzen
+4252,volkstümliche Literaturform,Heimatroman
+4253,völlig entgegengesetzt,diametral
+4254,volkstüml. für Fahrrad,Drahtesel
+4255,völlig unwissend,ahnungslos
+4256,vollständig,gaenzlich
+4257,von Bosheit zeugend,tueckisch
+4258,vom vielen Gehen müde,fusslahm
+4259,völliges Alleinsein,Einsamkeit
+4260,volkstüml. für Geld,Schotter
+4261,Volumenmessgröße,Raummass
+4262,Volumen,Rauminhalt
+4263,voller Bedauern über eine eigene Tat,reuevoll
+4264,Vollkommenheit,Perfektion
+4265,Vogelfanggerät,Leimrute
+4266,Vogelkundler,Ornithologe
+4267,Volk der griech. Sage,Phaeaken
+4268,Vogelbeerbaum,Eberesche
+4269,Volksfest in München,Oktoberfest
+4270,Volk einer Sundainsel,Balinesen
+4271,Vogelmarkierung,Beringung
+4272,volkstüml. Bez. für Schnaps,Feuerwasser
+4273,Vogelart,Aasgeier
+4274,Volkstheater,Laienspiel
+4275,Volksgruppe in Spanien,Aragonier
+4276,Volkstheater,Laienbuehne
+4277,"Volkskunde, -musik",Folklore
+4278,Volksgruppen betreffend,ethnisch
+4279,volkst. enge Stelle,Nadeloehr
+4280,Vogelkleid,Gefieder
+4281,Volksfest,Jahrmarkt
+4282,Vogelkunde,Ornithologie
+4283,Volk im Vorderen Orient,Israelis
+4284,Vogel mit Federschopf,Wiedehopf
+4285,Vogel zur Jagd,Gerfalke
+4286,Vogelart,Blaessgans
+4287,Vogelart,Zwergpapagei
+4288,Vogelart,Prachtente
+4289,Vogelart,Turteltaube
+4290,Vögel als Nutztiere,Gefluegel
+4291,Vogel mit großer Haube,Wiedehopf
+4292,Vogelart,Lachmoewe
+4293,Vielzahl von Archipelen,Inselwelt
+4294,vielstöckiges Gebäude,Hochhaus
+4295,virtuelle Welt im Internet (2 W.),SecondLife
+4296,viel Zeit beanspruchend,langwierig
+4297,Vitamin aus dem B-Komplex,Folsaeure
+4298,Viadukt,Talbruecke
+4299,Viehunterkunft,Stallung
+4300,"vielseitig, erfahren",versiert
+4301,vielseitiger Mensch,Allroundman
+4302,Viehwiesen,Weideland
+4303,viel Wissen haben,gebildet
+4304,Vierkantholzstück,Eichenbalken
+4305,viersitzige Luxuskutsche,Landauer
+4306,vitaminreiches Fischöl,Lebertran
+4307,Viergespann in der Antike,Quadriga
+4308,Viehfutterpflanze,Weissklee
+4309,Viehwirtschaftsgebäude,Kuhstall
+4310,Veterinärin,Tieraerztin
+4311,Vision,Wachtraum
+4312,Vision,Erscheinung
+4313,viersitziger Pferdewagen,Landauer
+4314,Veterinär,Tierarzt
+4315,Vetternwirtschaft,Kluengel
+4316,violetter bis purpurroter Halbedelstein,Amethyst
+4317,Veto,Widerrede
+4318,vielleicht,eventuell
+4319,verwöhnt,verzogen
+4320,Verwirklichung,Erfuellung
+4321,verwüsten,zerbomben
+4322,Verzierung von Speisen,Garnitur
+4323,verwickelt,diffizil
+4324,verwundert,erstaunt
+4325,"verworren, ungeordnet",chaotisch
+4326,verworren,undeutlich
+4327,verworren,chaotisch
+4328,Verzeichnis von Handelsgütern,Warenliste
+4329,verzerren,entstellen
+4330,verwunderlich,erstaunlich
+4331,verwerfliche Handlung,Missetat
+4332,verworren,mysterioes
+4333,Verzierung an Bauwerken,Ornament
+4334,Verzögerung nötiger Neuerungen,Reformstau
+4335,verworren,ungeordnet
+4336,Verzagtheit,Kleinmut
+4337,verwirrt,irritiert
+4338,"verwirren, verunsichern",irritieren
+4339,verwenden,benutzen
+4340,Verwertbares beim Schlachtvieh,Innereien
+4341,verwüsten,zertreten
+4342,verwirrend,irritierend
+4343,verzeihen,vergeben
+4344,verworren,nebuloes
+4345,verzichten,entsagen
+4346,verwegener Mensch,Draufgaenger
+4347,Verwunderung,Erstaunen
+4348,verzehrbare Baumfrucht,Esskastanie
+4349,Verzierungen an Bauwerken,Ornamente
+4350,Verzicht auf eine Gegenreaktion,Hinnahme
+4351,Verzicht,Entsagung
+4352,verworren,unpraezise
+4353,"Verzeichnis, Katalog",Auflistung
+4354,"verwirren, unsicher machen",irritieren
+4355,verzagt,entmutigt
+4356,verwunschenes Bauwerk,Hexenhaus
+4357,verzweifelt,desperat
+4358,Verzerrung des Gesichts,Grimasse
+4359,verzaubern,becircen
+4360,Verwandtschaftsschema,Stammbaum
+4361,vertrauter Mediziner,Leibarzt
+4362,versuchshalber,probeweise
+4363,Vertrag im Weidwerk,Jagdpacht
+4364,verursachen,hervorrufen
+4365,Vertreter der Erziehungsberechtigten,Elternrat
+4366,versteinertes Harz,Bernstein
+4367,vertrösten,abspeisen
+4368,"Verstimmung, Unwille",Unbehagen
+4369,Vertreter des Schulleiters,Konrektor
+4370,Vervielfältigungstechnik,Widerdruck
+4371,"Vertiefung, Einbuchtung",Hoehlung
+4372,vertikal,lotrecht
+4373,verunglimpfen,laestern
+4374,vertraulicher Hinweis,Insidertipp
+4375,Verteidigung,Defensive
+4376,Vertrauensbruch,Indiskretion
+4377,vertrocknet,verdorrt
+4378,vertrauensselig,treuherzig
+4379,vervollkommnen,veredeln
+4380,Verteidigungsrede,Apologie
+4381,vervollständigen,ergaenzen
+4382,Vervollständigung,Ergaenzung
+4383,Vertraulichkeit,Intimitaet
+4384,verticken,losschlagen
+4385,vertreiben,fortjagen
+4386,Vertrauen in Fähigkeiten,Zutrauen
+4387,Verwaltungsbehörde,Landratsamt
+4388,Verteidigungsart im Sport,Manndeckung
+4389,Vertretung,Aushilfe
+4390,Verteidigungsfehler beim Fussball,Eigentor
+4391,verwaist,elternlos
+4392,verteidigend,defensiv
+4393,Verteilung,Distribution
+4394,versiegen,austrocknen
+4395,Verschwörung,Komplott
+4396,verschwommen,nebelhaft
+4397,Verständnis,Nachsicht
+4398,Verschiedenheit,Ungleichheit
+4399,verständig,intelligent
+4400,verschobener Wettkampf,Nachholspiel
+4401,verschleißen,abnutzen
+4402,Verschiedenes,Diverses
+4403,verständlich,einsichtig
+4404,Verschiedenes,Allerlei
+4405,verstaatlichen,enteignen
+4406,verschlissen,abgenutzt
+4407,Verschleiss,Abnutzung
+4408,versklaven,knechten
+4409,versteckte Bosheit,Nadelstich
+4410,versicherte Sendung,Wertbrief
+4411,Verschwiegenheit,Diskretion
+4412,Verständigungsgeste,Handzeichen
+4413,Verschlüsselung,Codierung
+4414,verschlüsseln,codieren
+4415,Versorgung mit Neuware,Nachschub
+4416,versiert,bewandert
+4417,Verstand,Intellekt
+4418,Verstand,Vernunft
+4419,Versonnenheit,Traeumerei
+4420,Versetzung von einem Posten,Abberufung
+4421,Versorgung mit Essen und Trinken,Bewirtung
+4422,verschieden,heterogen
+4423,Verschiebebahnhofsfahrzeug,Rangierlok
+4424,verschliessbares Picknickutensil,Deckelkorb
+4425,Verschlechterung des Wetters,Eintruebung
+4426,verschieden,ungleich
+4427,verstecktes Gerede,Munkelei
+4428,verspottende Äusserung,Haenselei
+4429,Verständnis  für Malerei,Kunstsinn
+4430,Versandleiter,Expedient
+4431,Verräter,Denunziant
+4432,Versandbehälter,Holzkiste
+4433,Versandbühne,Laderampe
+4434,Verpackung aus Pappe,Umkarton
+4435,versäumen,verpassen
+4436,verneinen,negieren
+4437,vermuten,mutmassen
+4438,verputzen,moerteln
+4439,Vermögensdelikt,Diebstahl
+4440,verneinen,widerrufen
+4441,Versandangestellter,Expedient
+4442,verrufene Kneipe,Kaschemme
+4443,"Verrat, Untreue",Wortbruch
+4444,Verpackungsmaterial,Oelpapier
+4445,verrufene Kneipe,Spelunke
+4446,Vermummung,Maskierung
+4447,Vermieterproblem,Leerstand
+4448,Verrat,Wortbruch
+4449,Vermittlung von Wissen,Unterricht
+4450,Vermittler für Seeleute,Heuerbaas
+4451,Vermögenslage,Finanzen
+4452,vermuten,annehmen
+4453,verpflanztes Organ,Transplantat
+4454,vernunftwidrig,unsinnig
+4455,Versandabfertigungsbühne,Laderampe
+4456,vernichten,zerstoeren
+4457,Verpflichtung eines Dozenten,Lehrauftrag
+4458,Vers aus drei Metren,Trimeter
+4459,vermutlich unseriös,oberfaul
+4460,Verringerung,Reduktion
+4461,vernunftbetont,rational
+4462,Verlangen,Forderung
+4463,Verkehrsteilnehmer,Fussgaenger
+4464,Verkleinerungsform zu Haken,Haekchen
+4465,verleiten,anstiften
+4466,"verkleinern, verringern",schmaelern
+4467,Verlobter,Braeutigam
+4468,Verleitung zu falschen Annahmen,Irrefuehrung
+4469,Verlangen,Beduerfnis
+4470,Verlauf des Daseins,Lebensweg
+4471,Verlagsangestellter,Cheflektor
+4472,Verlust,Nachteil
+4473,Verkehrswegverbreiterung,Ausweiche
+4474,verkündigen,predigen
+4475,verlieren,einbuessen
+4476,Verlagsabteilung,Lektorat
+4477,Verlassen eines Vereins,Austritt
+4478,Verlust an Beweglichkeit,Erstarrung
+4479,Verlagsangestellte,Lektorin
+4480,Verleumdung,Nachrede
+4481,Verlust der Elektrizität,Stromausfall
+4482,verliebt machend,betoerend
+4483,Verkehrsweg,Fahrbahn
+4484,verkünden,predigen
+4485,Verlust bei Bauern,Ernteschaden
+4486,verletzt,gekraenkt
+4487,Verlangen,Gelueste
+4488,Verletzung,Knochenbruch
+4489,Verlust,Einbusse
+4490,Verkehrsteilnehmerin,Radlerin
+4491,Verkehrsteilnehmer,Radfahrer
+4492,Verleitung zu einer Straftat,Anstiftung
+4493,verlockend,einladend
+4494,verlogen,unehrlich
+4495,vermehren,aufstocken
+4496,Verleumder,Denunziant
+4497,Verlust an Flexibilität,Erstarrung
+4498,verklärter Blick zurück,Nostalgie
+4499,"Verlust, Niederlage",Schlappe
+4500,Verhaltensregel,Direktive
+4501,"verhältnismässig, fair",angemessen
+4502,Verheiratetsein,Ehestand
+4503,Verkäufer,Anbieter
+4504,Verkaufsstelle für Kraftfahrzeuge,Autohaus
+4505,Verkehrsmittel,Linienbus
+4506,Verhüttungsmaterial,Altmetall
+4507,Verhaftung,Festnahme
+4508,verheirateter Mann,Ehegatte
+4509,verhindern,vereiteln
+4510,verhaften,festnehmen
+4511,Verkäufer von Früchten,Obsthaendler
+4512,Verkaufsförderungsmassnahme,Promotion
+4513,verherrlichen,heroisieren
+4514,verhärmt,kummervoll
+4515,Verhaltensregel,Instruktion
+4516,Verhalten in einer frühkindl. Phase,Fremdeln
+4517,Verkaufsraum,Ladenlokal
+4518,Verheimlichung des Namens,inkognito
+4519,Verheimlichung,Verbergung
+4520,"verharmlosen, bagatellisieren",abwiegeln
+4521,"verhüllen, verbergen",bedecken
+4522,Verhaltensregeln im Internet,Netiquette
+4523,verhöhnender Reim,Spottvers
+4524,Verkehrsmittel,Kleinbus
+4525,Verkehrsstrecke im öffentl. Nahverkehr,Buslinie
+4526,Verkehrsmittel,Inselbahn
+4527,verjubeln,verbraten
+4528,verhindern,abwenden
+4529,Verhaltensregeln gebend,direktiv
+4530,Verkehrsmittel,Zeppelin
+4531,Verkehrsmittel,Kleinbahn
+4532,Verkaufsdepot,Warenlager
+4533,verheiratetes Paar,Eheleute
+4534,verhüttbares Gestein,Eisenerz
+4535,verhaften,abfuehren
+4536,Vergnügen mit Inlinern,Rollsport
+4537,Verfahren der forensischen Medizin,Autopsie
+4538,verfeinert,veredelt
+4539,Vergeltung,Racheakt
+4540,vergnüglich,unterhaltsam
+4541,vergütetes Eisen,Edelstahl
+4542,Vergütung bei Dienstreisen,Tagegeld
+4543,vergnüglich,amuesant
+4544,Verfahrenslehre,Methodik
+4545,Verformung,Deformation
+4546,vergorenes Teegetränk,Kombucha
+4547,Vergeltungstat,Racheakt
+4548,Verfasser von Bestsellern,Erfolgsautor
+4549,Verfärben des Gesichts,erroeten
+4550,verfügbar,vorhanden
+4551,Vergeltung,Revanche
+4552,Verfügung,Anordnung
+4553,"vergangen, vorbei",vorueber
+4554,"verfeinern, verbessern",veredeln
+4555,"vergnüglich, unterhaltend",amuesant
+4556,Verfasserin von Lyrik,Dichterin
+4557,Vergrößerung,Ausweitung
+4558,"vergleichende, zahlenmäßige Erfassung",Statistik
+4559,verführen,betoeren
+4560,Verfasser von Der Name der Rose (2 W.),UmbertoEco
+4561,Vergötterung,Anbetung
+4562,verführerisch,verlockend
+4563,vergleichbarer Fall,Parallele
+4564,verfügbar,disponibel
+4565,Verfasser von Geschichten,Erzaehler
+4566,Verfahren einer Metallumformung,Eisenguss
+4567,Verfahrensweise,Methodik
+4568,Vergnügen im Wasser,Badespass
+4569,Vergnügen,Zeitvertreib
+4570,Vergrößerungsglas für die Lektüre,Leselupe
+4571,Vergehen,Straftat
+4572,vergällen,denaturieren
+4573,Vergrösserungsgerät,Mikroskop
+4574,vereinzelt,sporadisch
+4575,Verein für einen Rasensport,Golfklub
+4576,verdorben,zuchtlos
+4577,Vereinbarung,Agreement
+4578,verdorben,sittenlos
+4579,Vereinbarung,Regelung
+4580,vereinbaren,abmachen
+4581,Verbündete,Alliierte
+4582,Verdachtsmomente,Indizien
+4583,Verehrung der Vorfahren,Ahnenkult
+4584,Verbündeter,Alliierter
+4585,verdorben,ungehoerig
+4586,verdorben,suendhaft
+4587,Verbrennungswärmeeinheit,Heizwert
+4588,verdorben,schlecht
+4589,verbürgt,garantiert
+4590,verdichtetes Medium,Druckluft
+4591,Vereinigung von Firmen auf Zeit,Konsortium
+4592,verdoppeln,duplizieren
+4593,verdecken,maskieren
+4594,Verbreiterung eines Verkehrsweges,Ausweiche
+4595,verdorben,verrucht
+4596,Vereinsheim für Hobbyfischer,Anglerheim
+4597,Verbringen der Ware in einen anderen LKW,Umladung
+4598,Verdauungsorgan,Duenndarm
+4599,Veranstaltung im Breitensport,Turnfest
+4600,Veranstaltung im Turnus von drei Jahren,Triennale
+4601,verblühen,verwelken
+4602,Verbindlichkeiten,Schulden
+4603,verbotener Bereich,Tabuzone
+4604,verbessern,steigern
+4605,Veranstalltungsraum,Festsaal
+4606,verärgert,verstimmt
+4607,verästelt,verzweigt
+4608,Verband,Organisation
+4609,Verantwortungsgefühl,Gewissen
+4610,"verblüffende Wirkung, Pointe",Knalleffekt
+4611,Verbarrikadierung,Abriegelung
+4612,verblüfft,ueberrascht
+4613,Verbandmaterial,Mullbinde
+4614,verbilligter Warenvertrieb,Ausverkauf
+4615,Veranstaltungsraum,Festsaal
+4616,Veranstaltungskaufmann,Eventmanager
+4617,verblüffend,frappant
+4618,verbleibende Ferientage,Resturlaub
+4619,veräußern,verticken
+4620,verbergen,vertuschen
+4621,Veranstaltungsort,Festzelt
+4622,verbieten,untersagen
+4623,Verbraucher,Konsument
+4624,verborgen,unbemerkt
+4625,verbotenes Gebiet,Sperrzone
+4626,Verbesserung des Wetters,Aufheiterung
+4627,verantwortlich,schuldig
+4628,veraltet,altmodisch
+4629,veralt. Taxi,Droschke
+4630,"Veränderung, Umgestaltung",Umbildung
+4631,Veranlagung,Naturell
+4632,veralt. Rachsucht,Rankuene
+4633,veralt. Psychologie,Seelenkunde
+4634,veränderlich,wandelbar
+4635,veralt. weibl. Hausangestellte,Dienerin
+4636,veraltet,antiquiert
+4637,veralt. weibl. Anrede,Fraeulein
+4638,Veranlassung,Handhabe
+4639,verändern,mutieren
+4640,veralt. Widerwärtigkeit,Ungemach
+4641,veralt. Schüler einer höheren Schule,Pennaeler
+4642,veraltet,unmodern
+4643,verändern,ummodeln
+4644,veralt. Schmuggelgut,Bannware
+4645,veralt. verzweifelt,desperat
+4646,veralt. für Taxi,Droschke
+4647,veralt. Hose,Beinkleid
+4648,veralt. Jugendfreund,Gespiele
+4649,veralt. Luftfahrt,Aeronautik
+4650,veralt. Mitgefühl,Erbarmung
+4651,veralt. Fürstengeliebte,Maetresse
+4652,veralt. ehrbar,honorabel
+4653,veralt. für span. Wand,Paravent
+4654,veralt. einst,einstens
+4655,veralt. flirten,poussieren
+4656,veralt. Haltung,Kontenance
+4657,veralt. Gymnasialklasse,Obertertia
+4658,veralt. Ehrenbezeichnung,Honneurs
+4659,veralt. Häftling,Arrestant
+4660,veralt. Handelsniederlassung,Faktorei
+4661,veralt. Gymnasialschüler der 5. Klasse,Sextaner
+4662,veralt. Dienstbote,Domestik
+4663,veralt. Branntweinschänke,Destille
+4664,vaterländisch,national
+4665,verachtenswertes Verhalten,Ehrlosigkeit
+4666,Velvet,Baumwollsamt
+4667,Vaterherrschaft,Patriarchat
+4668,veralt. Adliger,Edelmann
+4669,Vegnügungsstraße in Hamburg,Reeperbahn
+4670,Utensil für Graffiti,Spraydose
+4671,Utensil des Weidmanns,Jagdmesser
+4672,Utensil für den Schlagzeuger,Schlaegel
+4673,Variante beim Skat,Nullspiel
+4674,Utensil eines bildenden Künstlers,Malpinsel
+4675,Vakuum,Luftleere
+4676,Utensil zur Gebissreinigung,Zahnbuerste
+4677,Utensil bei Tisch,Trinkglas
+4678,Utensil für Besorgungen,Einkaufskorb
+4679,Utensil im Schlafraum,Deckbett
+4680,Utensil beim Sport,Ballnetz
+4681,Utensil der Geodäten,Messlatte
+4682,Utensil für Musiker,Plektrum
+4683,Utensil im Nähkasten,Fingerhut
+4684,Utensil in der Schule,Malkasten
+4685,Utensil für Musiker,Notenheft
+4686,vakuumverpackt,luftdicht
+4687,Utensil für Getränke,Trinkhalm
+4688,Vanilleersatz,Vanillin
+4689,Utensil im Haushalt,Waschkorb
+4690,Vater des Ikarus,Daedalus
+4691,Utensil des Arztes,Reflexhammer
+4692,Variante,Nebenform
+4693,Utensil zum Auftragen von Rouge,Puderpinsel
+4694,Variante,Spielart
+4695,Variante beim Skat,Nullouvert
+4696,Urlaubsdomizil,Ferienhaus
+4697,Urbild,Grundform
+4698,Ursprung,Urquelle
+4699,Ureinwohnerin Amerikas,Indianerin
+4700,uralte Erzählung,Volkssage
+4701,Urlaubssaison,Reisezeit
+4702,Urteilsüberprüfung,Revision
+4703,Urteilsanfechtung,Berufung
+4704,Urlaubstour übers Meer,Seereise
+4705,Ursache,Ausloeser
+4706,Urkunde über Bankguthaben,Sparbuch
+4707,Urgestalt,Grundform
+4708,Ur,Auerochse
+4709,urwüchsiger Kerl,Naturbursche
+4710,"urweltliches Meerestier, Dreilapper",Trilobit
+4711,Urlaubszielvermittlung,Reisebuero
+4712,urweltliches Krebstier,Trilobit
+4713,"Urlaub, Genesung",Erholung
+4714,Ureinwohner Amerikas,Indianer
+4715,Urheber,Initiator
+4716,"ursprünglicher Platz, Stelle",Ausgangsort
+4717,Urlaubsanfang,Ferienbeginn
+4718,Ursprung,Keimzelle
+4719,US Präsident,Eisenhower
+4720,Urkundskanzlei,Notariat
+4721,urtümlich,archaisch
+4722,unwiderstehlich,hinreissend
+4723,unverschlossen,geoeffnet
+4724,unzusammenhängend reden,stammeln
+4725,Unwetter mit Blitz und Donner,Gewitter
+4726,unverzagt,beharrlich
+4727,unvernünftig,toericht
+4728,unzulänglich,armselig
+4729,unverarbeiteres Material,Rohstoff
+4730,unvollständig,inkomplett
+4731,Unverheiratetsein,Ehelosigkeit
+4732,Unwahrheit aus Höflichkeit,Notluege
+4733,unwiderstehlich,faszinierend
+4734,Unverfrorenheit,Frechheit
+4735,unwissender Mensch,Naivling
+4736,unvernünftig,unsinnig
+4737,unverhoffte Einnahmen,Geldsegen
+4738,ununterbrochen,pausenlos
+4739,unwiderlegbar,bewiesen
+4740,unwiderruflich,endgueltig
+4741,Unwetter auf dem Meer,Seesturm
+4742,unzugänglich,unnahbar
+4743,unwillkürlich,instinktiv
+4744,unvorsichtig,leichtsinnig
+4745,Unwahrheit,Notluege
+4746,unvollendetes Gebäude,Bauruine
+4747,unverhoffte Einnahme,Geldsegen
+4748,unwiderstehlich,aufreizend
+4749,unvermeidbar,unabwendbar
+4750,Unvergessenes,Erinnerung
+4751,unwiderlegbar,zulaessig
+4752,unwissender Mensch,Ignorant
+4753,unvoreingenommen,objektiv
+4754,unwiderstehlich,reizvoll
+4755,unwissend,ahnungslos
+4756,unwichtig,belanglos
+4757,Unwichtigkeit,Nebensache
+4758,unwiderleglich,stichhaltig
+4759,Unvermögen,Unfaehigkeit
+4760,unwiderleglich,unanfechtbar
+4761,Unwissenheit,Ignoranz
+4762,unvergleichlich,beispiellos
+4763,ununterbrochen,staendig
+4764,unwiderstehlich,fesselnd
+4765,unzureichend,mangelhaft
+4766,unübersichtlich,verworren
+4767,Unternehmensversorgung,Logistik
+4768,unterschiedslos,einheitlich
+4769,"Unternehmensleiterin, Chefin",Direktorin
+4770,Unternehmungslust,Tatendurst
+4771,Unterlage im Bett,Lattenrost
+4772,Unterkunft für Vierbeiner usw.,Tierasyl
+4773,Unterlage für Ziegel,Dachlatte
+4774,untersagt,verboten
+4775,Unterschrift,Federzug
+4776,untersetzt,gedrungen
+4777,unterscheidendes Merkmal,Kriterium
+4778,unterwürfiger Schmeichler,Kriecher
+4779,Unterkunft für Grauvögel,Taubenschlag
+4780,Unterrichtseinteilung,Stundenplan
+4781,Unterstützung,Rueckhalt
+4782,Unterstützung,Anlehnung
+4783,unterschiedlich,ungleich
+4784,unumschränkter Herrscher,Diktator
+4785,untersuchen,ermitteln
+4786,Unterkunft,Rasthaus
+4787,unterzeichnen,signieren
+4788,Unterlassung fordern,verbieten
+4789,Unterschrift,Namenszug
+4790,Unterwerfung,Gehorsam
+4791,Untersatz,Piedestal
+4792,Unterwelt der nord. Mythologie,Niflheim
+4793,ununterbrochen,anhaltend
+4794,Untersetzer in Lokalen,Bierfilz
+4795,Unternehmungslust,Tatendrang
+4796,Unterordnung der Primaten,Halbaffen
+4797,Unterwürfigkeit,Gehorsamkeit
+4798,Untersuchungsergebnis,Diagnose
+4799,Unterrichtsspezialist,Didaktiker
+4800,Untersuchung beim Ohrenarzt,Hoertest
+4801,unterstützen,foerdern
+4802,Untiefe im Meer,Sandbank
+4803,Unterschlupf,Zuflucht
+4804,Unterordnung,Gehorsam
+4805,Untersuchung,Recherche
+4806,Unterlage beim Teigausrollen,Nudelbrett
+4807,unterstützen,nachhelfen
+4808,Unterrichtsübersicht,Lehrplan
+4809,unübersehbar,handfest
+4810,Unterrichtsutensil,Wandtafel
+4811,Unternehmer,Arbeitgeber
+4812,Unterkunft in der Fremde,Quartier
+4813,unterstreichen,hervorheben
+4814,Unterrichtspensum,Lehrstoff
+4815,unübertroffen,unerreicht
+4816,Unterschied,Differenz
+4817,unterste Schicht eines Gemäldes,Malgrund
+4818,unterstützend,hilfreich
+4819,unter etwas befindlich,unterhalb
+4820,unterirdischer Parkraum,Tiefgarage
+4821,Unterabteilung,Teilbereich
+4822,Unterhaltung,Gespraech
+4823,Untaten zugeben,gestehen
+4824,untergeordnet,subaltern
+4825,untergehen,versinken
+4826,unterhaltsames Buch,Schmoeker
+4827,Unterhaltung,Zerstreuung
+4828,untere Raumbegrenzung,Fussboden
+4829,unterhaltsam,gesellig
+4830,Unsinn,Narretei
+4831,Unterhaltungssendung,Talkshow
+4832,unstetes Dasein,Nomadenleben
+4833,Unterhaltung,Plauderei
+4834,Unterelbe-Landschaft (2 W.),AltesLand
+4835,unter Vertrag nehmen,engagieren
+4836,unsterblich machen,verewigen
+4837,Unterfamilie der Antilopen,Waldboecke
+4838,Unterbau des Autoreifens,Karkasse
+4839,Unterfederung der Bettmatratze,Lattenrost
+4840,unsichere Forderungen,Dubiosen
+4841,unsichtbare Wärmestrahlen,Infrarot
+4842,unterhaltend,erheiternd
+4843,unterdessen,inzwischen
+4844,Unterbrechung beim Filmen,Drehpause
+4845,Unterkiefer,Kinnlade
+4846,unterer Raumabschluss,Fussboden
+4847,Unterbrechung bei Filmaufnahmen,Drehpause
+4848,unsinnig,irrwitzig
+4849,Unterhaltung,Zeitvertreib
+4850,"Unterhalter, Urlaubsgestalter",Animateur
+4851,Unsinn,Kokolores
+4852,untadelig,ehrenhaft
+4853,untergeordnete Strasse,Nebenweg
+4854,"Unterbauten, feste Rahmen",Gestelle
+4855,Unterart der Pflaume,Zwetsche
+4856,"Unsinn, törichte Handlung",Narretei
+4857,Unstimmigkeit,Dissonanz
+4858,Unsinn,Kinderei
+4859,unrechtmässig,illegitim
+4860,Unmenschlichkeit,Teufelei
+4861,unsicher,fraglich
+4862,unnützes Beiwerk,Spielerei
+4863,unordentlich,schlampig
+4864,unreifer Dinkel,Gruenkern
+4865,unoriginell,einfallslos
+4866,unrechtmäßige Intervention,Uebergriff
+4867,unmässiges Hetzen zur Eile,Treiberei
+4868,unrechtmässig,untersagt
+4869,unruhig und ständig in Bewegung,hyperaktiv
+4870,unruhig fliegen,flattern
+4871,"unruhige, nervöse Frau",Hektikerin
+4872,Unruhestifter,Stoerenfried
+4873,unrettbar zerstört,irreparabel
+4874,Unruhe,Besorgnis
+4875,unredliches Verhalten,Ehrlosigkeit
+4876,unscheinbarer Farbton,Mausgrau
+4877,unmodern,veraltet
+4878,unsicher,befangen
+4879,unordentlich,zottelig
+4880,unselbstständig,abhaengig
+4881,unruhiger Mann,Hektiker
+4882,Unparteiischer beim Boxen,Kampfrichter
+4883,UNO-Soldat,Blauhelm
+4884,unproduktive Maschinenbewegung,Leerlauf
+4885,unschön,widerlich
+4886,Unruhestifterin,Stoererin
+4887,unrealistische Überlegungen,Wunschdenken
+4888,Unnachgiebigkeit,Rigiditaet
+4889,"unklar, vage",unbestimmt
+4890,ungezogenes Benehmen,Flegelei
+4891,Ungültigkeitserklärung,Widerruf
+4892,ungleichartig,disparat
+4893,Universitätsstadt in den Niederlanden,Amsterdam
+4894,unilateral,einseitig
+4895,Unglück,Verhaengnis
+4896,unhöflich gegenüber Frauen,ungalant
+4897,unheimlich,schaurig
+4898,unklar,verworren
+4899,unkreativ,ideenarm
+4900,"unklar, verschwommen",nebuloes
+4901,Unkrautvernichtungsmittel,Herbizid
+4902,unglaublich gut,fabelhaft
+4903,Unglücksrabe,Pechvogel
+4904,ungutes Gefühl,Unbehagen
+4905,Union,Buendnis
+4906,unglaublich,sagenhaft
+4907,unliebsam,misslich
+4908,uni,einfarbig
+4909,unglasierte Tonware,Terrakotta
+4910,unkompliziert,umgaenglich
+4911,unheimliche Macht,Daemonie
+4912,Unglücksbeobachter,Unfallzeuge
+4913,Uni-Lehrveranstaltung,Proseminar
+4914,unheimlich,gruselig
+4915,Unglück,Desaster
+4916,unkonzentriert,zerstreut
+4917,Unglück,Schlamassel
+4918,ungleichartig,heterogen
+4919,unkompliziert,schlicht
+4920,unhandliche Ware,Sperrgut
+4921,Unkosten,Gebuehren
+4922,Unglücke,Unfaelle
+4923,ungestüm,vehement
+4924,ungerührt,dickfellig
+4925,ungern,widerwillig
+4926,"ungehalten, aufgebracht",aergerlich
+4927,Ungeheuer der griech. Sage,Minotaurus
+4928,ungesteuertes Wachsen,Wildwuchs
+4929,ungelernter Arbeiter,Handlanger
+4930,ungebraucht (Ware),fabrikneu
+4931,ungeheuer aufwendig,monstroes
+4932,ungeklärt,fraglich
+4933,ungefalztes Druckpapier,Planbogen
+4934,ungegerbtes Tierhautprodukt,Rohleder
+4935,ungefährlich,risikolos
+4936,ungeduldig vorwärtsschieben,draengeln
+4937,"ungebunden, frei",unabhaengig
+4938,ungebändigt,elementar
+4939,ungefährer Gesamtbetrag,Globalsumme
+4940,ungemein,ueberaus
+4941,ungern,notgedrungen
+4942,ungekünstelt,natuerlich
+4943,ungefiltert (Apfelsaft),naturtrueb
+4944,"ungenannt, anonym",namenlos
+4945,ungeschickt,linkisch
+4946,ungebrauchtes Auto,Neuwagen
+4947,ungeniessbar machen,denaturieren
+4948,ungenutzte Kapazität,Leerlauf
+4949,Ungehorsam,Widerstand
+4950,ungelenk,schlaksig
+4951,ungebraucht,brandneu
+4952,ungeklärt,strittig
+4953,ungebraucht,fabrikneu
+4954,ungerechtfertigt,grundlos
+4955,ungebetener Gast,Eindringling
+4956,Ungeheuer,Scheusal
+4957,ungenutzte Energie,Abwaerme
+4958,"ungewöhnlich, unüblich",unnormal
+4959,"ungerührt, gelassen",seelenruhig
+4960,ungenannt,namenlos
+4961,unfolgsam,ungehorsam
+4962,unfreiwilliger Wortwitz,Stilbluete
+4963,Unfolgsamkeit,Ungehorsam
+4964,unfrei,gebunden
+4965,Unfug,Allotria
+4966,unfähig,inkompetent
+4967,Unfallfolge (Auto),Totalschaden
+4968,unfreiwillig,notgedrungen
+4969,unerträglich,widerlich
+4970,Unfallhelfer im Gebirge,Bergwacht
+4971,Unfähigkeit,Unvermoegen
+4972,unerträglich,unhaltbar
+4973,unerwartetes Ereignis,Zwischenfall
+4974,ungar. Adelsgeschlecht,Esterhazy
+4975,Unfähigkeit,Inkompetenz
+4976,unerwünschte Pflanze auf Rasenflächen,Loewenzahn
+4977,unfachmännisch,laienhaft
+4978,unfachmännische Arbeit,Flickwerk
+4979,unersetzlich,irreparabel
+4980,unerwartete Mitteilung,Eroeffnung
+4981,unerwartet,zufaellig
+4982,unbestimmt,indifferent
+4983,und auch,ueberdies
+4984,undeutlich sprechen,nuscheln
+4985,unbeteiligt,interesselos
+4986,Unerfreulichkeit,Aergernis
+4987,unempfindlich gegen Schrammen,kratzfest
+4988,unerheblich,irrelevant
+4989,uneigennützig,selbstlos
+4990,unendlicher Zeitraum,Ewigkeit
+4991,unermüdlich,ausdauernd
+4992,unerschütterlich,felsenfest
+4993,Uneinigkeit,Zwietracht
+4994,uneigennütziger Mensch,Idealist
+4995,unerklärbare Macht,Daemonie
+4996,unbeweglicher Besitz,Immobilie
+4997,unduldsam,intolerant
+4998,unechter Schmuck,Talmiware
+4999,unentgeltlich ausgeübte Tätigkeit,Ehrenamt
+5000,uneigennützig,idealistisch

@@ -1,0 +1,10 @@
+# Wörter, die nicht in Rätsel sollen (unpassend, Tippfehler oder schiefe Frage)
+INDIANER
+WIDERWAERTIG
+ANWIDERND
+TAEUSCHEN
+KNECHTEN
+DOKOTRATE
+SAMMETMESSER
+CREAMPUFF
+IDIOTIKON
