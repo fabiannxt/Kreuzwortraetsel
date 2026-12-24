@@ -24,7 +24,8 @@ Aktueller Stand: docs/OFFEN.md und docs/CHAT-UEBERGABE.md – immer aktuell halt
 ## Arbeitsweise
 - Keine bestehende Funktion entfernen, außer er sagt es ausdrücklich. Vor jedem Commit den Diff darauf prüfen.
 - Neue Datenfelder nur zusätzlich und mit Standardwert, damit ältere Versionen weiter funktionieren.
-- Veröffentlichte Rätsel nie ändern oder umnummerieren, sonst passen Spielstände nicht mehr. Nur neue anhängen.
+- Die 48 festen Rätsel in raetsel.json nie ändern, umnummerieren oder ergänzen: Spielstände hängen daran, und ab Nummer 7 zählen die auf dem Handy gebauten. Mehr Abwechslung kommt über neue Fragen.
+- Fragen nur in raetselbau/ ändern, danach `python3 raetselbau/woerterliste.py` laufen lassen.
 - Texte in der App auf Deutsch, Du-Form, kurz.
 - Bei jeder Änderung Build und Unit-Tests, Testdaten künstlich.
 - Bei jeder neuen Funktion mitpflegen: CHANGELOG, OFFEN, TESTSCHRITTE, Anleitung und Info-Texte in der App (ui/Texte.kt).
@@ -43,4 +44,5 @@ Aktueller Stand: docs/OFFEN.md und docs/CHAT-UEBERGABE.md – immer aktuell halt
 - 24.12.2026: Keine Google-Anmeldung. Vorerst nutzt nur Fabian die App.
 - 24.12.2026: Fragen aus der KWDB (CC BY-NC 4.0, nicht kommerziell, Quelle nennen) plus eigene.
 - 24.12.2026: Paketname io.github.fabiannxt.kreuzwortraetsel.
+- 25.12.2026: Neue Rätsel entstehen auf dem Handy, mit Vorrat und „Frage nicht mehr zeigen“.
 - 24.12.2026: Bewusst weg: Punkte, Ranglisten, tägliche Erinnerungen.

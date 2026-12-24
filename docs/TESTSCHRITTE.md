@@ -14,3 +14,8 @@
 12. Ein Schwedenrätsel öffnen. Sind die Fragen in den Kästchen lesbar, auch gezoomt? Zeigen die Pfeile richtig?
 13. In den Einstellungen Dunkel und Hell umschalten, „Fehler sofort zeigen“ ausprobieren.
 14. Ein Rätsel ganz lösen. Das Gitter färbt sich grün, „Geschafft!“ erscheint.
+15. „Neues Rätsel“ antippen. Es öffnet sich sofort oder nach kurzem Warten. Wie viele Sekunden dauert es bei „Schwedenrätsel“ und „Mittelgroß“?
+16. Während im Hintergrund gebaut wird, weiter tippen. Nichts darf ruckeln.
+17. Im Menü „Frage nicht mehr zeigen“ wählen. In den Einstellungen steht sie als ausgeblendet und lässt sich zurückholen.
+18. Alle sechs festen Rätsel einer Sorte lösen. Danach heißt der Knopf „Neues Rätsel“ und führt direkt weiter.
+19. Mehrere neue Rätsel hintereinander lösen und auf Wiederholungen achten.

@@ -67,5 +67,18 @@ adb('shell', 'input', 'keyevent', 'HOME'); time.sleep(1.5); adb('shell', 'am', '
 adb('shell', 'cmd', 'uimode', 'night', 'no')
 adb('shell', 'am', 'start', '-W', '-n', f'{PAKET}/io.github.fabiannxt.kreuzwortraetsel.MainActivity')
 tippe('Klein'); finde('Rätsel 1, gelöst'); bild('14-nach-neustart')
+
+# Neues Rätsel bauen und die Zeit messen, einmal klein und einmal die aufwendigste Sorte.
+t = time.time(); tippe('Neues Rätsel|Nochmal versuchen', 0.2); bild('15-wird-gebaut')
+finde('Klassisch 7', 90); print(f'Klassisch klein: {time.time() - t:.0f} s'); time.sleep(0.8); bild('16-neues-raetsel')
+tippe('Menü'); tippe('Frage nicht mehr zeigen'); bild('17-ausgeblendet')
+tippe('A', 0.1); tippe('Zurück'); finde('Rätsel 7, .*'); bild('18-uebersicht-neu')
+tippe('Schwedenrätsel'); tippe('Mittelgroß')
+t = time.time(); tippe('Neues Rätsel|Nochmal versuchen', 0.2)
+finde('Schwedenrätsel 7', 200); print(f'Schwedenrätsel mittelgroß: {time.time() - t:.0f} s'); time.sleep(0.8); bild('19-neues-schweden')
+tippe('Zurück'); tippe('Einstellungen'); adb('shell', 'input', 'swipe', '500', '1700', '500', '900'); time.sleep(1); bild('20-einstellungen')
+adb('shell', 'input', 'keyevent', 'HOME'); time.sleep(1.5); adb('shell', 'am', 'force-stop', PAKET)
+adb('shell', 'am', 'start', '-W', '-n', f'{PAKET}/io.github.fabiannxt.kreuzwortraetsel.MainActivity')
+finde('Rätsel 7, .*'); bild('21-neu-nach-neustart')
 if 'FATAL EXCEPTION' in adb('logcat', '-d'): print(adb('logcat', '-d', '-b', 'crash')); sys.exit('Absturz im Protokoll')
 print('Probelauf ok')

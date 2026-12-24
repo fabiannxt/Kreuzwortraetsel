@@ -54,8 +54,13 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    override fun onStart() {
+        super.onStart()
+        core.sichtbar(true)
+    }
+
     override fun onStop() {
         super.onStop()
-        core.sichereJetzt()
+        core.sichtbar(false)
     }
 }

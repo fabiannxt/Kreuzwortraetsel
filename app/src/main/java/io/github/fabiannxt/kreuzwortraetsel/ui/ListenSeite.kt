@@ -74,6 +74,7 @@ fun ListenSeite(core: AppCore) {
         ) {
             if (offen != null) item(key = "offen", span = { GridItemSpan(maxLineSpan) }) { Weiterspielen(core, offen) }
             item(key = "wahl", span = { GridItemSpan(maxLineSpan) }) { Raetselwahl(e, core::stelleEin) }
+            item(key = "neu") { NeuKachel(core) }
             items(auswahl, key = { it.id }) { Kachel(core, it) }
         }
     }
@@ -109,6 +110,34 @@ fun Raetselwahl(e: Einstellungen, stelleEin: (Einstellungen) -> Unit) {
         reihe(Art.entries, e.art, { it.text }) { stelleEin(e.copy(art = it)) }
         reihe(Groesse.entries, e.groesse, { it.text }) { stelleEin(e.copy(groesse = it)) }
         reihe(Stufe.entries, e.stufe, { it.text }) { stelleEin(e.copy(stufe = it)) }
+    }
+}
+
+/** Baut ein neues Rätsel der gewählten Sorte. */
+@Composable
+private fun NeuKachel(core: AppCore) {
+    val wartet = core.wartetAuf != null
+    val form = RoundedCornerShape(12.dp)
+    val text = when {
+        wartet -> "Wird gebaut …"
+        core.bauFehler -> "Nochmal versuchen"
+        else -> "Neues Rätsel"
+    }
+    Column(
+        Modifier.heightIn(min = 104.dp).clip(form).background(Farben.marker)
+            .border(1.dp, Farben.markerStark, form)
+            .clickable { if (wartet) core.nichtMehrWarten() else core.neuesRaetsel() }
+            .clearAndSetSemantics { contentDescription = if (wartet) "$text Zum Abbrechen tippen" else text }
+            .padding(12.dp),
+        verticalArrangement = Arrangement.SpaceBetween,
+    ) {
+        Text("+", color = Farben.tinte, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 30.sp)
+        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(text, color = Farben.tinte, fontSize = 13.sp, maxLines = 1)
+            Box(Modifier.fillMaxWidth().height(5.dp).clip(RoundedCornerShape(3.dp)).background(if (wartet) Farben.karte else Farben.marker)) {
+                if (wartet) Box(Modifier.fillMaxWidth(core.bauFortschritt.coerceIn(0.03f, 1f)).fillMaxHeight().background(Farben.markerStark))
+            }
+        }
     }
 }
 

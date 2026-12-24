@@ -10,35 +10,56 @@ data class Gespeichert(
     val staende: Map<String, Spielstand> = emptyMap(),
     /** Kennung des zuletzt gespielten Rätsels. */
     val zuletzt: String? = null,
+    /** Fragen, die in neuen Rätseln nicht mehr vorkommen sollen, siehe Woerterbuch.schluessel. */
+    val ausgeblendet: Set<String> = emptySet(),
 )
 
-fun leseRaetsel(text: String): List<Raetsel> {
-    val liste = JSONObject(text).getJSONArray("raetsel")
-    return List(liste.length()) { i ->
-        val o = liste.getJSONObject(i)
-        val g = o.getJSONArray("gitter")
-        val gitter = List(g.length()) { g.getString(it) }
-        val breite = gitter.first().length
-        val w = o.getJSONArray("woerter")
-        Raetsel(
-            id = o.getString("id"),
-            art = enumValueOf<Art>(o.getString("art").uppercase()),
-            groesse = enumValueOf<Groesse>(o.getString("groesse").uppercase()),
-            stufe = enumValueOf<Stufe>(o.getString("stufe").uppercase()),
-            nr = o.getInt("nr"),
-            gitter = gitter,
-            woerter = List(w.length()) { k ->
-                val x = w.getJSONObject(k)
-                Wort(
-                    nummer = x.getInt("n"), zeile = x.getInt("z"), spalte = x.getInt("s"),
-                    richtung = if (x.getString("r") == "w") Richtung.WAAGERECHT else Richtung.SENKRECHT,
-                    laenge = x.getInt("l"), frage = x.getString("f"),
-                    frageFeld = if (x.has("fz")) x.getInt("fz") * breite + x.getInt("fs") else null,
-                )
-            },
-        )
-    }
+/** Auf dem Handy gebaute Rätsel. [vorrat] ist fertig, aber noch nicht angefangen und steht nicht in der Übersicht. */
+data class Gebaut(val raetsel: List<Raetsel> = emptyList(), val vorrat: List<Raetsel> = emptyList())
+
+fun leseRaetsel(text: String): List<Raetsel> = JSONObject(text).raetselListe("raetsel")
+
+fun leseGebaut(text: String): Gebaut = JSONObject(text).let { Gebaut(it.raetselListe("raetsel"), it.raetselListe("vorrat")) }
+
+fun schreibe(g: Gebaut): String = JSONObject().put("fassung", 1)
+    .put("raetsel", JSONArray(g.raetsel.map(::alsJson))).put("vorrat", JSONArray(g.vorrat.map(::alsJson))).toString()
+
+private fun JSONObject.raetselListe(name: String): List<Raetsel> =
+    optJSONArray(name)?.let { a -> List(a.length()) { alsRaetsel(a.getJSONObject(it)) } } ?: emptyList()
+
+private fun alsRaetsel(o: JSONObject): Raetsel {
+    val g = o.getJSONArray("gitter")
+    val gitter = List(g.length()) { g.getString(it) }
+    val breite = gitter.first().length
+    val w = o.getJSONArray("woerter")
+    return Raetsel(
+        id = o.getString("id"),
+        art = enumValueOf<Art>(o.getString("art").uppercase()),
+        groesse = enumValueOf<Groesse>(o.getString("groesse").uppercase()),
+        stufe = enumValueOf<Stufe>(o.getString("stufe").uppercase()),
+        nr = o.getInt("nr"),
+        gitter = gitter,
+        woerter = List(w.length()) { k ->
+            val x = w.getJSONObject(k)
+            Wort(
+                nummer = x.getInt("n"), zeile = x.getInt("z"), spalte = x.getInt("s"),
+                richtung = if (x.getString("r") == "w") Richtung.WAAGERECHT else Richtung.SENKRECHT,
+                laenge = x.getInt("l"), frage = x.getString("f"),
+                frageFeld = if (x.has("fz")) x.getInt("fz") * breite + x.getInt("fs") else null,
+            )
+        },
+    )
 }
+
+private fun alsJson(r: Raetsel): JSONObject = JSONObject()
+    .put("id", r.id).put("art", r.art.name.lowercase()).put("groesse", r.groesse.name.lowercase())
+    .put("stufe", r.stufe.name.lowercase()).put("nr", r.nr).put("gitter", JSONArray(r.gitter))
+    .put("woerter", JSONArray(r.woerter.map { w ->
+        val o = JSONObject().put("n", w.nummer).put("z", w.zeile).put("s", w.spalte)
+            .put("r", if (w.richtung == Richtung.WAAGERECHT) "w" else "s").put("l", w.laenge).put("f", w.frage)
+        w.frageFeld?.let { o.put("fz", it / r.breite).put("fs", it % r.breite) }
+        o
+    }))
 
 fun schreibe(g: Gespeichert): String {
     val e = g.einstellungen
@@ -57,6 +78,7 @@ fun schreibe(g: Gespeichert): String {
     }
     val o = JSONObject().put("fassung", 1).put("einstellungen", einst).put("staende", staende)
     g.zuletzt?.let { o.put("zuletzt", it) }
+    if (g.ausgeblendet.isNotEmpty()) o.put("ausgeblendet", JSONArray(g.ausgeblendet.sorted()))
     return o.toString()
 }
 
@@ -88,6 +110,7 @@ fun lese(text: String): Gespeichert {
             )
         },
         zuletzt = if (o.has("zuletzt")) o.getString("zuletzt") else null,
+        ausgeblendet = o.optJSONArray("ausgeblendet")?.let { a -> List(a.length()) { a.getString(it) }.toSet() } ?: emptySet(),
     )
 }
 

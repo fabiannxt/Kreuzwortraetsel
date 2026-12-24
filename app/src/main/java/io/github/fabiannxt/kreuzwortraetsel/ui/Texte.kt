@@ -3,6 +3,9 @@ package io.github.fabiannxt.kreuzwortraetsel.ui
 /** Anleitungen und Quellen. Wächst mit jeder neuen Funktion mit. */
 object Texte {
     const val LISTE = "Wähle oben Art, Größe und Schwierigkeit und tippe dann ein Rätsel an.\n\n" +
+        "„Neues Rätsel“ baut dir ein frisches Rätsel dieser Sorte, direkt auf dem Handy und ohne Internet. " +
+        "Meistens liegt schon eins bereit. Sonst dauert es einen Moment, und es öffnet sich von selbst. " +
+        "Nochmal tippen bricht das Warten ab.\n\n" +
         "Der Balken zeigt, wie weit du bist. Ein Haken heißt: gelöst.\n\n" +
         "Dein Stand wird immer automatisch gespeichert."
 
@@ -18,7 +21,10 @@ object Texte {
         "Zoomen\n" +
         "Zieh das Gitter mit zwei Fingern größer. Beim Schreiben wandert der Ausschnitt mit.\n\n" +
         "Hilfe\n" +
-        "Im Menü kannst du einen Buchstaben aufdecken oder deine Eingaben prüfen."
+        "Im Menü kannst du einen Buchstaben aufdecken oder deine Eingaben prüfen.\n\n" +
+        "Schlechte Fragen\n" +
+        "Gefällt dir eine Frage nicht, wähle im Menü „Frage nicht mehr zeigen“. In neuen Rätseln kommt sie dann nicht mehr vor. " +
+        "In den Einstellungen holst du ausgeblendete Fragen zurück."
 
     const val EINSTELLUNGEN = "Alles hier gilt sofort und für alle Rätsel. Angefangene Rätsel bleiben erhalten."
 

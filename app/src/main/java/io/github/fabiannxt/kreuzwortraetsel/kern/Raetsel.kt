@@ -64,4 +64,9 @@ class Raetsel(
     companion object { const val LEER = '.' }
 }
 
+/** Art, Größe und Schwierigkeit zusammen. */
+data class Sorte(val art: Art, val groesse: Groesse, val stufe: Stufe)
+
+val Raetsel.sorte get() = Sorte(art, groesse, stufe)
+
 fun Richtung.andere() = if (this == Richtung.WAAGERECHT) Richtung.SENKRECHT else Richtung.WAAGERECHT

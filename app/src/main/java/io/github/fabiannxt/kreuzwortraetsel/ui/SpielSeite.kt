@@ -59,8 +59,10 @@ import io.github.fabiannxt.kreuzwortraetsel.kern.Raetsel
 import io.github.fabiannxt.kreuzwortraetsel.kern.Richtung
 import io.github.fabiannxt.kreuzwortraetsel.kern.Spiel
 import io.github.fabiannxt.kreuzwortraetsel.kern.Spielstand
+import io.github.fabiannxt.kreuzwortraetsel.kern.sorte
 import kotlinx.coroutines.delay
 import kotlin.math.abs
+import kotlin.math.roundToInt
 
 @Composable
 fun SpielSeite(core: AppCore) {
@@ -87,6 +89,7 @@ fun SpielSeite(core: AppCore) {
                     punkt("Buchstabe aufdecken", !stand.geloest) { core.deckeAuf() }
                     punkt("Fehler prüfen", !stand.geloest) { core.pruefe() }
                     punkt("Alle Fragen") { liste = true }
+                    punkt(if (core.istAusgeblendet()) "Frage wieder zeigen" else "Frage nicht mehr zeigen") { core.frageUmschalten() }
                     punkt("Neu beginnen") { neuFragen = true }
                 }
             }
@@ -199,7 +202,19 @@ private fun Geschafft(core: AppCore, stand: Spielstand) {
             color = Farben.leise, fontSize = 15.sp,
         )
         val naechstes = remember(core.staende) { core.naechstesRaetsel() }
-        if (naechstes != null) Button(onClick = { core.oeffne(naechstes) }, Modifier.height(50.dp)) { Text("Nächstes Rätsel", fontSize = 16.sp) }
+        val wartet = core.wartetAuf != null
+        val sorte = core.spiel?.raetsel?.sorte
+        Button(
+            onClick = { if (naechstes != null) core.oeffne(naechstes) else if (sorte != null) core.neuesRaetsel(sorte) },
+            Modifier.height(50.dp), enabled = !wartet,
+        ) {
+            val text = when {
+                wartet -> "Wird gebaut … ${(core.bauFortschritt * 100).roundToInt()} %"
+                naechstes != null -> "Nächstes Rätsel"
+                else -> "Neues Rätsel"
+            }
+            Text(text, fontSize = 16.sp)
+        }
         TextButton(onClick = core::zurueck) { Text("Zur Übersicht") }
     }
 }

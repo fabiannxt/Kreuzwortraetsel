@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -13,9 +14,11 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -39,6 +42,7 @@ import io.github.fabiannxt.kreuzwortraetsel.kern.Design
 @Composable
 fun EinstellungenSeite(core: AppCore) {
     var info by remember { mutableStateOf(false) }
+    var wiederZeigen by remember { mutableStateOf(false) }
     val e = core.einstellungen
     Column(Modifier.fillMaxSize().safeDrawingPadding()) {
         Kopf("Einstellungen", core::zurueck) { Bildknopf(R.drawable.ic_info, "Anleitung") { info = true } }
@@ -54,6 +58,15 @@ fun EinstellungenSeite(core: AppCore) {
             Abschnitt("Hilfe")
             Schalter("Fehler sofort zeigen", "Falsche Buchstaben werden gleich beim Schreiben rot.", e.sofortPruefen) { core.stelleEin(e.copy(sofortPruefen = it)) }
 
+            if (core.ausgeblendet.isNotEmpty()) {
+                val n = core.ausgeblendet.size
+                Text(
+                    if (n == 1) "Eine Frage ist ausgeblendet." else "$n Fragen sind ausgeblendet.",
+                    Modifier.padding(top = 8.dp), color = Farben.tinte, fontSize = 16.sp,
+                )
+                TextButton(onClick = { wiederZeigen = true }, contentPadding = PaddingValues(0.dp)) { Text("Alle wieder zeigen", fontSize = 15.sp) }
+            }
+
             Abschnitt("Aussehen")
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Design.entries.forEach { d -> FilterChip(d == e.design, { core.stelleEin(e.copy(design = d)) }, { Text(d.text, fontSize = 15.sp) }) }
@@ -64,6 +77,13 @@ fun EinstellungenSeite(core: AppCore) {
             Text("Version ${BuildConfig.VERSION_NAME}", Modifier.padding(top = 12.dp), color = Farben.leise, fontSize = 14.sp)
         }
     }
+    if (wiederZeigen) AlertDialog(
+        onDismissRequest = { wiederZeigen = false },
+        title = { Text("Alle Fragen wieder zeigen?") },
+        text = { Text("Ausgeblendete Fragen können dann wieder in neuen Rätseln vorkommen.") },
+        confirmButton = { TextButton(onClick = { wiederZeigen = false; core.alleFragenWiederZeigen() }) { Text("Wieder zeigen") } },
+        dismissButton = { TextButton(onClick = { wiederZeigen = false }) { Text("Abbrechen") } },
+    )
     if (info) InfoFenster("Einstellungen", Texte.EINSTELLUNGEN) { info = false }
 }
 

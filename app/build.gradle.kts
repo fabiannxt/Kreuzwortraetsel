@@ -3,8 +3,8 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
-// Nur hier ändern. Der versionCode ergibt sich daraus: 0.1.0 -> 100
-val version = "0.1.0"
+// Nur hier ändern. Der versionCode ergibt sich daraus: 0.2.0 -> 200
+val version = "0.2.0"
 
 android {
     namespace = "io.github.fabiannxt.kreuzwortraetsel"

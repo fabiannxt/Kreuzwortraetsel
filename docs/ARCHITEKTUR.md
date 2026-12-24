@@ -5,8 +5,9 @@ Oberfläche (`ui`) → Steuerung (`AppCore`) → Regeln (`kern`) und Speichern (
 - **Regeln getrennt von Android.** `Spiel` bekommt einen Stand und eine Aktion und liefert einen neuen Stand. So lässt sich jedes Verhalten ohne Handy testen.
 - **Gitter als eine Zeichenfläche.** Buchstaben und Fragen werden einmal gesetzt und dann nur noch gezeichnet. Zoomen verschiebt nur die fertige Ebene. Das hält die Bedienung flüssig.
 - **Eigene Tastatur.** Sie reagiert beim Berühren statt beim Loslassen, hat keine Autokorrektur und ändert nie ihre Höhe.
-- **Rätsel sind fest dabei.** Sie werden vorher gebaut, nicht auf dem Handy. So kann man sie prüfen, bevor sie jemand löst.
-- **Eine JSON-Datei** `spielstand.json` im privaten Ordner, sicher ersetzt per `AtomicFile`. Eine kaputte Datei wird als `spielstand-defekt.json` aufgehoben.
+- **48 Rätsel sind fest dabei, weitere baut das Handy.** `Raetselbauer` wählt Wörter und verteilt Fragen, `Gitterbauer` baut das Gitter. Das läuft in einem eigenen, leicht nachrangigen Faden. Je Sorte liegt höchstens ein fertiges Rätsel im Vorrat. Ist die App nicht zu sehen, beginnt kein neuer Bau.
+- **Gegen Wiederholungen** kosten Wörter und Fragen aus den letzten 25 Rätseln beim Bauen Punkte, die neuesten am meisten.
+- **Zwei JSON-Dateien** im privaten Ordner: `spielstand.json` und `eigene-raetsel.json` (gebaute Rätsel und Vorrat). Beide werden sicher ersetzt per `AtomicFile`, eine kaputte Datei wird mit `-defekt` im Namen aufgehoben.
 
 ## Wie die Rätsel entstehen
 

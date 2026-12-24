@@ -14,4 +14,6 @@ data class Einstellungen(
     val sofortPruefen: Boolean = false,
     val vibrieren: Boolean = true,
     val design: Design = Design.SYSTEM,
-)
+) {
+    val sorte get() = Sorte(art, groesse, stufe)
+}
