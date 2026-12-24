@@ -96,7 +96,10 @@ private class Schriftsatz(m: TextMeasurer, private val d: Density, r: Raetsel, v
                 text, stil, overflow = TextOverflow.Clip,
                 constraints = Constraints(minWidth = b, maxWidth = b),
             )
-            if (t.size.height <= hoehe || groesse < zelle * 0.09f) return t
+            // Lieber etwas kleiner als ein einsamer Rest wie „Buchsta-be“ in der letzten Zeile.
+            val rest = t.getLineEnd(t.lineCount - 1) - t.getLineStart(t.lineCount - 1)
+            val schoen = t.lineCount == 1 || rest > 3 || groesse < zelle * 0.16f
+            if ((t.size.height <= hoehe && schoen) || groesse < zelle * 0.09f) return t
             groesse *= 0.92f
         }
     }

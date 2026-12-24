@@ -36,6 +36,9 @@ def deutsch(f):
 
 gesperrt = {z.strip() for z in (ORT / 'gesperrt.txt').read_text(encoding='utf8').splitlines() if z.strip() and z[0] != '#'}
 
+# Fragen nach Marken und nach Nachnamen einzelner Personen sind reines Spezialwissen
+UNBELIEBT = re.compile(r'marke$|CH-|Eidgenoss|bürgerl\. Name|Vorname (der|des|von)|\([A-Z][a-zé]+\)$')
+
 def laden():
     """-> {WORT: [(frage, quelle)]}"""
     d = {}
@@ -47,7 +50,7 @@ def laden():
     out = {}
     for w, fs in d.items():
         if w in gesperrt or not 3 <= len(w) <= 12: continue
-        fs = [f for f in fs if not verraet(w, f[0]) and len(f[0]) >= 3]
+        fs = [f for f in fs if not (f[1] == 'kwdb' and UNBELIEBT.search(f[0])) and not verraet(w, f[0]) and len(f[0]) >= 3]
         if fs: out[w] = fs
     return out
 

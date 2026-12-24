@@ -25,7 +25,7 @@ class FormateTest {
     @Test fun jede_Sorte_hat_Raetsel_und_Kennungen_sind_eindeutig() {
         assertEquals(alle.size, alle.map { it.id }.toSet().size)
         for (a in Art.entries) for (g in Groesse.entries) for (s in Stufe.entries)
-            assertTrue("$a $g $s", alle.count { it.art == a && it.groesse == g && it.stufe == s } >= 2)
+            assertTrue("$a $g $s", alle.count { it.art == a && it.groesse == g && it.stufe == s } >= 6)
     }
 
     @Test fun jedes_Raetsel_ist_schluessig() {
