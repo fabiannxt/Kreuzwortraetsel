@@ -1,5 +1,5 @@
 [versions]
-agp = "9.6.0"
+agp = "9.5.3"
 kotlin = "2.5.0"
 # Ab BOM 2026.11 braucht Compose compileSdk 37.1, siehe docs/OFFEN.md
 compose-bom = "2026.09.00"
