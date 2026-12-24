@@ -1,7 +1,6 @@
 # Offene Punkte
 
 ## Jetzt
-- [ ] Release 0.2.0, wenn Fabian es sagt
 - [ ] Bauzeit und Akkuverbrauch neuer Rätsel auf einem echten Handy prüfen
 - [ ] App auf einem echten Handy ausprobieren (docs/TESTSCHRITTE.md)
 - [ ] Fragen Probe lesen. Schlechte Fragen in `raetselbau/eigene_fragen.csv` ändern oder das Wort in `raetselbau/gesperrt.txt` eintragen, dann `woerterliste.py` starten

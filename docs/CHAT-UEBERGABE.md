@@ -1,6 +1,6 @@
 # Übergabe an den nächsten Chat
 
-Stand: 25.12.2026. 0.1.0 ist veröffentlicht. 0.2.0 (Rätsel auf dem Handy bauen) liegt auf main, noch ohne Release.
+Stand: 25.12.2026. 0.1.0 ist veröffentlicht. 0.2.0 (Rätsel auf dem Handy bauen): Release am 25.12.2026 angestoßen.
 
 | Datei | Wofür |
 | --- | --- |
